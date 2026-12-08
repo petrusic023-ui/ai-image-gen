@@ -1,0 +1,67 @@
+{
+  "project": "ormai-3",
+  "model": "gpt-image-2",
+  "parallel": 5,
+  "defaults": {
+    "size": "1024x1024",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "z-svetac",
+      "prompt": " small round polished 14k yellow gold commemorative coin, about 2 cm, lying slightly tilted, with a finely embossed relief of a standing Orthodox saint figure with halo in traditional icon style, raised polished rim. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "z-konj",
+      "prompt": " small round polished 14k yellow gold commemorative coin, about 2 cm, lying slightly tilted, with a finely embossed relief of a mounted warrior saint on horseback slaying a dragon, raised polished rim. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "z-andjeo",
+      "prompt": " small round polished 14k yellow gold commemorative coin, about 2 cm, lying slightly tilted, with a finely embossed relief of a winged archangel holding a sword, raised polished rim. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "z-vencanje",
+      "prompt": " small round polished 14k yellow gold commemorative coin, about 2 cm, lying slightly tilted, with a finely embossed relief of two interlocked wedding rings and a small sprig of leaves, raised polished rim. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "z-personal",
+      "prompt": " small round polished 14k yellow gold commemorative coin, about 2 cm, lying slightly tilted, with a smooth mirror-polished blank centre ready for engraving, framed by a fine ornamental border, raised rim. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "z-gram",
+      "prompt": "A tiny rectangular 1 gram yellow gold minted bar with soft rounded corners and a blank polished face, resting in a small open dark green velvet gift box. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "z-900-velik",
+      "prompt": "A larger heavy round 21.6k deep yellow gold commemorative coin, about 3 cm, with a finely embossed relief of a historical figure in profile wearing a medieval helmet, laurel border, lying slightly tilted, rich warm gold. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "z-900-zena",
+      "prompt": "A larger round 21.6k deep yellow gold commemorative coin with a finely embossed relief of a female saint with halo and veil in icon style, laurel border, lying slightly tilted. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "s-crni",
+      "prompt": "A men's stainless steel quartz wristwatch with a black dial, simple baton indices, steel link bracelet, three-quarter view, no brand and no text on dial. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "s-zlatni",
+      "prompt": "A men's gold-tone stainless steel wristwatch with a champagne dial, simple indices, gold-tone link bracelet, three-quarter view, no brand and no text on dial. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "s-koza",
+      "prompt": "A men's classic wristwatch with a white dial, slim steel case and a dark brown leather strap, three-quarter view, no brand and no text on dial. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "s-zenski",
+      "prompt": "A small elegant women's wristwatch with a mother-of-pearl dial, rose-gold-tone case and a fine mesh bracelet, three-quarter view, no brand and no text on dial. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "s-hrono",
+      "prompt": "A sporty men's chronograph wristwatch with a dark grey dial and three subdials, steel case, black rubber strap, three-quarter view, no brand and no text on dial. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "name": "s-bicolor",
+      "prompt": "A women's two-tone steel and gold wristwatch with a white dial, link bracelet, three-quarter view, no brand and no text on dial. Clean e-commerce packshot for a family jewellery shop, centred on a seamless warm cream background (#ECE6D8), soft diffused studio light, gentle natural shadow, photorealistic, square crop with generous empty space around the object, no props, no text, no letters, no numbers, no logos, no watermarks."
+    }
+  ]
+}
