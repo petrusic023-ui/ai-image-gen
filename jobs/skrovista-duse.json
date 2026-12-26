@@ -1,0 +1,75 @@
+{
+ "project": "skrovista-duse",
+ "model": "gpt-image-2",
+ "parallel": 16,
+ "defaults": {
+  "size": "1024x1536",
+  "quality": "medium"
+ },
+ "images": [
+  {
+   "name": "00a-hook",
+   "prompt": "An ancient weathered king in a heavy fur cloak, seen from chest height with his face lost in shadow, drawing a small ember-red living light out of his own chest with both hands, thin red threads of light still connecting it to him. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "00b-seven",
+   "prompt": "Top-down three-quarter view of an old round oak table with seven objects arranged in a circle, each with a faint ember-red glow inside it: a stub of candle, a charred log, a white blossom, a small green parrot feather, a speckled egg, a long iron needle, a small dark songbird. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "07a-candle",
+   "prompt": "Extreme close-up of a thick old beeswax candle stub, just extinguished, a thin ribbon of smoke rising, its wick still holding one ember-red point of light, standing on a carved Viking-age wooden chest with knotwork, dark longhouse behind. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "07b-nornagest",
+   "prompt": "A very old Norse wanderer with a long white beard and a wooden harp on his back, sitting in a dark longhouse, gently shielding a small candle stub in his cupped hands, ember-red glow on his face. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "06a-log",
+   "prompt": "A single half-charred log lying on the stone hearth of an ancient Greek palace, ember-red veins glowing through its cracks like blood vessels, bronze tripod and painted amphora in the shadows. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "06b-althaea",
+   "prompt": "An ancient Greek queen in a dark draped robe, seen from the side, hurling a glowing ember-red log into a great hearth fire, sparks flying, her face torn between grief and rage. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "05a-bata",
+   "prompt": "A lone flowering acacia tree in an ancient Egyptian desert valley at night, at its very top one large white blossom with a softly glowing ember-red human heart-light resting inside it, a young Egyptian man in white linen sitting beneath the tree, stars above. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "04a-parrot",
+   "prompt": "A small green parrot in an ornate old brass cage, an ember-red light glowing in its breast, hidden beneath a stack of six large clay water jars in a dense Indian palm jungle at night. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "04b-punchkin",
+   "prompt": "An old Indian sorcerer with a grey beard, turban and dark embroidered robes, reaching out desperately with his left hand toward the viewer, his empty right sleeve dissolving into ember-red sparks and ash, palace columns behind. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "03a-island",
+   "prompt": "A tiny old Norwegian wooden stave church alone on a small rocky island in the middle of a vast black lake under mountains, ember-red light glowing from its open door and reflecting on the water, a small rowing boat approaching. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "03b-egg",
+   "prompt": "A duck egg held in a young man's hands above a dark stone well inside an old wooden church, the shell translucent, a small ember-red beating heart-light visible inside it, a duck floating on the black water below. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "02a-oak",
+   "prompt": "A colossal ancient oak on a stormy sea island at night, an iron-bound chest tangled in its huge roots, ember-red light leaking from the seams of the chest, waves crashing. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "02b-needle",
+   "prompt": "Macro view of a cracked speckled egg on dark velvet moss, a long iron needle standing upright inside the broken shell, the very tip of the needle burning with a tiny ember-red point of light. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "01a-chained",
+   "prompt": "A gigantic winged man of dark steel bound with thick iron chains and hoops to the wall of a deep stone cellar, great folded metal wings, bowed head, a young medieval Balkan prince in the foreground seen from behind holding out a wooden cup of water. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "01b-fox",
+   "prompt": "A lone red fox standing on the ridge of a high dark Balkan mountain at night, an ember-red light glowing through its chest in the shape of a small bird, wind in its fur, misty pine valleys below. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  },
+  {
+   "name": "01c-bird",
+   "prompt": "A small dark bird made of glowing embers with spread wings rising out of a mountain campfire, feathers turning to ember-red sparks, behind it the faint huge silhouette of a winged steel giant breaking apart into ash. Vertical 9:16 composition, main subject centred in the middle 75% of the width, important detail in the upper two thirds. Dark folkloric oil painting with fine engraved line texture and visible brushwork, deep black shadows, antique gold candlelight, muted indigo night tones, and one single accent: a small ember-red inner glow that marks the hidden soul. Cinematic chiaroscuro, rich material detail, fine drifting ash. No text, no letters, no numbers, no watermark, no frame."
+  }
+ ]
+}
