@@ -1,0 +1,18 @@
+{
+ "project": "ormai-4",
+ "model": "gpt-image-2",
+ "defaults": {
+  "size": "1024x1536",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "burme-ruke-b",
+   "prompt": "Concept lifestyle photo for the wedding-bands page of ORMAI, a family goldsmith in Zrenjanin since 1938. Viewpoint: from the couple's own side, looking down and slightly forward, so both hands point AWAY from the camera. The man's LEFT hand lies flat on a cream linen tablecloth, palm down, fingers pointing away from camera, thumb on the RIGHT side of the hand, little finger on the LEFT side. The woman's LEFT hand rests on top of the back of his hand at a slight angle, palm down, fingers pointing away, her thumb also on the right side. All fingers clearly separated with small gaps. Each person wears exactly ONE plain polished yellow-gold wedding band on the RING FINGER, which is the fourth digit counting from the thumb, directly beside the little finger. Hers is slim about 3 mm, his about 5 mm, domed comfort-fit, no stones. Bands sit at the base of the finger with clean skin contact. Exactly five digits per hand. No other jewellery, no watch. Edges of a dark green wool jacket sleeve and an ivory silk blouse cuff at the bottom of the frame. 85 mm macro look, f/4, focus on both bands. Soft north-window daylight from the left, one coherent light source, warm neutral white balance, realistic gold reflections. Natural photographic skin with fine irregular microtexture, subtle tone variation, delicate vellus hair on his hand, believable knuckle folds, cuticles and nail beds; restrained retouching, no smoothing. Palette cream #E8E2D2, deep green #172B20, khaki gold #D3C79A. No text, logos, watermark, faces, flowers."
+  },
+  {
+   "name": "burme-ruke-c",
+   "prompt": "Concept lifestyle photo for the wedding-bands page of ORMAI, a family goldsmith in Zrenjanin since 1938. Viewpoint: from the couple's own side, looking down and slightly forward, so both hands point AWAY from the camera. The man's LEFT hand lies flat on a cream linen tablecloth, palm down, fingers pointing away from camera, thumb on the RIGHT side of the hand, little finger on the LEFT side. The woman's LEFT hand rests on top of the back of his hand at a slight angle, palm down, fingers pointing away, her thumb also on the right side. All fingers clearly separated with small gaps. Each person wears exactly ONE plain polished yellow-gold wedding band on the RING FINGER, which is the fourth digit counting from the thumb, directly beside the little finger. Hers is slim about 3 mm, his about 5 mm, domed comfort-fit, no stones. Bands sit at the base of the finger with clean skin contact. Exactly five digits per hand. No other jewellery, no watch. Edges of a dark green wool jacket sleeve and an ivory silk blouse cuff at the bottom of the frame. 85 mm macro look, f/4, focus on both bands. Soft north-window daylight from the left, one coherent light source, warm neutral white balance, realistic gold reflections. Natural photographic skin with fine irregular microtexture, subtle tone variation, delicate vellus hair on his hand, believable knuckle folds, cuticles and nail beds; restrained retouching, no smoothing. Palette cream #E8E2D2, deep green #172B20, khaki gold #D3C79A. No text, logos, watermark, faces, flowers."
+  }
+ ]
+}
