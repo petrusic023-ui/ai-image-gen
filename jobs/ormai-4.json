@@ -1,0 +1,8 @@
+{
+  "project": "ormai-4",
+  "model": "gpt-image-2",
+  "defaults": {"size": "1024x1536", "quality": "high"},
+  "images": [
+    {"name": "burme-ruke", "prompt": "Concept lifestyle photo for the wedding-bands page of ORMAI, a family goldsmith in Zrenjanin since 1938. A couple's two left hands resting together on a cream linen tablecloth, seen from slightly above; the woman's hand lies on top of the man's, palms down, fingers relaxed and clearly separated. Each wears exactly one plain polished yellow-gold wedding band on the ring finger (fourth finger, next to the little finger): hers slim about 3 mm, his about 5 mm, domed comfort-fit, no stones. Bands sit fully around the finger base with clean skin contact. Five fingers per hand, no other jewellery. 85 mm macro look, f/4, focus on both bands; edges of a dark green wool jacket sleeve and an ivory silk blouse cuff. Soft north-window daylight from the left, one coherent light source, warm neutral white balance, realistic gold reflections. Natural photographic skin with fine irregular microtexture, subtle tone variation, delicate vellus hair, believable knuckle folds, cuticles and nail beds; restrained retouching, no smoothing. Palette cream #E8E2D2, deep green #172B20, khaki gold #D3C79A. No text, logos, watermark, faces, flowers."}
+  ]
+}
