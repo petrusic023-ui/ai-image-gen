@@ -1,0 +1,59 @@
+{
+  "project": "petrusic-lik-osnova",
+  "model": "gpt-image-2",
+  "parallel": 6,
+  "defaults": {
+    "size": "1024x1536",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "1-poluprofil",
+      "prompt": "Both reference images are the same photograph of one real man: the second is the full photo, the first is a close-up of his face from it. He supplied it for his own avatar and this exact look is approved. PRESERVE EXACTLY: his face and all its proportions, eyes, eyebrows, nose, lips, jaw, ears, skin tone and small skin marks, the light stubble, and above all the hair: same dark brown colour, same length and texture, same hairline and same temples as in the photo. Do not push the hairline back, do not raise the forehead, do not make him older, heavier or thinner, do not smooth him into a generic model. CHANGE ONLY the clothing and the background; keep head angle, gaze and expression as in the photo. He wears a fine black turtleneck. Vertical portrait from the chest up, free space above the head. Real high-end editorial colour photograph with the same quality of light as in the reference: soft directional warm key light from one side, gentle falloff on the other side of the face, natural skin texture, 85mm lens, sharp eyes. Plain seamless warm off-white studio background. No text, no logos, no glasses, no jewellery. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ]
+    },
+    {
+      "name": "2-spreda",
+      "prompt": "Both reference images are the same photograph of one real man: the second is the full photo, the first is a close-up of his face from it. He supplied it for his own avatar and this exact look is approved. PRESERVE EXACTLY: his face and all its proportions, eyes, eyebrows, nose, lips, jaw, ears, skin tone and small skin marks, the light stubble, and above all the hair: same dark brown colour, same length and texture, same hairline and same temples as in the photo. Do not push the hairline back, do not raise the forehead, do not make him older, heavier or thinner, do not smooth him into a generic model. NEW ANGLE: straight front view, head level, eyes to the camera, same calm confident expression with a hint of a smile. He wears a fine black turtleneck. Vertical portrait from the chest up, free space above the head. Real high-end editorial colour photograph with the same quality of light as in the reference: soft directional warm key light from one side, gentle falloff on the other side of the face, natural skin texture, 85mm lens, sharp eyes. Plain seamless warm off-white studio background. No text, no logos, no glasses, no jewellery. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ]
+    },
+    {
+      "name": "3-druga-strana",
+      "prompt": "Both reference images are the same photograph of one real man: the second is the full photo, the first is a close-up of his face from it. He supplied it for his own avatar and this exact look is approved. PRESERVE EXACTLY: his face and all its proportions, eyes, eyebrows, nose, lips, jaw, ears, skin tone and small skin marks, the light stubble, and above all the hair: same dark brown colour, same length and texture, same hairline and same temples as in the photo. Do not push the hairline back, do not raise the forehead, do not make him older, heavier or thinner, do not smooth him into a generic model. NEW ANGLE: three-quarter view turned to the opposite side from the photo, eyes to the camera, same calm confident expression. He wears a fine black turtleneck. Vertical portrait from the chest up, free space above the head. Real high-end editorial colour photograph with the same quality of light as in the reference: soft directional warm key light from one side, gentle falloff on the other side of the face, natural skin texture, 85mm lens, sharp eyes. Plain seamless warm off-white studio background. No text, no logos, no glasses, no jewellery. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ]
+    },
+    {
+      "name": "4-profil",
+      "prompt": "Both reference images are the same photograph of one real man: the second is the full photo, the first is a close-up of his face from it. He supplied it for his own avatar and this exact look is approved. PRESERVE EXACTLY: his face and all its proportions, eyes, eyebrows, nose, lips, jaw, ears, skin tone and small skin marks, the light stubble, and above all the hair: same dark brown colour, same length and texture, same hairline and same temples as in the photo. Do not push the hairline back, do not raise the forehead, do not make him older, heavier or thinner, do not smooth him into a generic model. NEW ANGLE: exact side profile facing left, chin level, looking straight ahead, derived carefully from the nose, lips, chin and ear visible in the photo. He wears a fine black turtleneck. Vertical portrait from the chest up, free space above the head. Real high-end editorial colour photograph with the same quality of light as in the reference: soft directional warm key light from one side, gentle falloff on the other side of the face, natural skin texture, 85mm lens, sharp eyes. Plain seamless warm off-white studio background. No text, no logos, no glasses, no jewellery. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ]
+    },
+    {
+      "name": "5-ruka",
+      "prompt": "Both reference images are the same photograph of one real man: the second is the full photo, the first is a close-up of his face from it. He supplied it for his own avatar and this exact look is approved. PRESERVE EXACTLY: his face and all its proportions, eyes, eyebrows, nose, lips, jaw, ears, skin tone and small skin marks, the light stubble, and above all the hair: same dark brown colour, same length and texture, same hairline and same temples as in the photo. Do not push the hairline back, do not raise the forehead, do not make him older, heavier or thinner, do not smooth him into a generic model. NEW POSE: waist up, facing the camera, one arm reaching towards the lens with an open palm in a stop gesture, the hand large and slightly out of focus in the lower part of the frame, never covering the face; head and expression as in the photo, eyes to the camera. Correct natural hand with five fingers. He wears a fine black turtleneck. Free space above the head. Real high-end editorial colour photograph with the same quality of light as in the reference: soft directional warm key light from one side, gentle falloff on the other side of the face, natural skin texture, 85mm lens, sharp eyes. Plain seamless warm off-white studio background. No text, no logos, no glasses, no jewellery. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ]
+    },
+    {
+      "name": "6-poziv",
+      "prompt": "Both reference images are the same photograph of one real man: the second is the full photo, the first is a close-up of his face from it. He supplied it for his own avatar and this exact look is approved. PRESERVE EXACTLY: his face and all its proportions, eyes, eyebrows, nose, lips, jaw, ears, skin tone and small skin marks, the light stubble, and above all the hair: same dark brown colour, same length and texture, same hairline and same temples as in the photo. Do not push the hairline back, do not raise the forehead, do not make him older, heavier or thinner, do not smooth him into a generic model. NEW POSE: waist up, leaning slightly forward towards the camera as in a friendly conversation, one open hand turned palm up in an inviting gesture at chest height, warm slight smile, eyes to the camera. Correct natural hand with five fingers. He wears a fine black turtleneck. Free space above the head. Real high-end editorial colour photograph with the same quality of light as in the reference: soft directional warm key light from one side, gentle falloff on the other side of the face, natural skin texture, 85mm lens, sharp eyes. Plain seamless warm off-white studio background. No text, no logos, no glasses, no jewellery. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ]
+    }
+  ]
+}
