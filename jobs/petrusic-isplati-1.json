@@ -1,0 +1,172 @@
+{
+ "project": "petrusic-isplati",
+ "model": "gpt-image-2",
+ "parallel": 5,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "medium"
+ },
+ "images": [
+  {
+   "name": "s03",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "Huge empty dark studio void with a seamless matte floor and wall, one single soft overhead spotlight that makes a wide oval pool of light on the floor and a soft halo on the wall behind. Exactly in the centre of the frame stands one simple thin white rectangular desk with four thin straight white legs, seen straight from the front at eye level from far away; the desk is about 48 percent of the frame width and its top is at 58 percent of the frame height. Everything else is empty: the upper half of the frame and both sides are smooth dark wall. The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. He sits behind the desk on a black office chair, facing the camera, working, his face just visible above a large plain silver desktop computer monitor seen from the back (blank back, no logo). White t-shirt, black trousers. Cool blue-grey light. The man is small in the frame. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "d06",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Exact top-down overhead view, camera looking straight down. A warm oak dining table with rounded light upholstered chairs, grey stone tile floor. The man sits at the lower edge of the table, seen from directly above (top of his head, shoulders, arms), white t-shirt, one hand on an open plain laptop in the exact centre of the frame, the other hand lifting a cup of coffee. Hard low morning sun from the left throws long window-frame shadows over table and floor. A small plant at the top edge. High contrast, warm and fresh. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "d07",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Exact top-down overhead view, camera looking straight down on a big clean white desk standing in a dark room. At the top edge of the desk two thin monitors side by side seen from above, their glow falling on the desk, a few black cables. The man sits at the lower edge, seen from directly above (top of his head, shoulders, both forearms), dark olive t-shirt, both hands typing on a slim white keyboard in the exact centre of the frame. On the desk: a dark tablet, a phone, two stacked books, a pencil, loose sheets with hand-drawn website wireframe boxes. Cool neutral monitor light, dark floor around the desk. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "d09",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Exact top-down overhead view, camera looking straight down on a walnut desk on a grey concrete floor in bright soft daylight with soft window shadows. One monitor at the top edge seen from above, a closed silver laptop with a blank lid on the left, a fan of orange, black and cream colour swatches, a cup of coffee on the right. The man sits at the lower edge in a black mesh office chair, seen from directly above (top of his head, shoulders, both forearms), white t-shirt, both hands on a slim white keyboard in the centre of the frame. Clean, airy, precise. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "d11",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Exact top-down overhead view, camera close, looking straight down on a white desk late at night, covered in many overlapping sheets with hand-drawn website wireframes, two open notebooks, two coffee cups, a phone, cables. At the top edge the bright bars of two monitors seen from above. The man at the lower edge, seen from directly above, black t-shirt, both hands typing on an open plain laptop in the exact centre of the frame. Strong deep blue ambient light with pale yellow-white monitor glow. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c12",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Dark apartment at dusk. He stands as a black silhouette with his back three-quarters to the camera in front of a very large window, looking out over an anonymous hazy modern city skyline with no recognisable buildings. An armchair and a small table in the shadow. Strong backlight, underexposed interior, muted green-grey sky. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c13",
+   "quality": "high",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man in the reference photos is one real person who supplied them for his own personal-brand avatar. Keep him exactly recognisable: same face and proportions, brown eyes, straight dark brows, nose exactly as in the photos, light two-day stubble, early thirties, slim athletic build, and the same very short neat dark brown hair, short tapered sides, same hairline. Late night in a dark high-rise room, big window behind him with blurred bokeh city lights and deep blue sky. He sits, body and face turned to the left in near profile, lit only by the warm reddish-orange glow of a phone he holds in his hand in front of him; calm, tired, focused. Black t-shirt. The rest falls into deep shadow. 50mm lens, shallow depth of field. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c14",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Very early blue hour morning. Side silhouette of the man sitting at a desk with an open laptop in front of a tall window with long sheer curtains, almost black interior, deep teal-blue light, bright strip of outside light on the right side. He leans over the laptop, working. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c15",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Sunrise over a completely flat endless plain with low mist and a very low horizon at about 70 percent of the frame height. The man stands small to medium in the centre as a dark silhouette seen from behind, from the knees up, wearing a jacket. Huge clean gradient sky from deep blue at the top to dusty pink and orange at the horizon. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c16",
+   "quality": "high",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man in the reference photos is one real person who supplied them for his own personal-brand avatar. Keep him exactly recognisable: same face and proportions, brown eyes, straight dark brows, nose exactly as in the photos, light two-day stubble, early thirties, slim athletic build, and the same very short neat dark brown hair, short tapered sides, same hairline. Early morning in a quiet dim living room. He sits at a dark wooden table in front of an open plain laptop, typing, seen from the side and slightly from the front, face turned to the left towards the screen, soft grey window light behind him and a cool screen glow on his face. Black t-shirt. Sofa and curtains in the soft shadows of the background. Underexposed, contrasty, quiet. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c17",
+   "quality": "high",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man in the reference photos is one real person who supplied them for his own personal-brand avatar. Keep him exactly recognisable: same face and proportions, brown eyes, straight dark brows, nose exactly as in the photos, light two-day stubble, early thirties, slim athletic build, and the same very short neat dark brown hair, short tapered sides, same hairline. Tight cinematic close-up of his head in exact left-facing profile, precisely the head shape, nose, lips, chin, ear and haircut of the profile reference photo. Dark room; a computer screen outside the frame on the left lights his face with cool white-blue light, a thin warm orange rim light traces the back of his head and neck. Black turtleneck. Background almost black with a few soft out-of-focus lights. 85mm lens, very shallow depth of field. His head fills about 45 percent of the frame height, centred. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c18",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Close over-the-shoulder shot from directly behind: the back of his head and shoulders in the centre, sharp short hair, black t-shirt, out of focus behind him a wall of a design studio with rows of pinned website wireframe sheets and a glowing monitor. Soft daylight from the left, green plant blurred. Shallow depth of field. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c19",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "The man in the reference photos is one real person who supplied them for his own personal-brand avatar. Keep him exactly recognisable: same face and proportions, brown eyes, straight dark brows, nose exactly as in the photos, light two-day stubble, early thirties, slim athletic build, and the same very short neat dark brown hair, short tapered sides, same hairline. Low-key night scene seen from slightly above and from the front: he stands leaning over a white table with both hands crumpling a sheet of paper, many crumpled paper balls and pencil sketches of website layouts on the table. The only light comes from the bright white table surface and one lamp, lighting him from below; face looking down, mostly in shadow. Black t-shirt, nearly black background with warm brown tones. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c20",
+   "quality": "high",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man in the reference photos is one real person who supplied them for his own personal-brand avatar. Keep him exactly recognisable: same face and proportions, brown eyes, straight dark brows, nose exactly as in the photos, light two-day stubble, early thirties, slim athletic build, and the same very short neat dark brown hair, short tapered sides, same hairline. Inside a modern night train. He sits by the window with black over-ear headphones, head turned to the left in near profile looking out of the window, laptop open on the small folding table. Cabin lit in purple and orange ambient light, reflections in the dark glass. Dark brown plain hoodie. Slightly low wide-angle camera, cinematic, moody. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c21",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Dusk. He sits as a dark silhouette from behind on the right side of the frame, looking out of a big window with a black frame at a wide river plain under a blue sky with thin glowing pink-orange clouds, a few tiny lights in the distance. Interior completely dark. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c22",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Bright morning. He has just stepped to a big white glass balcony door in a stylish dark-walled room and stands with his back to the camera in the centre, full body, loose cream t-shirt, dark trousers, barefoot, overexposed bright daylight pouring in around him, bright hazy water outside. A warm orange table lamp on the right, sofa on the left. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c23",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. He stands with his back to the camera between two open dark wooden balcony doors, waist up, dark jacket, looking out at a calm anonymous lake and green mountains under soft light. Wrought iron railing. Dark interior frame around a bright cool green-blue landscape, slightly to the left of centre. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "c24",
+   "quality": "medium",
+   "references": [
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man is the person in the reference profile photo (he supplied it for his own avatar): slim, early thirties, very short neat dark brown hair with short tapered sides, exactly that haircut. Night. Wide shot of a dark stylish living room from the far corner: on the left a built-in shelf wall with warm glowing light strips and a small desk where the man sits far away with his back to the camera at a laptop; on the right tall blue-lit curtains and a sofa. Deep shadows, warm orange against deep blue. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "f25",
+   "quality": "high",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "The man in the reference photos is one real person who supplied them for his own personal-brand avatar. Keep him exactly recognisable: same face and proportions, brown eyes, straight dark brows, nose exactly as in the photos, light two-day stubble, early thirties, slim athletic build, and the same very short neat dark brown hair, short tapered sides, same hairline. Final hero shot. He stands from the chest up in exact left-facing profile in the lower centre of the frame, precisely the head shape, nose, lips, chin, ear and haircut of the profile reference photo, black fine-knit turtleneck, calm, a slight satisfied smile, looking out of a huge window at the left whose bright warm sunset light falls on his face. Behind him a dark elegant room with deep brown and warm amber tones, softly blurred: a hanging lamp far away, shelves with warm light. The top of his head is at 46 percent of the frame height; the upper part of the frame is calm dark wall with a soft gradient of warm light, no objects. 85mm lens, shallow depth of field, rich contrast. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people."
+  }
+ ]
+}
