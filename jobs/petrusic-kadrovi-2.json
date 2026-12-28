@@ -1,0 +1,40 @@
+{
+  "project": "petrusic-kadrovi-2",
+  "model": "gpt-image-2",
+  "parallel": 3,
+  "defaults": {
+    "size": "1152x2048",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "profil-1",
+      "depth": true,
+      "references": [
+        "refs/zeljko/profil-vodic-kosa.png",
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "prompt": "Image 1 is a real side-view photo of the man, already cut out and placed at the exact size and position wanted in the final frame, facing left. Images 2 and 3 are one real photo of the same man showing his current look. He supplied all of them for his own avatar. TASK: build a finished photograph around the head in image 1. LOCKED, as if traced from image 1: the outline of forehead, brow, nose bridge, nose, lips, chin, jaw and throat, the position and size of eye and ear, and the outline of the back of the head, which is fairly flat and rises almost straight up from the nape, only a short distance behind the ear; never add volume behind the ear or on the crown. TAKE FROM IMAGES 2 AND 3: his present age and maturity, the hair: dark brown, about two centimetres and textured on top, the sides about one centimetre long, dense and clearly dark brown all the way down to the ear and the nape with only a slight natural taper, no bare skin showing through, no shaved or faded sides, natural front hairline and temples, sideburns; light two-day stubble along the jaw, chin and upper lip; skin tone. Mouth relaxed and closed, neutral calm expression, eye open and looking left. SCENE: an airy modern design office, tall window on the left giving soft directional daylight on his face with gentle shadow towards the back of the head, light walls and blurred desks and plants far in the background, very shallow depth of field. Shot from the waist up in exact profile, standing, arms relaxed down, hands out of frame. Black fine-knit turtleneck. The upper 40 percent of the frame above his head is calm light wall reserved for a headline. Real high-end commercial photograph, natural skin texture, 85mm lens. No text, no logos, no other people. His face must look like the man in images 2 and 3 seen from the side: a grown man in his early thirties, defined jaw, visible stubble, even natural skin without red cast. Directional light that models the cheekbone and the jaw."
+    },
+    {
+      "name": "profil-2",
+      "depth": true,
+      "references": [
+        "refs/zeljko/profil-vodic-kosa.png",
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "prompt": "Image 1 is a real side-view photo of the man, already cut out and placed at the exact size and position wanted in the final frame, facing left. Images 2 and 3 are one real photo of the same man showing his current look. He supplied all of them for his own avatar. TASK: build a finished photograph around the head in image 1. LOCKED, as if traced from image 1: the outline of forehead, brow, nose bridge, nose, lips, chin, jaw and throat, the position and size of eye and ear, and the outline of the back of the head, which is fairly flat and rises almost straight up from the nape, only a short distance behind the ear; never add volume behind the ear or on the crown. TAKE FROM IMAGES 2 AND 3: his present age and maturity, the hair: dark brown, about two centimetres and textured on top, the sides about one centimetre long, dense and clearly dark brown all the way down to the ear and the nape with only a slight natural taper, no bare skin showing through, no shaved or faded sides, natural front hairline and temples, sideburns; light two-day stubble along the jaw, chin and upper lip; skin tone. Mouth relaxed and closed, neutral calm expression, eye open and looking left. SCENE: evening in a modern design studio, he looks at a large softly glowing computer screen outside the frame on the left, its soft neutral light on his face with gentle shadow towards the back of the head, light walls and blurred desks and plants far in the background, very shallow depth of field. Shot from the waist up in exact profile, standing, arms relaxed down, hands out of frame. Black fine-knit turtleneck. The upper 40 percent of the frame above his head is calm light wall reserved for a headline. Real high-end commercial photograph, natural skin texture, 85mm lens. No text, no logos, no other people. His face must look like the man in images 2 and 3 seen from the side: a grown man in his early thirties, defined jaw, visible stubble, even natural skin without red cast. Directional light that models the cheekbone and the jaw."
+    },
+    {
+      "name": "radni-sto",
+      "depth": true,
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "prompt": "The two photos of the man (full photo and close-up of the same photo) are one real person who supplied them for his own personal-brand avatar; this exact look is approved. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, skin and small skin marks, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not raise the forehead, do not make him older, heavier or more generic. Even when the face is small in the frame it must be sharp and clearly him. Vertical 9:16 frame. IMPORTANT COMPOSITION: the top 42 percent calm empty light wall reserved for a headline; the top of his head at about 44 percent of the frame height. SCENE: modern bright design office. He sits at a desk, body turned three-quarters to the left, working at a large computer monitor whose edge is visible on the left side of the frame, seen from its back so no screen content is visible; one hand on the mouse, the other on the desk; his head is turned about sixty degrees to the left towards the monitor, concentrated and calm, a slight smile. Black fine-knit turtleneck. Soft daylight from the left, very shallow depth of field. Real high-end commercial photograph, natural skin texture, natural hands with five fingers. No text, no logos, no brand marks, no other people."
+    }
+  ]
+}
