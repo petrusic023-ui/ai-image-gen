@@ -1,0 +1,54 @@
+{
+  "project": "petrusic-lik",
+  "model": "gpt-image-2",
+  "parallel": 2,
+  "defaults": {
+    "size": "1536x1024",
+    "quality": "high",
+    "input_fidelity": "high"
+  },
+  "images": [
+    {
+      "name": "A-glava",
+      "prompt": "Character turnaround sheet of a real person. IDENTITY. All reference photos show the same real man; he supplied them for his own avatar. Photos 1, 2 and 3 are untouched real photographs and are the ground truth for his face. Photos 4 and 5 are retouched studio portraits, use them only for the straight-on proportions. Keep exactly: a long oval face; a high broad forehead with the hairline clearly receding at both temples; very short dark brown hair, shorter on the sides, slightly textured on top; ears that stand out visibly from the head; straight, fairly thick dark eyebrows set low; brown, slightly deep-set eyes with relaxed upper lids; a straight nose with a soft rounded tip; a thin upper lip and a fuller lower lip; a narrow jaw and a softly rounded chin; light two-day stubble, a little denser above the lip and on the chin; a man in his thirties, slim and fit. Do not beautify him, do not make him younger, do not fill in or lower the hairline, do not widen the jaw, do not shrink the ears, do not turn him into a generic model. People who know him must recognise him at once. Layout: one wide image with five separate views of the same head and shoulders side by side, equal spacing, identical scale, eyes and chin aligned on the same horizontal lines, in this order from left to right: 1 straight front view; 2 three-quarter view turned to his left; 3 exact side profile; 4 three-quarter view turned to his right; 5 back of the head. Neutral relaxed expression, mouth closed, eyes open and looking straight ahead relative to the head, no head tilt. Orthographic look with a long lens and no perspective distortion, so the views can be used as modelling references. Plain black crew-neck T-shirt. Plain even mid-grey background, no shadows on the background. No text, no labels, no lines, no logos, no glasses, no jewellery. STYLE. Realistic colour studio photography for a character turnaround: soft even frontal light, natural skin with pores and small irregularities, true-to-life skin tone, sharp focus. ",
+      "references": [
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg",
+        "refs/zeljko/real_naocare.jpg",
+        "refs/zeljko/studio_majica.jpg",
+        "refs/zeljko/studio_sako.jpg"
+      ]
+    },
+    {
+      "name": "B-glava",
+      "prompt": "Character turnaround sheet for a 3D avatar of a real person. IDENTITY. All reference photos show the same real man; he supplied them for his own avatar. Photos 1, 2 and 3 are untouched real photographs and are the ground truth for his face. Photos 4 and 5 are retouched studio portraits, use them only for the straight-on proportions. Keep exactly: a long oval face; a high broad forehead with the hairline clearly receding at both temples; very short dark brown hair, shorter on the sides, slightly textured on top; ears that stand out visibly from the head; straight, fairly thick dark eyebrows set low; brown, slightly deep-set eyes with relaxed upper lids; a straight nose with a soft rounded tip; a thin upper lip and a fuller lower lip; a narrow jaw and a softly rounded chin; light two-day stubble, a little denser above the lip and on the chin; a man in his thirties, slim and fit. Do not beautify him, do not make him younger, do not fill in or lower the hairline, do not widen the jaw, do not shrink the ears, do not turn him into a generic model. People who know him must recognise him at once. Layout: one wide image with five separate views of the same head and shoulders side by side, equal spacing, identical scale, eyes and chin aligned on the same horizontal lines, in this order from left to right: 1 straight front view; 2 three-quarter view turned to his left; 3 exact side profile; 4 three-quarter view turned to his right; 5 back of the head. Neutral relaxed expression, mouth closed, eyes open and looking straight ahead relative to the head, no head tilt. Orthographic look with a long lens and no perspective distortion, so the views can be used as modelling references. Plain black crew-neck T-shirt. Plain even mid-grey background, no shadows on the background. No text, no labels, no lines, no logos, no glasses, no jewellery. STYLE. An original semi-stylised 3D character of this man, as a finished Blender render: his real proportions and features kept and only gently simplified, head slightly larger than life, eyes only slightly larger, clean sculpted planes, matte skin with soft subsurface scattering, short hair as a dense sculpted short-hair surface that still shows his receding temples, stubble as a soft tone. Modern, adult and premium, not childish, not a caricature, not a plastic toy. Soft even studio light. ",
+      "references": [
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg",
+        "refs/zeljko/real_naocare.jpg",
+        "refs/zeljko/studio_majica.jpg",
+        "refs/zeljko/studio_sako.jpg"
+      ]
+    },
+    {
+      "name": "A-telo",
+      "prompt": "Full-body character turnaround sheet of a real person. The first reference is the approved head turnaround of the same man: match that head exactly. IDENTITY. All reference photos show the same real man; he supplied them for his own avatar. Photos 1, 2 and 3 are untouched real photographs and are the ground truth for his face. Photos 4 and 5 are retouched studio portraits, use them only for the straight-on proportions. Keep exactly: a long oval face; a high broad forehead with the hairline clearly receding at both temples; very short dark brown hair, shorter on the sides, slightly textured on top; ears that stand out visibly from the head; straight, fairly thick dark eyebrows set low; brown, slightly deep-set eyes with relaxed upper lids; a straight nose with a soft rounded tip; a thin upper lip and a fuller lower lip; a narrow jaw and a softly rounded chin; light two-day stubble, a little denser above the lip and on the chin; a man in his thirties, slim and fit. Do not beautify him, do not make him younger, do not fill in or lower the hairline, do not widen the jaw, do not shrink the ears, do not turn him into a generic model. People who know him must recognise him at once. Layout: one wide image with three full-body views of the same man side by side, whole figure visible from head to shoes with a small margin, identical scale, feet on the same ground line, in this order: 1 straight front view; 2 exact side view; 3 back view. Neutral A-pose, arms slightly away from the body, palms relaxed, about 185 cm tall, slim fit build. Orthographic look, no perspective distortion. He wears a plain black crew-neck T-shirt, plain dark grey slim trousers and plain white minimal sneakers. Plain even mid-grey background with only a very soft contact shadow under the feet. No text, no labels, no logos, no glasses, no jewellery. STYLE. Realistic colour studio photography for a character turnaround: soft even frontal light, natural skin with pores and small irregularities, true-to-life skin tone, sharp focus. ",
+      "references": [
+        "output/petrusic-lik/A-glava.png",
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg",
+        "refs/zeljko/real_naocare.jpg"
+      ]
+    },
+    {
+      "name": "B-telo",
+      "prompt": "Full-body character turnaround sheet for a 3D avatar. The first reference is the head turnaround of this exact 3D character: match its face, hair, materials and level of stylisation exactly. IDENTITY. All reference photos show the same real man; he supplied them for his own avatar. Photos 1, 2 and 3 are untouched real photographs and are the ground truth for his face. Photos 4 and 5 are retouched studio portraits, use them only for the straight-on proportions. Keep exactly: a long oval face; a high broad forehead with the hairline clearly receding at both temples; very short dark brown hair, shorter on the sides, slightly textured on top; ears that stand out visibly from the head; straight, fairly thick dark eyebrows set low; brown, slightly deep-set eyes with relaxed upper lids; a straight nose with a soft rounded tip; a thin upper lip and a fuller lower lip; a narrow jaw and a softly rounded chin; light two-day stubble, a little denser above the lip and on the chin; a man in his thirties, slim and fit. Do not beautify him, do not make him younger, do not fill in or lower the hairline, do not widen the jaw, do not shrink the ears, do not turn him into a generic model. People who know him must recognise him at once. Layout: one wide image with three full-body views of the same man side by side, whole figure visible from head to shoes with a small margin, identical scale, feet on the same ground line, in this order: 1 straight front view; 2 exact side view; 3 back view. Neutral A-pose, arms slightly away from the body, palms relaxed, about 185 cm tall, slim fit build. Orthographic look, no perspective distortion. He wears a plain black crew-neck T-shirt, plain dark grey slim trousers and plain white minimal sneakers. Plain even mid-grey background with only a very soft contact shadow under the feet. No text, no labels, no logos, no glasses, no jewellery. STYLE. An original semi-stylised 3D character of this man, as a finished Blender render: his real proportions and features kept and only gently simplified, head slightly larger than life, eyes only slightly larger, clean sculpted planes, matte skin with soft subsurface scattering, short hair as a dense sculpted short-hair surface that still shows his receding temples, stubble as a soft tone. Modern, adult and premium, not childish, not a caricature, not a plastic toy. Soft even studio light. ",
+      "references": [
+        "output/petrusic-lik/B-glava.png",
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg",
+        "refs/zeljko/real_naocare.jpg"
+      ]
+    }
+  ]
+}
