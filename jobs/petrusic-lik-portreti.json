@@ -1,0 +1,51 @@
+{
+  "project": "petrusic-lik-portreti",
+  "model": "gpt-image-2",
+  "parallel": 4,
+  "defaults": {
+    "size": "1024x1536",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "1-foto",
+      "prompt": "The man in all reference photos is one real person who supplied them for his own personal-brand avatar. Keep him clearly recognisable: same bone structure, brown eyes, straight dark brows, straight nose, mouth shape and short dark hair. Show him at his very best, the way an excellent portrait photographer and a good barber would, without turning him into somebody else: fresh short haircut with soft natural texture and a full, natural-looking hairline like in the first two photos, forehead in balanced proportion and never emphasised, ears close to the head in the chosen angle, well rested bright eyes, clear healthy even skin with real fine texture, neatly trimmed short stubble that defines a clean strong jawline, relaxed neck, straight posture, broad relaxed shoulders. Confident, warm, approachable; a very slight smile in the eyes and mouth. In his early thirties, fit. Vertical portrait from the chest up, head turned slightly three-quarters, eyes to the camera, camera at eye level, 85mm lens look with no distortion, head in the upper middle of the frame with free space above. Soft large key light from the front left, gentle fill, thin rim light on the shoulder. Plain warm off-white background (#F7F7F2). Fine black turtleneck. No text, no logos, no glasses, no jewellery. STYLE: real high-end editorial colour photograph, natural skin tones, calm and expensive, no plastic retouching.",
+      "references": [
+        "refs/zeljko/studio_sako.jpg",
+        "refs/zeljko/studio_majica.jpg",
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg"
+      ]
+    },
+    {
+      "name": "2-digitalni",
+      "prompt": "The man in all reference photos is one real person who supplied them for his own personal-brand avatar. Keep him clearly recognisable: same bone structure, brown eyes, straight dark brows, straight nose, mouth shape and short dark hair. Show him at his very best, the way an excellent portrait photographer and a good barber would, without turning him into somebody else: fresh short haircut with soft natural texture and a full, natural-looking hairline like in the first two photos, forehead in balanced proportion and never emphasised, ears close to the head in the chosen angle, well rested bright eyes, clear healthy even skin with real fine texture, neatly trimmed short stubble that defines a clean strong jawline, relaxed neck, straight posture, broad relaxed shoulders. Confident, warm, approachable; a very slight smile in the eyes and mouth. In his early thirties, fit. Vertical portrait from the chest up, head turned slightly three-quarters, eyes to the camera, camera at eye level, 85mm lens look with no distortion, head in the upper middle of the frame with free space above. Soft large key light from the front left, gentle fill, thin rim light on the shoulder. Plain warm off-white background (#F7F7F2). Fine black turtleneck. No text, no logos, no glasses, no jewellery. STYLE: top-tier realistic digital human, as in a modern cinematic game or a car commercial: physically correct skin with subsurface scattering, individually groomed short hair strands and stubble, precise fabric knit, clean soft studio render. Realistic adult proportions, attractive, not waxy, not cartoonish.",
+      "references": [
+        "refs/zeljko/studio_sako.jpg",
+        "refs/zeljko/studio_majica.jpg",
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg"
+      ]
+    },
+    {
+      "name": "3-animirani",
+      "prompt": "The man in all reference photos is one real person who supplied them for his own personal-brand avatar. Keep him clearly recognisable: same bone structure, brown eyes, straight dark brows, straight nose, mouth shape and short dark hair. Show him at his very best, the way an excellent portrait photographer and a good barber would, without turning him into somebody else: fresh short haircut with soft natural texture and a full, natural-looking hairline like in the first two photos, forehead in balanced proportion and never emphasised, ears close to the head in the chosen angle, well rested bright eyes, clear healthy even skin with real fine texture, neatly trimmed short stubble that defines a clean strong jawline, relaxed neck, straight posture, broad relaxed shoulders. Confident, warm, approachable; a very slight smile in the eyes and mouth. In his early thirties, fit. Vertical portrait from the chest up, head turned slightly three-quarters, eyes to the camera, camera at eye level, 85mm lens look with no distortion, head in the upper middle of the frame with free space above. Soft large key light from the front left, gentle fill, thin rim light on the shoulder. Plain warm off-white background (#F7F7F2). Fine black turtleneck. No text, no logos, no glasses, no jewellery. STYLE: a handsome leading character for a premium animated feature aimed at adults, original design: natural adult head and body proportions, elegant simplified shapes, refined features, softly detailed hair strands, expressive natural-size eyes, painterly skin with soft colour variation, beautiful cinematic light. Stylish and charismatic. Strictly avoid a doll, mannequin, toy, bobblehead or avatar-app look.",
+      "references": [
+        "refs/zeljko/studio_sako.jpg",
+        "refs/zeljko/studio_majica.jpg",
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg"
+      ]
+    },
+    {
+      "name": "4-osmeh",
+      "prompt": "The man in all reference photos is one real person who supplied them for his own personal-brand avatar. Keep him clearly recognisable: same bone structure, brown eyes, straight dark brows, straight nose, mouth shape and short dark hair. Show him at his very best, the way an excellent portrait photographer and a good barber would, without turning him into somebody else: fresh short haircut with soft natural texture and a full, natural-looking hairline like in the first two photos, forehead in balanced proportion and never emphasised, ears close to the head in the chosen angle, well rested bright eyes, clear healthy even skin with real fine texture, neatly trimmed short stubble that defines a clean strong jawline, relaxed neck, straight posture, broad relaxed shoulders. Confident, warm, approachable; a very slight smile in the eyes and mouth. In his early thirties, fit. Vertical portrait from the waist up, body turned three-quarters, arms loosely crossed, natural genuine smile as in the photo where he smiles, eyes to the camera, 85mm lens look, free space above the head. Soft large key light from the front left, thin rim light. Plain warm off-white background (#F7F7F2). Well-fitted dark navy button-up shirt, open collar. No text, no logos, no glasses. STYLE: real high-end editorial colour photograph, natural skin tones, no plastic retouching.",
+      "references": [
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/studio_sako.jpg",
+        "refs/zeljko/studio_majica.jpg",
+        "refs/zeljko/real_kosulja.jpg"
+      ]
+    }
+  ]
+}
