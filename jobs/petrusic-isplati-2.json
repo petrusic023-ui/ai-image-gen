@@ -1,0 +1,92 @@
+{
+ "project": "petrusic-isplati",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "medium"
+ },
+ "images": [
+  {
+   "name": "s01",
+   "quality": "medium",
+   "references": [
+    "output/petrusic-isplati/s03.png",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "Keep the camera, framing, desk, furniture and the position and size of everything exactly identical to image 1, as a match cut. Same man as in image 1. CHANGE ONLY: the man now stands behind the desk, both hands on the desk, leaning forward with his head hanging down, exhausted, so the top of his short dark hair faces the camera above the monitor; a few sheets of paper lie on the floor on the left. Neutral black-and-white-like cold light. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people.",
+   "depth": true
+  },
+  {
+   "name": "s02",
+   "quality": "medium",
+   "references": [
+    "output/petrusic-isplati/s03.png",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "Keep the camera, framing, desk, furniture and the position and size of everything exactly identical to image 1, as a match cut. Same man as in image 1. CHANGE ONLY: the monitor is gone, there is a small open plain laptop on the left of the desk; the man sits on the right end of the desk in the office chair seen from the side, facing left, leaning back, one leg over the other, looking at a phone in his hand. The whole light is now warm amber orange. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people.",
+   "depth": true
+  },
+  {
+   "name": "s04",
+   "quality": "medium",
+   "references": [
+    "output/petrusic-isplati/s03.png",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "Keep the camera, framing, desk, furniture and the position and size of everything exactly identical to image 1, as a match cut. Same man as in image 1. CHANGE ONLY: the man rests his head on one hand while the other works, a coffee cup and a stack of paper on the right of the desk; the light is now much darker and deep saturated blue, late at night. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people.",
+   "depth": true
+  },
+  {
+   "name": "d05",
+   "quality": "medium",
+   "references": [
+    "output/petrusic-isplati/d06.png",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "Keep the camera, framing, desk, furniture and the position and size of everything exactly identical to image 1, as a match cut. Same man as in image 1. CHANGE ONLY: it is deep night, no sun and no window shadows; the only light is the laptop screen; the man wears a black t-shirt and types with both hands on the laptop; no coffee cup, a black phone lies on the left. Very dark, contrasty. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people.",
+   "depth": true
+  },
+  {
+   "name": "d08",
+   "quality": "medium",
+   "references": [
+    "output/petrusic-isplati/d07.png",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "Keep the camera, framing, desk, furniture and the position and size of everything exactly identical to image 1, as a match cut. Same man as in image 1. CHANGE ONLY: the whole scene is lit in strong saturated orange-red light (hex FF4F1F feeling), an open notebook lies on the left instead of the tablet, the man wears a black t-shirt, leans on one elbow and holds a phone in his right hand; small sticky notes on the desk. Dark red shadows. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people.",
+   "depth": true
+  },
+  {
+   "name": "d10",
+   "quality": "medium",
+   "references": [
+    "output/petrusic-isplati/d09.png",
+    "refs/zeljko/profil-odobren.png"
+   ],
+   "prompt": "Keep the camera, framing, desk, furniture and the position and size of everything exactly identical to image 1, as a match cut. Same man as in image 1. CHANGE ONLY: it is late night and very dark, deep orange-red ambient light, the laptop is open in front of the man and glows white, he wears a black t-shirt, sheets with wireframes and small yellow, orange and white sticky notes are scattered over the desk. Vertical 9:16 frame. Real high-end cinematic photograph, film still, natural materials and skin, natural hands with five fingers, subtle film grain. No text, no letters, no logos, no brand marks, no watermark, no other people.",
+   "depth": true
+  }
+ ],
+ "depth_extra": [
+  "output/petrusic-isplati/s03.png",
+  "output/petrusic-isplati/d06.png",
+  "output/petrusic-isplati/d07.png",
+  "output/petrusic-isplati/d09.png",
+  "output/petrusic-isplati/d11.png",
+  "output/petrusic-isplati/c12.png",
+  "output/petrusic-isplati/c13.png",
+  "output/petrusic-isplati/c14.png",
+  "output/petrusic-isplati/c15.png",
+  "output/petrusic-isplati/c16.png",
+  "output/petrusic-isplati/c17.png",
+  "output/petrusic-isplati/c18.png",
+  "output/petrusic-isplati/c19.png",
+  "output/petrusic-isplati/c20.png",
+  "output/petrusic-isplati/c21.png",
+  "output/petrusic-isplati/c22.png",
+  "output/petrusic-isplati/c23.png",
+  "output/petrusic-isplati/c24.png",
+  "output/petrusic-isplati/f25.png"
+ ]
+}
