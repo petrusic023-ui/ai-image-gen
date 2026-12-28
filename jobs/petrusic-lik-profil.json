@@ -1,0 +1,44 @@
+{
+  "project": "petrusic-lik-profil",
+  "model": "gpt-image-2",
+  "parallel": 4,
+  "defaults": {
+    "size": "1024x1536",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "profil-desno",
+      "prompt": "Image 1 is the PROFILE photo, image 2 is the FACE photo. Reference roles. The PROFILE photo is a real, unretouched side view of the man and is the only truth for the shape of his head and his silhouette. The FACE photo is a real three-quarter close-up of the same man and is the truth for his current hair, hairline, temples, stubble, skin and age. He supplied both for his own avatar. TRACE THE SILHOUETTE FROM THE PROFILE PHOTO: the slope and curve of the forehead, the depth of the nose bridge, the length and angle of the nose and its rounded tip, the distance from nose to upper lip, the lips, the chin and its projection, the jaw line and its angle, the size, height and tilt of the ear, the height of the crown, the shape and depth of the back of the skull and the way it meets the neck. Do not idealise or average any of these: no straighter or shorter nose, no steeper forehead, no larger chin, no rounder skull. IMAGE TO MAKE: an exact side profile facing right, the same direction as in the PROFILE photo. Hair: dark brown and short as in the FACE photo, textured on top, closely faded on the sides, same hairline and temples as in the FACE photo. Light stubble as in the FACE photo. He wears a fine black turtleneck; no necklace, no flowers, no objects. Head level, relaxed closed mouth, eyes looking straight ahead in the viewing direction. Vertical portrait from the chest up, free space above the head. Real editorial colour photograph, soft directional warm key light from the front of the face, natural skin texture, 85mm lens. Plain seamless warm off-white studio background, no text, no logos. ",
+      "references": [
+        "refs/zeljko/profil-desno.jpg",
+        "refs/zeljko/osnova-lice.jpg"
+      ]
+    },
+    {
+      "name": "profil-levo",
+      "prompt": "Image 1 is the PROFILE photo, image 2 is the FACE photo. Reference roles. The PROFILE photo is a real, unretouched side view of the man and is the only truth for the shape of his head and his silhouette. The FACE photo is a real three-quarter close-up of the same man and is the truth for his current hair, hairline, temples, stubble, skin and age. He supplied both for his own avatar. TRACE THE SILHOUETTE FROM THE PROFILE PHOTO: the slope and curve of the forehead, the depth of the nose bridge, the length and angle of the nose and its rounded tip, the distance from nose to upper lip, the lips, the chin and its projection, the jaw line and its angle, the size, height and tilt of the ear, the height of the crown, the shape and depth of the back of the skull and the way it meets the neck. Do not idealise or average any of these: no straighter or shorter nose, no steeper forehead, no larger chin, no rounder skull. IMAGE TO MAKE: an exact side profile facing left, the same direction as in the PROFILE photo. Hair: dark brown and short as in the FACE photo, textured on top, closely faded on the sides, same hairline and temples as in the FACE photo. Light stubble as in the FACE photo. He wears a fine black turtleneck; no necklace, no flowers, no objects. Head level, relaxed closed mouth, eyes looking straight ahead in the viewing direction. Vertical portrait from the chest up, free space above the head. Real editorial colour photograph, soft directional warm key light from the front of the face, natural skin texture, 85mm lens. Plain seamless warm off-white studio background, no text, no logos. ",
+      "references": [
+        "refs/zeljko/profil-levo.jpg",
+        "refs/zeljko/osnova-lice.jpg"
+      ]
+    },
+    {
+      "name": "profil-desno-b",
+      "prompt": "Edit image 1, the PROFILE photo. Keep the head, the face outline, the ear and the camera angle of image 1 unchanged, as if traced. Change only: the background, the clothing, and the haircut and stubble, which come from image 2, the FACE photo. Hair: dark brown and short as in the FACE photo, textured on top, closely faded on the sides, same hairline and temples as in the FACE photo. Light stubble as in the FACE photo. He wears a fine black turtleneck; no necklace, no flowers, no objects. Head level, relaxed closed mouth, eyes looking straight ahead in the viewing direction. Vertical portrait from the chest up, free space above the head. Real editorial colour photograph, soft directional warm key light from the front of the face, natural skin texture, 85mm lens. Plain seamless warm off-white studio background, no text, no logos. Do not change his facial features or the shape of his head in any way.",
+      "references": [
+        "refs/zeljko/profil-desno.jpg",
+        "refs/zeljko/osnova-lice.jpg"
+      ]
+    },
+    {
+      "name": "skoro-profil",
+      "prompt": "Image 1 is the PROFILE photo, image 2 is the FACE photo, image 3 only shows the wanted camera angle and pose. Reference roles. The PROFILE photo is a real, unretouched side view of the man and is the only truth for the shape of his head and his silhouette. The FACE photo is a real three-quarter close-up of the same man and is the truth for his current hair, hairline, temples, stubble, skin and age. He supplied both for his own avatar. TRACE THE SILHOUETTE FROM THE PROFILE PHOTO: the slope and curve of the forehead, the depth of the nose bridge, the length and angle of the nose and its rounded tip, the distance from nose to upper lip, the lips, the chin and its projection, the jaw line and its angle, the size, height and tilt of the ear, the height of the crown, the shape and depth of the back of the skull and the way it meets the neck. Do not idealise or average any of these: no straighter or shorter nose, no steeper forehead, no larger chin, no rounder skull. IMAGE TO MAKE: the head turned to the left, slightly past three-quarters towards profile, the same angle as in image 3, but with the true nose, forehead, chin, ear and skull shape of the man from images 1 and 2. Hair: dark brown and short as in the FACE photo, textured on top, closely faded on the sides, same hairline and temples as in the FACE photo. Light stubble as in the FACE photo. He wears a fine black turtleneck; no necklace, no flowers, no objects. Head level, relaxed closed mouth, eyes looking straight ahead in the viewing direction. Vertical portrait from the chest up, free space above the head. Real editorial colour photograph, soft directional warm key light from the front of the face, natural skin texture, 85mm lens. Plain seamless warm off-white studio background, no text, no logos. ",
+      "references": [
+        "refs/zeljko/profil-levo.jpg",
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/tri-cetvrt-bw.jpg"
+      ]
+    }
+  ]
+}
