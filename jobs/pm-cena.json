@@ -1,0 +1,19 @@
+{
+  "project": "pm-cena",
+  "model": "gpt-image-2",
+  "parallel": 2,
+  "defaults": {
+    "size": "1536x1536",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "fotelja",
+      "prompt": "Real studio product photograph for a premium furniture web shop, square format, medium format camera with an 80mm lens, large soft daylight source from the upper left, gentle long soft shadow on the floor, calm, precise, minimal. Seamless background and floor in one single very light warm grey, close to #EFEDEF, no horizon line, no props, no text, no logo, no labels. Subject: one modern lounge armchair in natural oat-beige boucle fabric with visible texture, rounded generous shape, short solid oak legs, seen from a slight three-quarter front angle, centred, completely inside the frame with generous empty space on all sides, filling about 68% of the image width. The chair looks expensive, soft and inviting. Neutral colours only."
+    },
+    {
+      "name": "fotelja-napred",
+      "prompt": "Real studio product photograph for a premium furniture web shop, square format, medium format camera with an 80mm lens, large soft daylight source from the upper left, gentle long soft shadow on the floor, calm, precise, minimal. Seamless background and floor in one single very light warm grey, close to #EFEDEF, no horizon line, no props, no text, no logo, no labels. Subject: one modern lounge armchair in natural oat-beige boucle fabric with visible texture, rounded generous shape, short solid oak legs, seen straight from the front, perfectly symmetrical, centred, completely inside the frame with generous empty space on all sides, filling about 66% of the image width. The chair looks expensive, soft and inviting. Neutral colours only."
+    }
+  ]
+}
