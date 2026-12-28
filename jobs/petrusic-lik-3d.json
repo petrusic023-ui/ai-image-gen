@@ -1,0 +1,36 @@
+{
+  "project": "petrusic-lik-3d",
+  "model": "gpt-image-2",
+  "parallel": 2,
+  "defaults": {
+    "size": "1536x1024",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "glava",
+      "prompt": "This is a CGI character, NOT a photograph. It must be obvious at first glance that it is a stylised 3D model rendered in Blender. An original adult character design: simplified sculpted planes, smooth matte clay-like skin without pores, wrinkles or photographic texture, slightly enlarged head, slightly larger clear eyes with simple irises, eyebrows as solid sculpted shapes, hair as one sculpted short-cropped mass with a few carved grooves, stubble only as a soft darker tint, clean soft edges, subtle subsurface glow, soft studio light. Modern, premium, a bit understated, for a design studio brand. Not childish, no exaggerated cartoon proportions, no plastic toy look. The character is a stylised avatar of the man in the reference photos, who supplied them for this purpose. The likeness must come from his real shapes, so exaggerate these slightly instead of averaging them out: long oval face; very high broad forehead; hairline receding deeply at both temples with a short central tuft; very short dark brown hair; ears that stand out clearly; straight thick low-set dark eyebrows; brown eyes with relaxed upper lids; straight nose with a soft rounded tip; thin upper lip, fuller lower lip, one corner of the mouth very slightly raised; narrow jaw; softly rounded chin; short stubble. Layout: one wide image with five separate busts of the same character side by side with clear gaps between them, busts cut cleanly at the upper chest and not touching, identical scale, eyes aligned on one horizontal line, in this order from left to right: straight front; three-quarter turned to his left; exact side profile; three-quarter turned to his right; back of the head. Neutral relaxed expression, no perspective distortion. Plain black crew-neck T-shirt. Plain even light warm grey background. No text, no labels, no lines, no logos, no glasses, no jewellery. ",
+      "references": [
+        "refs/zeljko/real_osmeh.jpg",
+        "refs/zeljko/real_kosulja.jpg",
+        "refs/zeljko/studio_majica.jpg"
+      ]
+    },
+    {
+      "name": "telo",
+      "prompt": "The first reference is this exact character: match its face, hair, materials and level of stylisation. This is a CGI character, NOT a photograph. It must be obvious at first glance that it is a stylised 3D model rendered in Blender. An original adult character design: simplified sculpted planes, smooth matte clay-like skin without pores, wrinkles or photographic texture, slightly enlarged head, slightly larger clear eyes with simple irises, eyebrows as solid sculpted shapes, hair as one sculpted short-cropped mass with a few carved grooves, stubble only as a soft darker tint, clean soft edges, subtle subsurface glow, soft studio light. Modern, premium, a bit understated, for a design studio brand. Not childish, no exaggerated cartoon proportions, no plastic toy look. The character is a stylised avatar of the man in the reference photos, who supplied them for this purpose. The likeness must come from his real shapes, so exaggerate these slightly instead of averaging them out: long oval face; very high broad forehead; hairline receding deeply at both temples with a short central tuft; very short dark brown hair; ears that stand out clearly; straight thick low-set dark eyebrows; brown eyes with relaxed upper lids; straight nose with a soft rounded tip; thin upper lip, fuller lower lip, one corner of the mouth very slightly raised; narrow jaw; softly rounded chin; short stubble. Layout: one wide image with three full-body figures of the same character side by side, whole figure visible from head to shoes, identical scale, feet on one ground line: straight front, exact side, back. Neutral A-pose, no perspective distortion, slim fit adult proportions with a slightly enlarged head. Plain black crew-neck T-shirt, dark grey slim trousers, plain white sneakers. Plain even light warm grey background. No text, no labels, no lines, no logos, no glasses, no jewellery. ",
+      "references": [
+        "output/petrusic-lik-3d/glava.png",
+        "refs/zeljko/real_osmeh.jpg"
+      ]
+    },
+    {
+      "name": "garderoba",
+      "prompt": "The first reference is this exact character: match its face, hair, materials and level of stylisation in all five figures. This is a CGI character, NOT a photograph. It must be obvious at first glance that it is a stylised 3D model rendered in Blender. An original adult character design: simplified sculpted planes, smooth matte clay-like skin without pores, wrinkles or photographic texture, slightly enlarged head, slightly larger clear eyes with simple irises, eyebrows as solid sculpted shapes, hair as one sculpted short-cropped mass with a few carved grooves, stubble only as a soft darker tint, clean soft edges, subtle subsurface glow, soft studio light. Modern, premium, a bit understated, for a design studio brand. Not childish, no exaggerated cartoon proportions, no plastic toy look. The character is a stylised avatar of the man in the reference photos, who supplied them for this purpose. The likeness must come from his real shapes, so exaggerate these slightly instead of averaging them out: long oval face; very high broad forehead; hairline receding deeply at both temples with a short central tuft; very short dark brown hair; ears that stand out clearly; straight thick low-set dark eyebrows; brown eyes with relaxed upper lids; straight nose with a soft rounded tip; thin upper lip, fuller lower lip, one corner of the mouth very slightly raised; narrow jaw; softly rounded chin; short stubble. Layout: one wide image with five full-body figures of the same character side by side, same head, same body, same neutral front-facing pose and scale, only the clothes change: 1 black turtleneck and dark grey trousers; 2 black crew-neck T-shirt and dark jeans; 3 dark navy button-up shirt and grey jeans; 4 navy blazer over an open-collar white shirt and dark trousers; 5 black T-shirt, dark trousers and round black sunglasses. White minimal sneakers for all. Clothes are clean simplified 3D garments with a few large folds. Plain even light warm grey background. No text, no labels, no lines, no logos, glasses only on figure 5, no jewellery. ",
+      "references": [
+        "output/petrusic-lik-3d/glava.png",
+        "refs/zeljko/real_osmeh.jpg"
+      ]
+    }
+  ]
+}
