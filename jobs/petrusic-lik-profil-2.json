@@ -1,0 +1,43 @@
+{
+  "project": "petrusic-lik-profil-2",
+  "model": "gpt-image-2",
+  "parallel": 4,
+  "defaults": {
+    "size": "1024x1536",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "desno-1",
+      "prompt": "Image 1 is a real side-view photo of the man, cut out and already placed at the exact size and position wanted in the final frame, facing right. Image 2 is a real close-up of the same man that shows his current haircut, hairline and stubble. He supplied both for his own avatar. TASK: finish image 1 as a studio portrait by retouching it, not by redrawing him. LOCKED, identical to image 1, as if traced on top of it: the complete outline of forehead, brow, nose bridge, nose, nostril, lips, chin, jaw and throat; the eye, eyebrow and ear with their exact size and position; the moles; and above all the outline of the BACK OF THE HEAD. His skull is short from front to back: the back of the head is fairly flat and rises almost straight up from the nape, only a short distance behind the ear. Never add volume behind the ear, never make the back of the head rounder or deeper, never make the crown higher than the top of the hair in image 1. CHANGE ONLY: 1) hair: dark brown, short and neat as in image 2, about one to two centimetres on top, faded sides, natural front hairline and temples as in image 2, staying inside the hair outline of image 1; 2) light two-day stubble as in image 2; 3) mouth relaxed and closed, neutral; 4) a black fine-knit turtleneck and shoulders continuing naturally from the neck, instead of the cut-off neckline and necklace; 5) even, natural, healthy skin colour without the red cast, soft warm directional studio light from the front of the face; 6) plain seamless warm off-white background. Real editorial photograph, natural skin texture, no text, no logos. ",
+      "references": [
+        "refs/zeljko/profil-vodic-desno.png",
+        "refs/zeljko/osnova-lice.jpg"
+      ]
+    },
+    {
+      "name": "desno-2",
+      "prompt": "Image 1 is a real side-view photo of the man, cut out and already placed at the exact size and position wanted in the final frame, facing right. Image 2 is a real close-up of the same man that shows his current haircut, hairline and stubble. He supplied both for his own avatar. TASK: finish image 1 as a studio portrait by retouching it, not by redrawing him. LOCKED, identical to image 1, as if traced on top of it: the complete outline of forehead, brow, nose bridge, nose, nostril, lips, chin, jaw and throat; the eye, eyebrow and ear with their exact size and position; the moles; and above all the outline of the BACK OF THE HEAD. His skull is short from front to back: the back of the head is fairly flat and rises almost straight up from the nape, only a short distance behind the ear. Never add volume behind the ear, never make the back of the head rounder or deeper, never make the crown higher than the top of the hair in image 1. CHANGE ONLY: 1) hair: dark brown, short and neat as in image 2, about one to two centimetres on top, faded sides, natural front hairline and temples as in image 2, staying inside the hair outline of image 1; 2) light two-day stubble as in image 2; 3) mouth relaxed and closed, neutral; 4) a black fine-knit turtleneck and shoulders continuing naturally from the neck, instead of the cut-off neckline and necklace; 5) even, natural, healthy skin colour without the red cast, soft warm directional studio light from the front of the face; 6) plain seamless warm off-white background. Real editorial photograph, natural skin texture, no text, no logos. Work conservatively: when in doubt, leave the pixels of the head exactly as they are in image 1. ",
+      "references": [
+        "refs/zeljko/profil-vodic-desno.png",
+        "refs/zeljko/osnova-lice.jpg"
+      ]
+    },
+    {
+      "name": "levo-1",
+      "prompt": "Image 1 is a real side-view photo of the man, cut out and already placed at the exact size and position wanted in the final frame, facing left. Image 2 is a real close-up of the same man that shows his current haircut, hairline and stubble. He supplied both for his own avatar. TASK: finish image 1 as a studio portrait by retouching it, not by redrawing him. LOCKED, identical to image 1, as if traced on top of it: the complete outline of forehead, brow, nose bridge, nose, nostril, lips, chin, jaw and throat; the eye, eyebrow and ear with their exact size and position; the moles; and above all the outline of the BACK OF THE HEAD. His skull is short from front to back: the back of the head is fairly flat and rises almost straight up from the nape, only a short distance behind the ear. Never add volume behind the ear, never make the back of the head rounder or deeper, never make the crown higher than the top of the hair in image 1. CHANGE ONLY: 1) hair: dark brown, short and neat as in image 2, about one to two centimetres on top, faded sides, natural front hairline and temples as in image 2, staying inside the hair outline of image 1; 2) light two-day stubble as in image 2; 3) mouth relaxed and closed, neutral; 4) a black fine-knit turtleneck and shoulders continuing naturally from the neck, instead of the cut-off neckline and necklace; 5) even, natural, healthy skin colour without the red cast, soft warm directional studio light from the front of the face; 6) plain seamless warm off-white background. Real editorial photograph, natural skin texture, no text, no logos. ",
+      "references": [
+        "refs/zeljko/profil-vodic-levo.png",
+        "refs/zeljko/osnova-lice.jpg"
+      ]
+    },
+    {
+      "name": "levo-2",
+      "prompt": "Image 1 is a real side-view photo of the man, cut out and already placed at the exact size and position wanted in the final frame, facing left. Image 2 is a real close-up of the same man that shows his current haircut, hairline and stubble. He supplied both for his own avatar. TASK: finish image 1 as a studio portrait by retouching it, not by redrawing him. LOCKED, identical to image 1, as if traced on top of it: the complete outline of forehead, brow, nose bridge, nose, nostril, lips, chin, jaw and throat; the eye, eyebrow and ear with their exact size and position; the moles; and above all the outline of the BACK OF THE HEAD. His skull is short from front to back: the back of the head is fairly flat and rises almost straight up from the nape, only a short distance behind the ear. Never add volume behind the ear, never make the back of the head rounder or deeper, never make the crown higher than the top of the hair in image 1. CHANGE ONLY: 1) hair: dark brown, short and neat as in image 2, about one to two centimetres on top, faded sides, natural front hairline and temples as in image 2, staying inside the hair outline of image 1; 2) light two-day stubble as in image 2; 3) mouth relaxed and closed, neutral; 4) a black fine-knit turtleneck and shoulders continuing naturally from the neck, instead of the cut-off neckline and necklace; 5) even, natural, healthy skin colour without the red cast, soft warm directional studio light from the front of the face; 6) plain seamless warm off-white background. Real editorial photograph, natural skin texture, no text, no logos. Work conservatively: when in doubt, leave the pixels of the head exactly as they are in image 1. ",
+      "references": [
+        "refs/zeljko/profil-vodic-levo.png",
+        "refs/zeljko/osnova-lice.jpg"
+      ]
+    }
+  ]
+}
