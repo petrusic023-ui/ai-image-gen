@@ -1,0 +1,37 @@
+{
+  "project": "pm-storiji-uvod",
+  "model": "gpt-image-2",
+  "parallel": 2,
+  "defaults": {
+    "size": "1152x2048",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "uvod-grupa",
+      "references": [
+        "output/pm-storiji-usluge/1-sajtovi-b.png",
+        "output/pm-storiji-usluge/2-seo.png",
+        "output/pm-storiji-usluge/3-content-b.png",
+        "output/pm-storiji-usluge/4-google-ads.png",
+        "output/pm-storiji-usluge/5-meta-ads-b.png",
+        "output/pm-storiji-usluge/6-graficki-dizajn.png",
+        "output/pm-storiji-usluge/7-foto-i-video-b.png"
+      ],
+      "prompt": "Real studio still-life photograph, vertical 9:16 story format, medium format camera, 80mm lens, straight frontal view, large soft light source from the upper left, gentle soft shadows, handmade matte materials with fine natural texture, calm, precise, Swiss-poster minimalism. Strict palette: near-black #0A0A0A background, matte white, a little charcoal grey and pale wood, and one single accent colour, deep magenta purple #9E1F78, matte, which appears exactly once on each of the seven objects and nowhere else. Subject: seven objects as one tight, well balanced group portrait on a single long low white plaster plinth, scaled to similar visual size, standing close together, some slightly overlapping, tall ones at the back, low ones in front, every object fully recognisable. The seven objects, taken from the seven reference photographs, same design and same materials: (1) a small low relief of a web page made of thick white cardboard with one purple pill-shaped button; (2) a short row of blank white hardcover books with one purple book; (3) a few upright blank white cards with one purple card in front; (4) a round analogue gauge with a white dial, short black tick marks, no numerals, brushed steel rim and a purple needle; (5) a white ceramic jug in front of a small curved sheet of purple paper, with a black smartphone upright on a tiny black tripod beside it, its screen showing the same jug; (6) a fan of paper colour swatches in white and greys with one purple swatch, lying on a blank white envelope; (7) a small wooden stool with a round purple seat, next to a small black camera. Composition is important because text will be printed on it later: everything sits in one horizontal band between 30% and 57% of the image height, centred, spanning about 88% of the image width, with clear space to both side edges, nothing cropped. The top 29% and the bottom 42% of the image are completely empty, smooth, seamless near-black with no objects and no texture. No people, no hands. Photorealistic photograph, not a 3D render, not an illustration. No text, no letters, no numbers, no logos, no brand marks, no icons, no watermark, no glow."
+    },
+    {
+      "name": "uvod-polica",
+      "references": [
+        "output/pm-storiji-usluge/1-sajtovi-b.png",
+        "output/pm-storiji-usluge/2-seo.png",
+        "output/pm-storiji-usluge/3-content-b.png",
+        "output/pm-storiji-usluge/4-google-ads.png",
+        "output/pm-storiji-usluge/5-meta-ads-b.png",
+        "output/pm-storiji-usluge/6-graficki-dizajn.png",
+        "output/pm-storiji-usluge/7-foto-i-video-b.png"
+      ],
+      "prompt": "Real studio still-life photograph, vertical 9:16 story format, medium format camera, 80mm lens, straight frontal view, large soft light source from the upper left, gentle soft shadows, handmade matte materials with fine natural texture, calm, precise, Swiss-poster minimalism. Strict palette: near-black #0A0A0A background, matte white, a little charcoal grey and pale wood, and one single accent colour, deep magenta purple #9E1F78, matte, which appears exactly once on each of the seven objects and nowhere else. Subject: one single wide wall-mounted shelf unit made of thin matte black panels, divided into seven compartments, four in the top row and three wider ones in the bottom row, softly lit inside. Each compartment holds exactly one of the seven objects, scaled to fill it calmly, every object fully recognisable. The seven objects, taken from the seven reference photographs, same design and same materials: (1) a small low relief of a web page made of thick white cardboard with one purple pill-shaped button; (2) a short row of blank white hardcover books with one purple book; (3) a few upright blank white cards with one purple card in front; (4) a round analogue gauge with a white dial, short black tick marks, no numerals, brushed steel rim and a purple needle; (5) a white ceramic jug in front of a small curved sheet of purple paper, with a black smartphone upright on a tiny black tripod beside it, its screen showing the same jug; (6) a fan of paper colour swatches in white and greys with one purple swatch, lying on a blank white envelope; (7) a small wooden stool with a round purple seat, next to a small black camera. Composition is important because text will be printed on it later: everything sits in one horizontal band between 30% and 57% of the image height, centred, spanning about 88% of the image width, with clear space to both side edges, nothing cropped. The top 29% and the bottom 42% of the image are completely empty, smooth, seamless near-black with no objects and no texture. No people, no hands. Photorealistic photograph, not a 3D render, not an illustration. No text, no letters, no numbers, no logos, no brand marks, no icons, no watermark, no glow."
+    }
+  ]
+}
