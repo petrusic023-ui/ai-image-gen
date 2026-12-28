@@ -1,0 +1,66 @@
+{
+  "project": "petrusic-kadrovi",
+  "model": "gpt-image-2",
+  "parallel": 6,
+  "defaults": {
+    "size": "1152x2048",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "studio-stolica",
+      "prompt": "The two photos of the man (full photo and close-up of the same photo) are one real person who supplied them for his own personal-brand avatar; this exact look is approved. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, skin and small skin marks, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not raise the forehead, do not make him older, heavier or more generic. Even when the face is small in the frame it must be sharp and clearly him. Vertical 9:16 frame. IMPORTANT COMPOSITION: the top 45 percent of the frame is calm empty background without objects, reserved for a headline; the top of his head is at about 46 percent of the frame height, horizontally centred. SCENE: a dark, almost black photo studio. He sits relaxed on a simple tall black stool, turned three-quarters, one foot on the footrest, forearms resting on his thighs, hands loosely together, looking straight into the lens with calm confidence. Whole figure visible including the shoes, floor visible below. One soft spotlight from above makes a gentle pool of light on the dark floor, thin cool rim light on hair and shoulders separates him from the dark background. Black fine-knit turtleneck, dark charcoal trousers, clean white minimal sneakers. Real high-end commercial photograph, natural skin texture, crisp focus on his eyes, clean elegant composition for a premium web-design studio. Natural hands with five fingers, relaxed; never reaching towards the camera, no gestures. No text, no logos, no brand marks, no other people. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "depth": true
+    },
+    {
+      "name": "studio-krupno",
+      "prompt": "The two photos of the man (full photo and close-up of the same photo) are one real person who supplied them for his own personal-brand avatar; this exact look is approved. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, skin and small skin marks, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not raise the forehead, do not make him older, heavier or more generic. Even when the face is small in the frame it must be sharp and clearly him. Vertical 9:16 frame. IMPORTANT COMPOSITION: top 40 percent calm empty dark background reserved for a headline; the top of his head at about 41 percent of the frame height, centred. SCENE: the same dark photo studio, tighter shot from the chest up, he sits with arms crossed, head turned slightly to one side, eyes to the lens, serious but warm. Dramatic soft key light from the side, thin rim light on the other side. Black fine-knit turtleneck. Real high-end commercial photograph, natural skin texture, crisp focus on his eyes, clean elegant composition for a premium web-design studio. Natural hands with five fingers, relaxed; never reaching towards the camera, no gestures. No text, no logos, no brand marks, no other people. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "depth": true
+    },
+    {
+      "name": "sto-laptop",
+      "prompt": "The two photos of the man (full photo and close-up of the same photo) are one real person who supplied them for his own personal-brand avatar; this exact look is approved. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, skin and small skin marks, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not raise the forehead, do not make him older, heavier or more generic. Even when the face is small in the frame it must be sharp and clearly him. Vertical 9:16 frame. IMPORTANT COMPOSITION: the top 45 percent of the frame is calm empty background without objects, reserved for a headline; the top of his head is at about 46 percent of the frame height, horizontally centred. SCENE: a bright white and warm light-grey seamless photo studio. He stands behind a simple white desk with thin legs, leaning on it with both hands resting flat on the table top, an open plain silver laptop and a small stack of paper samples on the desk, looking into the lens with a relaxed half smile. The desk is fully visible, his legs visible under it, soft shadow on the floor. Black fine-knit turtleneck, dark charcoal trousers, clean white minimal sneakers. Real high-end commercial photograph, natural skin texture, crisp focus on his eyes, clean elegant composition for a premium web-design studio. Natural hands with five fingers, relaxed; never reaching towards the camera, no gestures. No text, no logos, no brand marks, no other people. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "depth": true
+    },
+    {
+      "name": "sto-krupno",
+      "prompt": "The two photos of the man (full photo and close-up of the same photo) are one real person who supplied them for his own personal-brand avatar; this exact look is approved. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, skin and small skin marks, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not raise the forehead, do not make him older, heavier or more generic. Even when the face is small in the frame it must be sharp and clearly him. Vertical 9:16 frame. IMPORTANT COMPOSITION: top 42 percent calm empty light background reserved for a headline; the top of his head at about 43 percent of the frame height, centred. SCENE: bright modern studio office, out-of-focus warm light-grey wall behind him. He sits at a white desk with an open plain laptop in front of him, forearms on the table, hands folded, friendly genuine smile, eyes to the lens, chest-up to table level. Black fine-knit turtleneck. Real high-end commercial photograph, natural skin texture, crisp focus on his eyes, clean elegant composition for a premium web-design studio. Natural hands with five fingers, relaxed; never reaching towards the camera, no gestures. No text, no logos, no brand marks, no other people. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "depth": true
+    },
+    {
+      "name": "kancelarija-prozor",
+      "prompt": "The two photos of the man (full photo and close-up of the same photo) are one real person who supplied them for his own personal-brand avatar; this exact look is approved. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, skin and small skin marks, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not raise the forehead, do not make him older, heavier or more generic. Even when the face is small in the frame it must be sharp and clearly him. Vertical 9:16 frame. IMPORTANT COMPOSITION: the top 45 percent of the frame is calm empty background without objects, reserved for a headline; the top of his head is at about 46 percent of the frame height, horizontally centred. SCENE: an airy modern design office with large windows, soft daylight, light walls, blurred desks and plants far in the background. He stands at the window, body turned three-quarters away, hands in his trouser pockets, looking out to the left, thoughtful, seen from the knees up. Black fine-knit turtleneck, dark charcoal trousers, clean white minimal sneakers. Real high-end commercial photograph, natural skin texture, crisp focus on his eyes, clean elegant composition for a premium web-design studio. Natural hands with five fingers, relaxed; never reaching towards the camera, no gestures. No text, no logos, no brand marks, no other people. ",
+      "references": [
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "depth": true
+    },
+    {
+      "name": "kancelarija-profil",
+      "depth": true,
+      "references": [
+        "refs/zeljko/profil-vodic-kanc.png",
+        "refs/zeljko/osnova-lice.jpg",
+        "refs/zeljko/osnova.jpg"
+      ],
+      "prompt": "Image 1 is a real side-view photo of the man, already cut out and placed at the exact size and position wanted in the final frame, facing left. Images 2 and 3 are one real photo of the same man showing his current look. He supplied all of them for his own avatar. TASK: build a finished photograph around the head in image 1. LOCKED, as if traced from image 1: the outline of forehead, brow, nose bridge, nose, lips, chin, jaw and throat, the position and size of eye and ear, and the outline of the back of the head, which is fairly flat and rises almost straight up from the nape, only a short distance behind the ear; never add volume behind the ear or on the crown. TAKE FROM IMAGES 2 AND 3: his present age and maturity, the hair: dark brown, about two centimetres and textured on top, the sides short but clearly dark and evenly covered (not shaved to the skin), natural front hairline and temples, sideburns; light two-day stubble along the jaw, chin and upper lip; skin tone. Mouth relaxed and closed, neutral calm expression, eye open and looking left. SCENE: an airy modern design office, tall window on the left giving soft directional daylight on his face with gentle shadow towards the back of the head, light walls and blurred desks and plants far in the background, very shallow depth of field. Shot from the waist up in exact profile, standing, arms relaxed down, hands out of frame. Black fine-knit turtleneck. The upper 40 percent of the frame above his head is calm light wall reserved for a headline. Real high-end commercial photograph, natural skin texture, 85mm lens. No text, no logos, no other people."
+    }
+  ]
+}
