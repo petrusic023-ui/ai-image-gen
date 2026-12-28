@@ -1,0 +1,26 @@
+{
+  "project": "pm-storiji-uvod-3",
+  "model": "gpt-image-2",
+  "parallel": 2,
+  "defaults": {
+    "size": "1152x2048",
+    "quality": "high",
+    "input_fidelity": "high"
+  },
+  "images": [
+    {
+      "name": "ruke-7a",
+      "references": [
+        "output/pm-storiji-uvod-2/ruke-a.png"
+      ],
+      "prompt": "Edit the reference photograph. Keep absolutely everything as it is: the same camera, framing, light grey background, the same purple disc cut into seven wedges, the same six hands and sleeves in the same positions. Add exactly ONE more person: a seventh forearm with a rolled white sleeve that enters from the left edge of the frame just below the lowest arm on that side, runs diagonally up toward the disc, and places its fingertips on the lowest wedge at the bottom of the disc, the only wedge that nobody touches yet. The new hand is anatomically correct with five fingers, natural skin, same scale, same light and same soft shadow as the others. It does not cover the other hands. After the edit there are seven hands and every one of the seven wedges is touched by one hand. Everything below 62% of the image height stays empty smooth light grey. Photorealistic photograph. No text, no logos, no jewellery, no watches."
+    },
+    {
+      "name": "ruke-7b",
+      "references": [
+        "output/pm-storiji-uvod-2/ruke-a.png"
+      ],
+      "prompt": "Edit the reference photograph. Keep absolutely everything as it is: the same camera, framing, light grey background, the same purple disc cut into seven wedges, the same six hands and sleeves in the same positions. Add exactly ONE more person: a seventh forearm with a rolled white sleeve that enters from the right edge of the frame just below the lowest arm on that side, runs diagonally up toward the disc, and places its fingertips on the lowest wedge at the bottom of the disc, the only wedge that nobody touches yet. The new hand is anatomically correct with five fingers, natural skin, same scale, same light and same soft shadow as the others. It does not cover the other hands. After the edit there are seven hands and every one of the seven wedges is touched by one hand. Everything below 62% of the image height stays empty smooth light grey. Photorealistic photograph. No text, no logos, no jewellery, no watches."
+    }
+  ]
+}
