@@ -1,0 +1,138 @@
+{
+  "project": "pm-znak-stoji-2",
+  "model": "gpt-image-2",
+  "parallel": 5,
+  "defaults": {
+    "size": "1152x2048",
+    "quality": "high",
+    "input_fidelity": "high"
+  },
+  "images": [
+    {
+      "name": "staklo",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: the mark is a real sculpture of solid polished glass, deep ruby and violet, thick rounded ribbons, light refracts inside it and throws glowing red and magenta caustics onto the dark wall right behind it. Strong soft backlight, black surroundings. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "hrom",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: the mark is made of polished liquid chrome with thick rounded ribbons, mirror reflections of long magenta and violet studio light strips, floating in front of a pitch black background with very soft violet haze. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "svila",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: heavy satin fabric in deep magenta purple covers the whole frame and is stretched tightly over the mark, so the mark is visible only as a smooth raised relief under the fabric, with fine folds pulling away from it to the edges, bright pink-white highlights on the ridges and almost black shadows, low side light. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "neon",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: the mark is a real neon sign made of glowing glass tubes that follow the ribbons, white-hot pink cores with a magenta glow, mounted on a wet black brick wall at night, thin rain, small water drops, strong reflections of the light on the wet bricks and in a dark puddle at the very bottom. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "cvet",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: the whole frame is a dense bed of fresh velvety petals and flower heads, dark violet almost black dahlias and peonies seen from the top, and the mark is laid out in luminous fresh petals in white and pale pink that lie exactly on the shape. Soft studio light from the upper left, macro detail, tiny dew drops. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "folija",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: macro view of thick deep violet cotton paper with visible fibres, the mark is hot foil stamped into it in shiny metallic magenta and red foil, slightly debossed with crisp edges, low grazing light from the left makes the foil flash and the paper texture visible. The lower third of the frame stays dark, calm and almost empty. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "sajt",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: in a dark studio, several large thin sheets of frosted glass float in parallel behind each other, each one a website window with rounded corners, a slim top bar with three small dots and simple empty glowing blocks as layout, no writing at all. The mark glows in white in front of the central sheet, magenta and violet light shines through the glass edges, soft depth of field. The lower third of the frame stays dark, calm and almost empty. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "prodavnica",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: a luxurious matte black shopping bag stands exactly frontal and fills most of the frame width, thick satin rope handles in magenta at the top, the mark is printed on its front in shiny metallic magenta foil. Behind it soft violet light and a second bag and a gift box with a satin ribbon blurred in the dark. The lower third of the frame stays dark, calm and almost empty. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "google",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: the whole frame is filled with hundreds of identical small matte black spheres lying next to each other in a perfect grid seen from the top, all dark and unlit. Only in the centre a much larger space is lit: there the mark glows in bright white and magenta, and its light falls on the neighbouring spheres and fades out quickly to darkness. The lower third of the frame stays dark, calm and almost empty. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "oglasi",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: a futuristic city street at night after rain, exactly frontal view between dark buildings, in the middle a gigantic glowing holographic light sculpture of the mark hangs above the street, white and magenta, its light reflects on the wet asphalt and in the dark glass facades, tiny silhouettes of people far below look up at it, long red car light trails. The lower third of the frame stays dark, calm and almost empty. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "foto",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: extreme close-up of a professional camera lens exactly from the front, concentric dark glass elements with iridescent coating in violet, magenta and red that fill the frame, and the mark appears as a crisp bright white reflection deep inside the centre of the glass. The lower third of the frame stays dark, calm and almost empty. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "video",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: a dark cinema hall with fine haze, a powerful projector shines exactly towards the viewer through the shape of the mark, so the ribbons are blazing white light and hundreds of long volumetric light rays in magenta, violet and red radiate from the mark through the haze to all sides, dark silhouettes of a few audience heads at the very bottom. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "tim",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: hundreds of fine glowing silk threads in violet, magenta and red come from all edges of the frame, flow in elegant smooth curves towards the centre and weave together into the mark, which is made of dense shining white and pink threads. Black background, long exposure light painting look. The lower third of the frame stays dark, calm and almost empty. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "prah",
+      "prompt": "Image 1 is the exact layout guide for this vertical frame: a logo mark, a sphere built only from curved ribbon bands with open gaps between them, plus two small flying figures at its lower right, already placed at the final size and position. Image 2 is the same mark in close-up and shows its exact shape. KEEP the outline, every ribbon, every gap, the two small figures, the size and the position of the mark identical to image 1. The mark is seen exactly from the front, not rotated, not tilted, no perspective, not cropped. Replace the flat grey background and the flat white fill with this scene: an explosion of extremely fine coloured powder in magenta, violet and red frozen in the air behind the mark on a black background, the mark itself is a matte white porcelain sculpture with thick rounded ribbons, sharp studio side light, floating powder particles around it. Colour world of the whole image: near black, deep violet #3B0D4F, magenta purple #9E1F78 and small accents of warm red #D3202F. High-end art-directed image for a luxury brand campaign, physically correct materials, cinematic light, rich deep shadows, extremely fine detail, elegant and calm composition. Absolutely no text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic.png",
+        "refs/pm/znak-krupno.png"
+      ],
+      "depth": true
+    }
+  ]
+}
