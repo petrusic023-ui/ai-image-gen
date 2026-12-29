@@ -1,0 +1,62 @@
+{
+  "project": "pm-znak-stoji-3",
+  "model": "gpt-image-2",
+  "parallel": 5,
+  "defaults": {
+    "size": "1152x2048",
+    "quality": "high",
+    "input_fidelity": "high"
+  },
+  "images": [
+    {
+      "name": "foto",
+      "prompt": "Image 1 is the exact layout guide: it fixes the size and position of the logo mark in this vertical frame. The sphere of the mark is LARGE, its diameter is 46% of the frame width, and its centre is exactly in the centre of the frame, horizontally and vertically. Image 2 shows the exact shape of the mark in close-up. Image 3 is the approved scene, light, materials and colours. Create the scene of image 3 again, but move the camera and rebuild the composition so that the mark has exactly the size and position of image 1. Do not make the mark smaller or bigger than in image 1. Keep every ribbon, every gap and the two small figures of the mark identical to image 2, exactly frontal, no perspective. Scene: a professional camera lens exactly from the front, seen very close, concentric dark glass rings with iridescent violet, magenta and red coating. The mark is a crisp bright white reflection in the big central dark glass, the iridescent rings run around it and reach the edges of the frame. High-end art-directed luxury campaign image, physically correct materials, cinematic light, deep shadows, razor sharp fine detail. No text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic-2.png",
+        "refs/pm/znak-krupno.png",
+        "output/pm-znak-stoji-2/foto.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "prodavnica",
+      "prompt": "Image 1 is the exact layout guide: it fixes the size and position of the logo mark in this vertical frame. The sphere of the mark is LARGE, its diameter is 46% of the frame width, and its centre is exactly in the centre of the frame, horizontally and vertically. Image 2 shows the exact shape of the mark in close-up. Image 3 is the approved scene, light, materials and colours. Create the scene of image 3 again, but move the camera and rebuild the composition so that the mark has exactly the size and position of image 1. Do not make the mark smaller or bigger than in image 1. Keep every ribbon, every gap and the two small figures of the mark identical to image 2, exactly frontal, no perspective. Scene: a matte black luxury shopping bag exactly frontal, it is so close that it fills about 88% of the frame width and stands on a dark floor, magenta satin rope handles are fully visible above the mark, violet and magenta light behind the bag, a gift box with a magenta satin ribbon at the right edge, out of focus. The mark on the bag is printed in bright shiny metallic magenta foil that catches the light. High-end art-directed luxury campaign image, physically correct materials, cinematic light, deep shadows, razor sharp fine detail. No text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic-2.png",
+        "refs/pm/znak-krupno.png",
+        "output/pm-znak-stoji-2/prodavnica.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "sajt",
+      "prompt": "Image 1 is the exact layout guide: it fixes the size and position of the logo mark in this vertical frame. The sphere of the mark is LARGE, its diameter is 46% of the frame width, and its centre is exactly in the centre of the frame, horizontally and vertically. Image 2 shows the exact shape of the mark in close-up. Image 3 is the approved scene, light, materials and colours. Create the scene of image 3 again, but move the camera and rebuild the composition so that the mark has exactly the size and position of image 1. Do not make the mark smaller or bigger than in image 1. Keep every ribbon, every gap and the two small figures of the mark identical to image 2, exactly frontal, no perspective. Scene: one large frosted glass website window exactly frontal, about 90% of the frame width, rounded corners, slim top bar with three small dots, a few simple empty glowing layout blocks around the mark, no writing. The mark glows bright white in front of it. Behind it at the sides the edges of more glass windows in violet, magenta and red light, reflections on the dark floor. High-end art-directed luxury campaign image, physically correct materials, cinematic light, deep shadows, razor sharp fine detail. No text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic-2.png",
+        "refs/pm/znak-krupno.png",
+        "output/pm-znak-stoji-2/sajt.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "video",
+      "prompt": "Image 1 is the exact layout guide: it fixes the size and position of the logo mark in this vertical frame. The sphere of the mark is LARGE, its diameter is 46% of the frame width, and its centre is exactly in the centre of the frame, horizontally and vertically. Image 2 shows the exact shape of the mark in close-up. Image 3 is the approved scene, light, materials and colours. Create the scene of image 3 again, but move the camera and rebuild the composition so that the mark has exactly the size and position of image 1. Do not make the mark smaller or bigger than in image 1. Keep every ribbon, every gap and the two small figures of the mark identical to image 2, exactly frontal, no perspective. Scene: dark cinema hall with fine haze, a projector shines towards the viewer through the shape of the mark, the ribbons are blazing white light, long volumetric rays in magenta, violet and red radiate from the mark to all sides, dark silhouettes of audience heads at the very bottom. High-end art-directed luxury campaign image, physically correct materials, cinematic light, deep shadows, razor sharp fine detail. No text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic-2.png",
+        "refs/pm/znak-krupno.png",
+        "output/pm-znak-stoji-2/video.png"
+      ],
+      "depth": true
+    },
+    {
+      "name": "staklo",
+      "prompt": "Image 1 is the exact layout guide: it fixes the size and position of the logo mark in this vertical frame. The sphere of the mark is LARGE, its diameter is 46% of the frame width, and its centre is exactly in the centre of the frame, horizontally and vertically. Image 2 shows the exact shape of the mark in close-up. Image 3 is the approved scene, light, materials and colours. Create the scene of image 3 again, but move the camera and rebuild the composition so that the mark has exactly the size and position of image 1. Do not make the mark smaller or bigger than in image 1. Keep every ribbon, every gap and the two small figures of the mark identical to image 2, exactly frontal, no perspective. Scene: the mark as a sculpture of solid polished ruby and violet glass with thick rounded ribbons, light refracts inside it, thin glowing red and magenta caustics on the black wall right behind it. The mark keeps a clear dark distance to the frame edges. High-end art-directed luxury campaign image, physically correct materials, cinematic light, deep shadows, razor sharp fine detail. No text, no letters, no numbers, no other logos, no watermark, no frame.",
+      "references": [
+        "refs/pm/znak-vodic-2.png",
+        "refs/pm/znak-krupno.png",
+        "output/pm-znak-stoji-2/staklo.png"
+      ],
+      "depth": true
+    }
+  ]
+}
