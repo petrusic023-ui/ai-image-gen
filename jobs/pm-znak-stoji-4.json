@@ -1,0 +1,27 @@
+{
+  "project": "pm-znak-stoji-4",
+  "model": "gpt-image-2",
+  "parallel": 4,
+  "defaults": {
+    "size": "1152x2048",
+    "quality": "high"
+  },
+  "images": [
+    {
+      "name": "telefon",
+      "prompt": "Photorealistic product render. Vertical 9:16. A modern black titanium smartphone seen from the front, standing almost upright with a very slight natural rotation of two degrees, so large that only its upper part fits in the frame: the top edge of the phone is about 12% below the top of the image, the left edge about 11% from the left, the right edge about 11% from the right, the bottom of the phone is cut off by the lower image edge. The screen is completely switched off, pure black #050505, perfectly empty, with a small pill shaped camera cut-out at the top centre. One thin elegant rim light runs along the top and the left metal edge. Background: plain dark charcoal gradient. Extremely minimal brand identity mockup in the style of a premium Swiss design studio, razor sharp, physically correct soft light, lots of empty space. No text, no letters, no numbers, no icons, no logos, no watermark."
+    },
+    {
+      "name": "vizitke",
+      "prompt": "Photorealistic product render. Vertical 9:16, exact top-down view. Background is one plain very light warm grey surface #F5F4F5, no texture, no horizon. In the exact centre of the frame lies one matte black business card in landscape format, perfectly horizontal and parallel to the frame, about 74% of the image width, completely blank, with a thin deep magenta #9E1F78 painted edge visible at its lower side. Under it, slightly shifted to the upper right, a second blank white card. One soft directional light from the upper left, a clean precise shadow to the lower right. Extremely minimal brand identity mockup in the style of a premium Swiss design studio, razor sharp, physically correct soft light, lots of empty space. No text, no letters, no numbers, no icons, no logos, no watermark."
+    },
+    {
+      "name": "kesa",
+      "prompt": "Photorealistic product render. Vertical 9:16. Background is one plain very light warm grey studio #F5F4F5 with almost invisible horizon. In the centre stands one paper shopping bag, exactly frontal, smooth matte deep magenta #9E1F78, about 62% of the image width and 50% of the image height, crisp folded edges, two thin black cord handles on top. The front side is completely blank and its centre is in the exact centre of the image. One soft directional light from the upper left, clean soft shadow on the floor to the right. Extremely minimal brand identity mockup in the style of a premium Swiss design studio, razor sharp, physically correct soft light, lots of empty space. No text, no letters, no numbers, no icons, no logos, no watermark."
+    },
+    {
+      "name": "tabla",
+      "prompt": "Photorealistic product render. Vertical 9:16. A perfectly plain white plaster facade in hard sunlight, camera exactly frontal to the sign. In the exact centre of the image one round flat shop sign, matte black disc, perfectly circular, diameter about 48% of the image width, mounted on a short thin black arm that comes from the left wall edge. The sign is completely blank. It throws one crisp long diagonal shadow on the white wall to the lower right. Only white, black and the shadow. Extremely minimal brand identity mockup in the style of a premium Swiss design studio, razor sharp, physically correct soft light, lots of empty space. No text, no letters, no numbers, no icons, no logos, no watermark."
+    }
+  ]
+}
