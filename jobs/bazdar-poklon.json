@@ -1,0 +1,86 @@
+{
+ "project": "bazdar-poklon",
+ "model": "gpt-image-2",
+ "parallel": 7,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high",
+  "input_fidelity": "high"
+ },
+ "images": [
+  {
+   "name": "kutija-prazna",
+   "size": "1152x2048",
+   "references": [
+    "refs/bazdar/scena-9x16.png"
+   ],
+   "prompt": "Edit this photo. 1) The flat grey bands at the top and at the bottom are empty canvas: replace them by naturally continuing the photograph, above with the dark car interior (backrest, dark door pillar, window light on the right), below with the black leather seat cushion in soft shadow. 2) Remove every product and the small paper card from the gift box: no bottles, no spray heads, no cloths, no sponge, no brushes, no card. The open matte black gift box stays completely empty, lined with softly crumpled burgundy tissue paper that covers its whole inside. Keep the box, its rim, the burgundy ribbon and bow, the seat, the steering wheel and the light exactly where they are, same size, same perspective, pixel aligned with the input. Photorealistic. No text, no logos."
+  },
+  {
+   "name": "sediste",
+   "size": "1152x2048",
+   "references": [
+    "output/bazdar-poklon/kutija-prazna.png"
+   ],
+   "prompt": "Edit this photo: remove the gift box completely, together with its ribbon, bow, tissue paper and the burgundy fabric in the lower left corner. Behind it is the empty black perforated leather car seat with fine tan contrast stitching, seen from the same angle, in the same warm dim light. Keep the camera, framing, crop, perspective, every edge, every seam, the light and the background EXACTLY identical to the input image, pixel aligned, as if photographed from the same locked tripod a minute later. No objects on the seat. No text, no logos."
+  },
+  {
+   "name": "ventil-prljav",
+   "size": "1152x2048",
+   "references": [
+    "refs/bazdar/scena.png"
+   ],
+   "prompt": "Use the reference only for the car, materials and light, not for the composition. Vertical macro photo of the centre dashboard air vents of a neglected car. One large rectangular matte black air vent with seven clean horizontal slats fills the middle of the frame, about 85 percent of the frame width, seen almost exactly from the front with a slight angle from below left. Around it a satin dark trim frame, above it the soft-touch dashboard edge with tan stitching, below it a smooth matte black plastic panel. The car has not been cleaned for months: a thick clearly visible layer of pale grey dust and lint lies on every slat, in the corners, in the seams and on the panel, with dull greyish plastic, a few crumbs, one dried water mark. The dust must be obvious at first glance even on a small phone. The upper quarter of the frame is darker and calm. Same car as in the reference photo: dark premium interior, black leather with fine tan contrast stitching, matte black soft-touch plastic, warm low sunlight coming from the right side window, deep soft shadows. Photorealistic high-end commercial photograph, natural lens, physically correct light, razor sharp fine detail in the focus plane. No people, no hands, no text, no letters, no logos, no brand marks, no watermark."
+  },
+  {
+   "name": "ventil-cist",
+   "size": "1152x2048",
+   "references": [
+    "output/bazdar-poklon/ventil-prljav.png"
+   ],
+   "prompt": "Edit this photo: the same air vent and dashboard after professional interior detailing. Remove all dust, lint, crumbs, marks and dullness. The slats, frame, seams and panel are perfectly clean, deep rich matte black with a fresh natural satin finish, not shiny, not wet. Keep the camera, framing, crop, perspective, every edge, every seam, the light and the background EXACTLY identical to the input image, pixel aligned, as if photographed from the same locked tripod a minute later. No text, no logos."
+  },
+  {
+   "name": "konzola-prljava",
+   "size": "1152x2048",
+   "references": [
+    "refs/bazdar/scena.png"
+   ],
+   "prompt": "Use the reference only for the car, materials and light, not for the composition. Vertical close-up photo looking down at about 45 degrees onto the centre console of a neglected car: automatic gear selector with a black leather boot in the upper part, one empty round cup holder at the lower right, and in the middle and lower left one large smooth matte black plastic console surface that fills more than half of the frame. That surface is dirty: two dried sticky brown coffee rings, dried coffee splashes and one long drip, a dull layer of pale grey dust with a smeared finger trace, biscuit crumbs in the seams. The dirt must be obvious at first glance even on a small phone, but realistic, not disgusting. The upper quarter of the frame is darker and calm. Same car as in the reference photo: dark premium interior, black leather with fine tan contrast stitching, matte black soft-touch plastic, warm low sunlight coming from the right side window, deep soft shadows. Photorealistic high-end commercial photograph, natural lens, physically correct light, razor sharp fine detail in the focus plane. No people, no hands, no text, no letters, no logos, no brand marks, no watermark."
+  },
+  {
+   "name": "konzola-cista",
+   "size": "1152x2048",
+   "references": [
+    "output/bazdar-poklon/konzola-prljava.png"
+   ],
+   "prompt": "Edit this photo: the same centre console after professional interior detailing. Remove all coffee rings, splashes, drips, dust, smears and crumbs. The plastic is perfectly clean, deep rich matte black with a fresh natural satin finish, not shiny, not wet, seams clean, cup holder clean, leather boot nourished. Keep the camera, framing, crop, perspective, every edge, every seam, the light and the background EXACTLY identical to the input image, pixel aligned, as if photographed from the same locked tripod a minute later. No text, no logos."
+  },
+  {
+   "name": "sto",
+   "size": "1152x2048",
+   "prompt": "Vertical top-down photo of an empty dark walnut wooden table, camera looking straight down, fine natural grain running vertically, slightly worn satin finish, moody warm light falling softly from the upper left, gentle vignette towards the corners. Completely empty table, nothing on it. Photorealistic high-end commercial photograph, razor sharp grain. No text, no logos, no watermark."
+  },
+  {
+   "name": "pokloni",
+   "size": "2048x1152",
+   "prompt": "Product cut-out sheet, camera looking straight down (top view flat lay), six separate objects arranged in a clean grid of 3 columns and 2 rows with wide empty space between them, nothing overlaps, nothing touches the edge. Background: one completely flat uniform pure green colour #00C853, no gradient, no shadows on the background, no texture. Objects, each lit softly from the upper left: top row: 1) a neat folded pair of men's charcoal grey wool socks with a paper-free burgundy band around them, 2) a neatly rolled navy blue silk tie, 3) a brown leather men's wallet, closed. Bottom row: 4) a folded pair of men's socks, beige with dark brown diamond pattern, 5) a black square opaque bottle of men's cologne lying on its back, plain with no label, 6) a modern unbranded black car key fob with chrome edge, a folded metal key and a small steel key ring, buttons with simple icons only. Photorealistic high-end product photography, razor sharp. No text, no letters, no logos, no brand marks, no hands."
+  },
+  {
+   "name": "boce",
+   "size": "2048x1152",
+   "references": [
+    "refs/bazdar/set.png"
+   ],
+   "prompt": "Product cut-out sheet made from the products in the reference photo. Three bottles standing separately in one row with wide empty space between them, nothing overlaps, nothing is cropped, all seen exactly from the front at the same height, camera at mid bottle height, soft even studio light. Background: completely flat uniform pure green #00C853, no gradient, no shadow on the background, no floor line, no reflection. Left: the plain translucent white one litre bottle WITH the white and yellow trigger sprayer from the reference screwed onto its neck, nozzle pointing right, the bottle completely empty of labels, fully visible. Middle: the helpix bottle with black trigger sprayer, complete from top to bottom, exactly the same shape, colours and label layout as in the reference; label text: helpix professional, large vertical word ПОЛИРОЛЬ, next to it two small vertical lines: для пластика, резины, and: кожзаменителя и винила, then КАРАМЕЛЬ, the four small line icons, 500 ml. Right: the black RRCustoms Bad Boys All Purpose Cleaner Raspberry bottle, complete from top to bottom, label exactly identical to the reference: the same winged emblem, Bad Boys, pink orange script All Purpose cleaner, RASPBERRY, ALL PURPOSE CLEANER, pink stripe at the bottom. Do not redesign anything. Photorealistic, razor sharp labels."
+  },
+  {
+   "name": "alat",
+   "size": "2048x1152",
+   "references": [
+    "refs/bazdar/set.png"
+   ],
+   "prompt": "Product cut-out sheet made from the tools in the reference photo, nothing overlaps, wide empty space between all objects, nothing is cropped. Background: completely flat uniform pure green #00C853, no gradient, no shadow on the background. From left to right: 1) the stack of three folded microfibre cloths, blue on top, green in the middle, pink at the bottom, exactly as in the reference, complete; 2) one single blue microfibre cloth folded into a soft square pad, seen straight from above, slightly wrinkled, thick terry texture; 3) the round yellow foam applicator, seen straight from above, perfectly round; 4), 5) and 6) the three detailing brushes from the reference standing vertically side by side with space between them, bristles at the top, black and red handles: one with natural beige bristles, one with grey white bristles, one with black bristles, same shapes and proportions as in the reference, complete. Soft even studio light. Photorealistic, razor sharp fibres and bristles. No text, no logos."
+  }
+ ]
+}
