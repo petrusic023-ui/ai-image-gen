@@ -1,0 +1,19 @@
+{
+ "project": "bazdar-poklon",
+ "model": "gpt-image-2",
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high",
+  "input_fidelity": "high"
+ },
+ "images": [
+  {
+   "name": "konzola-pena",
+   "size": "1152x2048",
+   "references": [
+    "output/bazdar-poklon/konzola-prljava.png"
+   ],
+   "prompt": "Edit this photo: the same dirty centre console a second after an interior cleaning foam was sprayed onto it. Thick bright white fine-bubbled cleaning foam lies on the smooth console surface left and below of the gear selector, over the coffee rings, the coffee drip and the crumbs, from the middle of the frame down to the lower edge, with natural irregular rounded edges, small satellite blobs, tiny droplets and a few wet runs. The gear selector, leather boot, seat edge and cup holder opening stay free of foam. Keep the camera, framing, crop, perspective, every edge, every seam, the light and the background EXACTLY identical to the input image, pixel aligned, as if photographed from the same locked tripod a second later. Photorealistic, soft warm side light on the foam, visible micro bubbles. No text, no logos, no hands."
+  }
+ ]
+}
