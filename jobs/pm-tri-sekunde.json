@@ -1,0 +1,11 @@
+{
+  "project": "pm-tri-sekunde",
+  "model": "gpt-image-2",
+  "parallel": 3,
+  "defaults": {"size": "1536x1024", "quality": "high"},
+  "images": [
+    {"name": "auto", "prompt": "Premium 3D product render of one cute compact retro hatchback car, exact flat side view facing left, orthographic, centered, the whole car visible, filling about 88% of the image width. Glossy deep emerald green paint (#0E6B55) with soft studio reflections, cream white roof, black rubber tyres, simple silver wheels, dark tinted windows, small round headlight. Smooth toy-like proportions, extremely clean, high-end 3D illustration, crisp edges. No badge, no licence plate, no text, no logo. Background: one perfectly flat solid golden yellow #FFC629 everywhere, no gradient, no floor, no shadow, no horizon, the car floats on the flat colour."},
+    {"name": "fotelja", "size": "1024x1024", "prompt": "Premium 3D product render of one plump modern armchair, exact front view, centered, the whole chair visible, filling about 80% of the image. Soft cream white boucle fabric, rounded chunky shapes, short light oak legs. Smooth toy-like proportions, extremely clean, high-end 3D illustration, crisp edges, soft studio light. No text, no logo. Background: one perfectly flat solid terracotta #E2714A everywhere, no gradient, no floor, no shadow, no horizon, the chair floats on the flat colour."},
+    {"name": "zub", "size": "1024x1024", "prompt": "Premium 3D product render of one glossy white molar tooth with soft rounded shapes, exact front view, centered, the whole tooth with two short roots visible, filling about 76% of the image. Porcelain gloss, soft studio reflections, one tiny clean highlight. Smooth toy-like proportions, extremely clean, high-end 3D illustration, crisp edges. No face, no text, no logo. Background: one perfectly flat solid sky blue #7CC4EE everywhere, no gradient, no floor, no shadow, no horizon, the tooth floats on the flat colour."}
+  ]
+}
