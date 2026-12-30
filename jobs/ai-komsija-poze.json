@@ -1,0 +1,46 @@
+{
+ "project": "ai-komsija",
+ "model": "gpt-image-2",
+ "parallel": 5,
+ "defaults": {
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ "images": [
+  {
+   "name": "poza-telefon",
+   "references": [
+    "output/ai-komsija/komsija.png"
+   ],
+   "prompt": "Same fictional man as in the reference photo, identical face, identical moustache, hair, checked red-and-white shirt over a white T-shirt, same balcony with white railing, red geraniums left and right, light plaster facade, balcony door with lace curtain, same bright morning daylight and lens. Chest-up, centered, the top of the hair at about 12% from the top edge, face large and clearly visible. Correct natural hands with five fingers. No text, no logo, no readable screen content. New pose: he holds a smartphone in one hand at chest height and looks into the lens with a puzzled raised eyebrow, as if the phone just answered something silly."
+  },
+  {
+   "name": "poza-racun",
+   "references": [
+    "output/ai-komsija/komsija.png"
+   ],
+   "prompt": "Same fictional man as in the reference photo, identical face, identical moustache, hair, checked red-and-white shirt over a white T-shirt, same balcony with white railing, red geraniums left and right, light plaster facade, balcony door with lace curtain, same bright morning daylight and lens. Chest-up, centered, the top of the hair at about 12% from the top edge, face large and clearly visible. Correct natural hands with five fingers. No text, no logo, no readable screen content. New pose: he holds up a small crumpled blank white paper receipt in one hand and photographs it with a smartphone held in the other hand, looking into the lens with a pleased smile."
+  },
+  {
+   "name": "poza-prst",
+   "references": [
+    "output/ai-komsija/komsija.png"
+   ],
+   "prompt": "Same fictional man as in the reference photo, identical face, identical moustache, hair, checked red-and-white shirt over a white T-shirt, same balcony with white railing, red geraniums left and right, light plaster facade, balcony door with lace curtain, same bright morning daylight and lens. Chest-up, centered, the top of the hair at about 12% from the top edge, face large and clearly visible. Correct natural hands with five fingers. No text, no logo, no readable screen content. New pose: he raises one index finger next to his face as a friendly but serious warning, looking straight into the lens."
+  },
+  {
+   "name": "poza-poziv",
+   "references": [
+    "output/ai-komsija/komsija.png"
+   ],
+   "prompt": "Same fictional man as in the reference photo, identical face, identical moustache, hair, checked red-and-white shirt over a white T-shirt, same balcony with white railing, red geraniums left and right, light plaster facade, balcony door with lace curtain, same bright morning daylight and lens. Chest-up, centered, the top of the hair at about 12% from the top edge, face large and clearly visible. Correct natural hands with five fingers. No text, no logo, no readable screen content. New pose: he holds a ringing smartphone in one hand, screen facing away, and shrugs with the other hand open, looking into the lens with a what-can-you-do expression."
+  },
+  {
+   "name": "poza-kafa",
+   "references": [
+    "output/ai-komsija/komsija.png"
+   ],
+   "prompt": "Same fictional man as in the reference photo, identical face, identical moustache, hair, checked red-and-white shirt over a white T-shirt, same balcony with white railing, red geraniums left and right, light plaster facade, balcony door with lace curtain, same bright morning daylight and lens. Chest-up, centered, the top of the hair at about 12% from the top edge, face large and clearly visible. Correct natural hands with five fingers. No text, no logo, no readable screen content. New pose: he raises his small white coffee cup towards the viewer as a toast, big warm smile under the moustache, looking straight into the lens."
+  }
+ ]
+}
