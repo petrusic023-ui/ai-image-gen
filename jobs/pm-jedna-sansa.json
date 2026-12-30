@@ -1,0 +1,12 @@
+{
+  "project": "pm-jedna-sansa",
+  "model": "gpt-image-2",
+  "parallel": 4,
+  "defaults": {"size": "1024x1024", "quality": "high"},
+  "images": [
+    {"name": "kuca", "size": "1536x1024", "prompt": "Premium 3D product render of one small modern prefabricated family house, slightly from the front with a gentle three-quarter angle, centered, the whole house visible, filling about 84% of the image width. White smooth walls, warm natural wood cladding on one part, dark graphite gable roof, large windows with soft warm light inside, a small wooden terrace with two steps, one tiny round green tree beside it. Smooth toy-like proportions, extremely clean, high-end 3D illustration, crisp edges, soft studio light. No people, no text, no logo. Background: one perfectly flat solid coral orange #FF7A4D everywhere, no gradient, no floor, no shadow, no horizon, the house floats on the flat colour."},
+    {"name": "palac", "size": "1024x1536", "prompt": "Premium stylized 3D render of one human right hand, seen from the front as if it holds an invisible phone and scrolls with the thumb: the hand comes in from the bottom edge, the thumb is extended straight up and slightly to the left with its soft pad facing the viewer slightly, the four fingers are folded into a relaxed fist. Smooth matte clay-like skin in a warm light tone, simple rounded cartoon proportions, clean short nail, a plain white shirt cuff at the wrist cut off by the bottom edge. The tip of the thumb is at about 8% from the top. Exactly five digits, anatomically correct. Extremely clean, high-end 3D illustration, crisp edges, soft studio light. No text, no logo, no phone. Background: one perfectly flat solid light lavender #E9DDEB everywhere, no gradient, no shadow."},
+    {"name": "macka", "prompt": "Bright cheerful smartphone photo of a fluffy ginger cat lying on its back on a light sofa, looking at the camera with a funny surprised face, paws in the air, sunny living room. Natural, crisp, colourful, social media post. No text, no logo."},
+    {"name": "pica", "prompt": "Bright appetizing overhead smartphone photo of a freshly baked pizza margherita with basil on a wooden board, a hand not visible, one slice pulled out with melted cheese strings, light blue table. Natural, crisp, colourful, social media post. No people, no text, no logo."}
+  ]
+}
