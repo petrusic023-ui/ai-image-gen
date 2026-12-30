@@ -1,0 +1,9 @@
+{
+ "project": "bazdar-felino",
+ "model": "gpt-image-2",
+ "defaults": {"size": "1152x2048", "quality": "high", "input_fidelity": "high"},
+ "images": [
+  {"name": "makro-cist", "references": ["output/bazdar-felino/makro-metal.png"],
+   "prompt": "Edit this macro photo: exactly the same silver metallic surface after a perfect cleaning and rinse. ALL iron particles and all dark specks are gone, on the flat face, on the front edge and on the side faces, without any marks or pits left behind. The silver metallic paint is flawless, slightly brighter, with fine sparkling flakes, and a few round clear water beads stay where they were. Keep the camera, framing, crop, perspective, focus, blur, the spoke edges, the light and the background EXACTLY identical to the input image, pixel aligned. No purple, no text, no logos."}
+ ]
+}
