@@ -1,0 +1,18 @@
+{
+ "project": "waymark-reveal",
+ "model": "gpt-image-2",
+ "parallel": 2,
+ "defaults": {
+  "size": "1152x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "container2",
+   "references": [
+    "output/waymark-reveal/truck.png"
+   ],
+   "prompt": "Photorealistic close-up photograph, square, blue hour after rain. The same orange #EC602E corrugated steel container as in the reference, seen very close from the side in a mild three-quarter perspective: its large side wall fills the whole image, only the rear corner post with its steel corner casting is visible at the far left edge. Real container paint: low-contrast shallow trapezoidal corrugation with soft gentle ridge shadows, small water drops running down, slight wear, realistic soft reflections of the evening sky. The wall is completely blank, evenly lit. Shallow depth of field, high-end commercial photography. Strictly no text, no letters, no numbers, no logos, no signs."
+  }
+ ]
+}
