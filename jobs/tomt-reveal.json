@@ -1,0 +1,91 @@
+{
+ "project": "tomt-reveal",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "entrance",
+   "size": "2048x1152",
+   "prompt": "Photorealistic architectural photograph, 16:9, frontal. The entrance of a quiet modern Scandinavian house: a large smooth pale limewashed wall on the left half, a recessed doorway right of the centre with vertical dark-stained timber cladding and a tall dark wooden door, soft leaf shadows on the wall. Calm, nothing in the exact centre that is very bright or busy. No people. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "phone",
+   "size": "2048x1152",
+   "prompt": "Photorealistic extreme close-up product photograph, 16:9. The upper part of a black smartphone lying on a dark surface, seen diagonally so that the long right edge of the phone runs from the lower right to the upper right of the image at about seventy degrees; the polished steel frame is visible only along the right side. The switched-off glossy black glass screen fills the left 80% of the image, completely blank, with a very faint soft reflection and tiny dust specks catching light. Dark, moody studio light. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "tablet",
+   "size": "2048x1152",
+   "prompt": "Photorealistic still-life photograph, 16:9, low key. A thin black tablet in landscape format leans between two large rough pale grey rocks, tilted about seven degrees clockwise, facing the camera almost frontally, very large: its screen is about 72% of the image width. The screen is switched off, completely blank uniform black #0C0C0D. Hard light from the upper right shapes the texture of the rocks, dark background. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "nightboard",
+   "size": "2048x1152",
+   "prompt": "Photorealistic night photograph, 16:9, exact frontal view. A very wide blank matte black billboard panel mounted on a dark facade with horizontal black slats, about 84% of the image width and 66% of the image height, perfectly parallel to the camera, lit only faintly by a thin row of small lights along the top edge. The panel is completely blank uniform charcoal #141415. Wet dark street at the very bottom edge. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "corner",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph, 16:9, looking up from the street at a rooftop billboard on the corner of a concrete building against a clear deep cobalt blue sky. Two large billboard faces meet at one vertical edge slightly left of the image centre: the left face is completely blank matte charcoal black and lies in shadow, the right face is completely blank matte off-white #F3F2EE in full sunlight. Together the two faces fill about 80% of the image width and 55% of the image height. Thin steel lamp arms on top, steel structure underneath, a warm sunlit concrete cornice below. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "hand",
+   "size": "2048x1536",
+   "prompt": "Photorealistic high-contrast photograph, 4:3. Two hands, only as nearly black silhouettes, hold up one small vertical card with rounded corners in the centre of the image against a pure bright white backlit background. The card faces the camera exactly frontally, is completely blank matte off-white #F3F2EE with a thin dark edge, about 24% of the image width and 46% of the image height. The fingers hold only its lower corners. Graphic, minimal. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "tote",
+   "size": "2048x1536",
+   "prompt": "Photorealistic top-down photograph, 4:3. A black cotton tote bag with off-white handles lies flat on grey concrete paving stones, rotated about twenty degrees clockwise, large: about 58% of the image width. A part of the paving at the lower right is painted with worn oxide red road paint. The front of the bag is completely blank, smooth cotton with only a few soft folds. Hard sunlight with a crisp shadow. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "banner",
+   "size": "2048x1152",
+   "prompt": "Photorealistic architectural photograph, 16:9, slightly from below. A very large completely blank off-white fabric banner is stretched across the raw brick and concrete arch portal of an old industrial building that is being converted into homes. The banner is a wide rectangle, about 72% of the image width and 34% of the image height, in mild three-quarter perspective, its right side slightly closer to the camera and higher. Above it a dark arched window, bright cobalt sky in a small corner, sunlit pale stone. No people. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "plot",
+   "size": "2048x1152",
+   "prompt": "Photorealistic landscape photograph, 16:9. An empty building plot: a wide field of short dry pale grass under a huge clear deep cobalt blue sky, low straight horizon in the lower quarter. In the centre stands one large simple freestanding sign on two thin black steel posts, its panel a completely blank matte charcoal black rectangle in landscape format, exactly frontal, about 42% of the image width and 40% of the image height, in hard sunlight, throwing a long shadow. Four small off-white wooden marker stakes with thin string outline the plot on the ground around it. No people, no buildings. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "beambox",
+   "size": "2048x1536",
+   "prompt": "Photorealistic still-life photograph, 4:3, black background. An off-white rigid paper box, wide and flat, with charcoal black sides, balances on a thick worn oxide red painted steel I-beam that crosses the image diagonally from the upper left to the lower right. The box is rotated about twenty-five degrees clockwise and seen from above at a slight angle, its completely blank off-white top face is about 50% of the image width, in the centre. One thin white cotton cord is tied around the box near its left end. Hard sunlight. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "blade",
+   "size": "1152x1280",
+   "prompt": "Photorealistic photograph, almost square. A black rectangular projecting sign box with a thin light metal frame, mounted at a right angle on a wall of large pale concrete panels, seen from below and slightly from the side. The front face of the sign is completely blank matte charcoal black, landscape format, about 52% of the image width, in the centre of the image, facing the camera with a mild perspective. Hard sunlight, one long diagonal shadow on the concrete. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "keybox",
+   "size": "2048x1536",
+   "prompt": "Photorealistic product photograph, 4:3, bright off-white background with a hard shadow. An open black rigid presentation box seen from above at an angle, rotated about twenty degrees counter-clockwise: the completely blank matte black lid lies next to the box and fills the left and centre of the image, about 52% of the image width, facing the camera; in the box on the right one simple brass key on a white cotton cord. Minimal, elegant. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "plates",
+   "size": "1152x1280",
+   "prompt": "Photorealistic studio photograph, almost square, pure black background. A neat stack of five thick brushed aluminium door plates with rounded corners, fanned slightly, seen from above at an angle. The top plate is completely blank, large, about 74% of the image width, rotated about thirty degrees counter-clockwise, soft gradient of light over the brushed metal. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "badge",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph, 16:9, pure black background. One staff ID badge in portrait format with a thin dark metal frame hangs exactly frontally in the centre of the image, about 25% of the image width and 92% of the image height. The upper 70% of the badge is a natural studio portrait of a woman about thirty-five years old with short dark hair, calm friendly expression, wearing an oxide red wool jumper under an off-white work shirt, light grey background. The lower 30% of the badge is a completely blank off-white area. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "house",
+   "size": "2048x1152",
+   "prompt": "Photorealistic architectural photograph, 16:9. A small sculptural white house with a few deep-set square windows on dry grass under a clear deep cobalt blue sky, hard sunlight, strong geometric shadows, three-quarter view, the house in the centre. No people. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "interior",
+   "size": "2048x1152",
+   "prompt": "Photorealistic interior photograph, 16:9. A quiet empty room in a new house: limewashed walls, pale wide floorboards, a tall doorway in the centre leading to a second bright room, one sharp rectangle of sunlight on the floor, one simple dark wooden chair. No people. The whole set belongs to one campaign for a Scandinavian housing studio: strictly black, charcoal and warm off-white objects against real-world colour that appears only as deep cobalt blue sky, oxide red painted steel, raw wood and pale concrete. High-end brand identity mockup photography, hard natural sunlight with crisp shadows, realistic materials, very high detail. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  }
+ ]
+}
