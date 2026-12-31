@@ -1,0 +1,104 @@
+{
+ "project": "waymark-reveal",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "watch",
+   "size": "2048x1152",
+   "prompt": "Photorealistic close-up product photograph, 16:9. A forearm enters from the left edge and runs to the right across the frame, with a rolled charcoal work-jacket cuff at the far left. On the wrist, in the exact centre of the image, a modern rectangular smartwatch with rounded corners, thin black case and matte black rubber strap. The watch screen faces the camera almost frontally with only a slight natural clockwise tilt of about ten degrees, and it is large: the screen alone is about 26% of the image width. The screen is switched on and shows one completely empty, perfectly flat, uniform orange colour #EC602E. Plain very light warm grey studio background, hard late sunlight from the upper right making one soft diagonal shadow. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "billboard",
+   "size": "2048x1152",
+   "prompt": "Photorealistic architectural photograph, 16:9, cool early-morning light after rain. A very wide outdoor billboard mounted on the concrete wall of a modern logistics building, seen from eye level in a mild three-quarter perspective, its left side slightly closer to the camera. The billboard fills about 80% of the image width and 55% of the image height, thin dark steel frame, its surface completely blank, uniform matte orange #EC602E, evenly lit. Above it a strip of windows and concrete. In front of it on the wet pavement, at the right third of the frame, one man in dark work clothes walks from left to right, slightly motion-blurred, his head overlapping only the lower right part of the billboard. Nothing else overlaps the billboard. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "phone",
+   "size": "1152x1280",
+   "prompt": "Photorealistic studio photograph, almost square portrait format. One hand in a matte black work glove enters from the bottom and holds a modern frameless black smartphone upright. The phone is large, about 46% of the image width and 78% of the image height, in the centre, front facing the camera with a very slight tilt of about four degrees. Fingers hold only the edges and do not cover the screen. The screen is switched on and shows one completely empty, perfectly flat, uniform warm off-white #F1F1ED. Background: clean cool light grey with a soft glow of orange light on the left edge. Soft directional light, deep black glove. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "sign",
+   "size": "1152x1280",
+   "prompt": "Photorealistic photograph at night, almost square portrait format. Close three-quarter view from slightly below of the upper left part of a large freestanding illuminated wayfinding sign box with a thick brushed aluminium frame with rounded corners. Its face is a completely blank, evenly backlit, uniform orange #EC602E panel that fills the right 80% of the image and runs out of the frame at the right and at the bottom. Behind it pure near-black night with no details. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "monitor",
+   "size": "2048x1152",
+   "prompt": "Photorealistic studio photograph, 16:9, exact frontal view, very dark room. A large thin-bezel aluminium desktop monitor with a simple flat rectangular aluminium stand stands on a black desk, perfectly centred and perfectly level. The screen is about 58% of the image width, aspect ratio 16:10, switched on and showing one completely empty, perfectly flat, uniform warm off-white #F1F1ED. The glow of the screen softly lights the desk. Thin faint vertical orange light lines far left and far right in the dark background. Nothing else on the desk. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "stage",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph, 16:9, inside a dark modern conference hall. A very wide, almost flat LED wall behind the stage, frontal view, fills about 86% of the image width and 50% of the image height, showing one completely empty, evenly lit, uniform warm off-white #F1F1ED. On the low stage in front of it, left of centre, three modern grey lounge chairs overlapping only the lower edge of the LED wall. In the foreground right of centre two standing people as pure black silhouettes seen from behind, overlapping the lower right part of the wall. Thin rows of small ceiling spotlights on black trusses above. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "box",
+   "size": "1152x1152",
+   "prompt": "Photorealistic close-up product photograph, square. A clean brown corrugated cardboard shipping box, seen from the front and slightly from above, fills the frame. On its front face one large blank white rectangular shipping label in portrait format, about 52% of the image width, perfectly flat, crisp edges, completely empty, in the centre of the image, facing the camera with a slight counter-clockwise tilt of about six degrees. One taut orange #EC602E cargo strap runs across the box at the right side of the label without touching it. Cool blue-hour light from the left, dark blurred warehouse behind. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "container",
+   "size": "1152x1152",
+   "prompt": "Photorealistic close-up photograph, square. The clean freshly painted corrugated steel side wall of an orange #EC602E shipping container fills the entire image from edge to edge, exact frontal view with vertical corrugation ridges, small water drops, soft raking evening light from the left making gentle ridge shadows. The wall is completely blank. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "card",
+   "size": "1152x1152",
+   "prompt": "Photorealistic studio photograph, square. A hand in a thin matte black glove enters from the lower right corner and holds one blank plastic card in landscape format between thumb and index finger. The card is matte charcoal ink #182125 with rounded corners, completely blank, large, about 66% of the image width, nearly parallel to the camera with a slight counter-clockwise tilt of about five degrees, in the centre of the image. The thumb covers only the very lower right corner. Background: smooth gradient from orange #EC602E at the top to pale warm off-white at the bottom. Soft light with a thin edge highlight on the card. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "posters",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph at night, 16:9, exact frontal view. Three identical tall portrait-format backlit poster light boxes stand side by side with equal gaps in a slim black steel shelter of a freight terminal, each about 24% of the image width and 74% of the image height, vertically centred, perfectly parallel to the camera. All three light boxes are completely blank, evenly lit, uniform white. A simple low white bench stands in front of the middle one and overlaps only below the posters. Dark asphalt with subtle wet reflections, dark plants at the far left and right edges, thin lamps above each poster. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "strapcard",
+   "size": "2048x1152",
+   "prompt": "Photorealistic studio product photograph, 16:9. One matte charcoal ink #182125 business card in landscape format, completely blank, large, about 44% of the image width, floats in the centre with a counter-clockwise tilt of about fourteen degrees, held in place by two taut wide off-white woven cargo straps that cross behind and in front of its right corner only; a brushed steel ratchet buckle at the lower right. The strap covers only the lower right corner of the card, the rest of the card is free. Background: smooth plain orange #EC602E wall with a soft gradient. Clean soft studio light, soft shadow. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "jacket",
+   "size": "1152x1280",
+   "prompt": "Photorealistic studio photograph, almost square portrait format, pure near-black background. A worker seen directly from behind, from the waist up, slightly turned, head looking away to the left and partly out of the light, wearing an orange #EC602E softshell work jacket with charcoal sleeves. The whole back of the jacket is one smooth completely blank orange panel facing the camera, centred in the image, about 50% of the image width, only a few soft fabric folds near the edges. Soft key light from the left. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "beanie",
+   "size": "1152x1280",
+   "prompt": "Photorealistic editorial portrait photograph, almost square portrait format. A man in his thirties with short beard, wearing a ribbed knitted orange #EC602E beanie with one blank flat off-white rectangular woven patch sewn on the front fold, facing the camera, patch about 20% of the image width and horizontal. He looks calmly past the camera to the left, serious working expression. He wears a charcoal ink #182125 work jacket with a high collar. Plain light cool grey background, soft daylight, natural skin texture. Head and shoulders, the head in the centre. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "door",
+   "size": "1152x1152",
+   "prompt": "Photorealistic close-up photograph, square, blue hour after rain. The side door of a modern charcoal ink #182125 heavy truck cab, exact side view parallel to the camera, the smooth blank painted door panel below the side window fills the middle of the image, door handle at the left, part of the side window at the top, small water drops, soft warm orange light reflections from a warehouse. The door panel is completely blank. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "helmet",
+   "size": "1152x1152",
+   "prompt": "Photorealistic studio product photograph, square. One orange #EC602E industrial safety helmet, seen from the front, slightly from above, large, about 72% of the image width, in the centre of the image, smooth matte shell with a large completely blank front area. A black glove rests on the helmet from the right edge. Dark charcoal background #182125, soft top light, crisp highlights. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "cap",
+   "size": "2048x1152",
+   "prompt": "Photorealistic low-key studio photograph, 16:9. A person in a black hoodie wearing a charcoal ink baseball cap, hood pulled over the cap, head bowed slightly, seen in three-quarter view facing left, the face completely in deep shadow and not visible. The blank smooth front panel of the cap faces the camera and is in the centre left of the image, large, about 28% of the image width. The figure fills the right two thirds and runs out of the frame at the bottom. Background: bright plain cool white to light grey studio wall. Fabric texture clearly visible on the cap. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "dock",
+   "size": "2048x1152",
+   "prompt": "Photorealistic architectural photograph, 16:9, exact frontal view at blue hour after rain. The wide facade of a modern warehouse clad in dark charcoal metal panels, with a large completely blank wall area across the whole upper half. In the lower half four identical closed loading dock doors in a row with equal gaps, warm light above each. Directly above each dock door one blank square sign panel of the same size: the first, third and fourth panels are off-white #F1F1ED, the second panel is orange #EC602E. Wet concrete yard in front with warm reflections. One worker with a small bag walks from left to right in the foreground at the right third, small, slightly motion-blurred. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  },
+  {
+   "name": "truck",
+   "size": "2048x1152",
+   "references": [
+    "refs/waymark/truck.jpg"
+   ],
+   "prompt": "Photorealistic tracking photograph, 16:9, blue hour after rain. The same truck as in the reference: charcoal tractor unit pulling one long orange #EC602E corrugated 40 ft container on a black chassis. Exact side view, the truck drives from left to right, so the cab is at the right side. The whole truck is visible and fills about 88% of the image width, perfectly level. The truck is sharp, its wheels are spinning with motion blur, the wet highway in the foreground and the dark flat landscape with a thin line of orange sunset in the background are strongly motion-blurred horizontally. The long side of the container is completely blank, evenly lit. Colour palette of the whole image: container orange #EC602E, charcoal ink #182125, warm off-white #F1F1ED, neutral greys. High-end brand identity mockup photography, sharp focus on the blank surface, realistic materials, natural contrast. Strictly no text, no letters, no numbers, no logos, no brand marks, no icons anywhere in the image."
+  }
+ ]
+}
