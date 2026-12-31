@@ -1,0 +1,87 @@
+{
+ "project": "idle-reveal",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "entrance",
+   "prompt": "Photorealistic architectural photograph, 16:9, perfectly symmetrical one-point perspective: a long narrow aisle between two rows of tall black server cabinets with perforated doors, polished dark concrete floor with soft reflections, at the far end a frosted glass double door glowing softly in cool white. Tiny spring-green status lights are scattered sparsely over the cabinets. The centre of the image is calm and dark. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "interior",
+   "prompt": "Photorealistic wide architectural photograph, 16:9: an enormous clean white hall, bright and airy, polished pale floor, one single row of tall black server cabinets standing far apart like sculptures, a small person in a dark overall walks between them seen from behind and far away, cool daylight from a long skylight, a few tiny spring-green lights on the cabinets. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "house",
+   "prompt": "Photorealistic macro photograph, 16:9: the front of stacked black server units seen at a slight angle, perforated steel and rounded ventilation slots, shallow depth of field, a row of small spring-green status lights glows and spills soft green light on the metal, the rest falls into black. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "phone",
+   "prompt": "The same phone, the same camera position, the same crop and the same angle as in the reference: an extreme close-up of a black smartphone lying flat, its switched-off glass screen is uniform black and fills the left and middle of the frame, only its right metal edge and top right corner are visible. Replace the surroundings: the phone now lies on black perforated steel, a server cabinet door, and a soft spring-green light glows from below through the holes on the right side. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "references": [
+    "output/tomt-reveal/phone.png"
+   ]
+  },
+  {
+   "name": "tablet",
+   "prompt": "Photorealistic photograph, 16:9, exact frontal view at screen height: an open slim aluminium laptop on a black steel workbench. The screen is about 70% of the image width and 78% of the image height, a flat rectangle without any perspective, completely blank uniform near-black, with thin even bezels, fully inside the frame. Only a narrow strip of the keyboard is visible at the bottom. Behind it, out of focus, black server cabinets with a few tiny spring-green lights. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "nightboard",
+   "prompt": "Photorealistic night photograph, 16:9, exact frontal view: a very wide black matte billboard panel, about 66% of the image width and 58% of the image height, ratio 2:1, completely blank, flat and evenly dark, mounted on the concrete wall of a windowless data centre building. A thin line of cool white light washes the panel from its top edge. Below, wet black asphalt reflects a little of the light. One small spring-green lamp glows by a steel door at the far right. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "corner",
+   "prompt": "Photorealistic architectural photograph, 16:9, low angle at blue hour with a plain pale grey overcast sky: the outer corner of a modern building carries two huge billboard panels that meet at a sharp vertical edge in the centre of the image. The left panel is matte graphite black, the right panel is matte off-white. Both are completely blank, perfectly flat, evenly lit, each about 42% of the image width and 45% of the image height, seen in gentle perspective. Simple concrete below. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "hand",
+   "prompt": "Photorealistic photograph, 4:3: two hands hold up one blank off-white access card with rounded corners, portrait format, exactly frontal and upright, sharp, in the centre of the image. The card is about 24% of the image width and 44% of the image height and completely blank. The fingers touch only its lower left and lower right corners. Background: a bright white corridor with black server cabinets, softly out of focus, one small spring-green light. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "size": "2048x1536"
+  },
+  {
+   "name": "tote",
+   "prompt": "Photorealistic photograph, 4:3: a person seen exactly from behind, waist up, wearing a heavy black cotton hoodie with the hood down, standing in front of a pale grey concrete wall in cool daylight. The back of the hoodie is completely blank, flat and evenly lit, about 48% of the image width, the shoulders are level. Short dark hair, face not visible. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "size": "2048x1536"
+  },
+  {
+   "name": "banner",
+   "prompt": "Photorealistic photograph, 16:9: a clean off-white shipping container that houses mobile computing equipment stands on a wet concrete yard in cool morning fog. Its long side faces the camera almost frontally, is smooth and flat without any corrugation, completely blank, about 74% of the image width and 44% of the image height. Black steel edges, thick black cables run from it to the right, one small spring-green lamp on its corner. Plain pale foggy sky. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "plot",
+   "prompt": "Photorealistic photograph, 16:9: an empty open-plan office at night, all lights off, rows of dark desks with switched-off monitors vanish into black, city light barely visible through large windows. In the centre one single large monitor on a desk, exactly frontal, about 40% of the image width and 40% of the image height, its screen is completely blank uniform near-black and its frame is thin. A small desk area around it is lit by a soft spring-green light from a small white cube-shaped device standing beside the monitor. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image."
+  },
+  {
+   "name": "beambox",
+   "prompt": "Photorealistic product photograph, 4:3, from above at an angle of about 50 degrees: one small off-white cube-like desktop computer with softly rounded edges stands on black perforated steel. Its flat square top is completely blank, smooth and faces the camera, about 48% of the image width. One tiny spring-green light glows on its front edge, one black cable leaves it at the back. Dark background, crisp cool light from the left. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "size": "2048x1536"
+  },
+  {
+   "name": "blade",
+   "prompt": "Photorealistic photograph, 9:10: a square black projecting sign, a flat box about 12 cm thick, mounted at a right angle on a smooth pale concrete wall, seen from slightly below and nearly frontal, so its front face is only slightly in perspective. The face is completely blank matte black, about 58% of the image width. Cool daylight, sharp clean shadow on the wall, plain pale sky at the edge. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "size": "1152x1280"
+  },
+  {
+   "name": "keybox",
+   "prompt": "Photorealistic product photograph, 4:3, view from above at a slight angle: an opened matte black cardboard box lies on polished pale concrete. On the left its lid, completely blank and flat, about 40% of the image width, portrait format. On the right the open tray with a small off-white cube computer set into black foam, and beside it a neatly coiled cable in spring green. Crisp cool light, sharp shadows. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "size": "2048x1536"
+  },
+  {
+   "name": "plates",
+   "prompt": "Photorealistic macro photograph, 9:10, from directly above, turned by about 12 degrees: keys of a matte black mechanical keyboard, all keycaps completely blank. In the centre one single large square keycap in saturated spring green #4DFFA0, completely blank, with a flat top about 46% of the image width, softly rounded corners. Cool light from the upper left, shallow shadows between the keys. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "size": "1152x1280"
+  },
+  {
+   "name": "badge",
+   "prompt": "The same composition, the same camera and the same badge as in the reference: a vertical badge in a slim black frame hangs in the centre in front of a pure black background; the upper part of the badge is a portrait photograph, the lower part is a blank off-white field. Replace the person: a friendly man in his thirties with short curly dark hair and light stubble, plain black T-shirt, neutral light grey background, looks into the camera. The strap is now woven in spring green. Colour world of the whole series: near-black graphite #0B0C0E, cool off-white #F3F4F2, neutral rack grey #8E9499, and one single accent, a small spring-green light #4DFFA0. No other colours, no blue neon, no purple, no orange. Cool, clean, precise light, realistic materials (powder-coated steel, anodised aluminium, frosted glass, concrete), high-end brand identity mockup photography, very high detail, photorealistic, not a 3D render. Strictly no text, no letters, no numbers, no logos, no icons, no labels anywhere in the image.",
+   "references": [
+    "output/tomt-reveal/badge.png"
+   ]
+  }
+ ]
+}
