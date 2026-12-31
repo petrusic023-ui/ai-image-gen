@@ -1,0 +1,26 @@
+{
+ "project": "tomt-reveal",
+ "model": "gpt-image-2",
+ "parallel": 2,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "beambox2",
+   "size": "2048x1536",
+   "references": [
+    "output/tomt-reveal/beambox.png"
+   ],
+   "prompt": "The same photograph as the reference, but the camera is closer so that the off-white box is larger, about 56% of the image width, in the centre. The box is closed with one single perfectly straight thin white cotton cord that runs straight across the top face near its left end and disappears over both edges. There is no knot, no bow, no loop and no loose end anywhere. The rest of the top face is completely blank, smooth and flat. Same light, same colours, same materials as the reference: deep cobalt blue sky, oxide red painted steel, pale concrete, matte black. High-end brand identity mockup photography, hard natural sunlight, very high detail. Strictly no text, no letters, no numbers, no logos, no icons anywhere in the image."
+  },
+  {
+   "name": "tablet2",
+   "references": [
+    "output/tomt-reveal/tablet.png"
+   ],
+   "prompt": "The same scene as the reference, but photographed from much closer: the black tablet between the two rough pale rocks now fills the image, its switched-off screen is about 74% of the image width and 86% of the image height, frontal, with a slight clockwise tilt of about five degrees. Only parts of the two rocks are visible at the left and right edges. The screen is completely blank uniform black with thin even bezels. Same light, same colours, same materials as the reference: deep cobalt blue sky, oxide red painted steel, pale concrete, matte black. High-end brand identity mockup photography, hard natural sunlight, very high detail. Strictly no text, no letters, no numbers, no logos, no icons anywhere in the image."
+  }
+ ]
+}
