@@ -1,0 +1,66 @@
+{
+ "project": "flatly-reel",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "metro",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph, 16:9, exact frontal elevation view across the tracks of a clean modern underground station. On the tiled pale wall one very wide advertising poster panel in a thin dark steel frame, completely blank matte pure white, perfectly parallel to the camera with straight edges: left edge at 7%, right edge at 93% of the image width, top edge at 14%, bottom edge at 72% of the image height. At 80% of the image width one commuter in a dark plum coat walks past in front of the panel, slightly motion-blurred. Dark platform floor with a pale edge line in the lower quarter. The whole set belongs to one campaign for a folding furniture company: pale birch plywood, off-white, soft lilac and deep plum tones. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "karton",
+   "size": "2048x1152",
+   "prompt": "Photorealistic interior photograph, 16:9. In a quiet pale stairwell of an old apartment building a very flat, thin, large rectangular carton stands upright, leaning against the wall beside a wooden apartment door. The carton is only a few centimetres thick, made of smooth off-white corrugated cardboard, landscape format, seen in gentle three-quarter perspective from the left, its large front face completely blank and flat, about 52% of the image width and 62% of the image height, in the centre. Terrazzo floor, soft daylight from the right with a soft shadow. The whole set belongs to one campaign for a folding furniture company: pale birch plywood, off-white, soft lilac and deep plum tones. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "kombi",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph, 16:9, exact side elevation view. A modern electric delivery van, completely blank matte pure white with no lettering, black tyres and dark windows, its front pointing to the right, stands parallel to the camera on a quiet city street, very large: it fills 88% of the image width. The long cargo side wall is one smooth flat blank white surface without windows. Behind it a plain pale lilac-grey rendered facade. Grey asphalt at the bottom. Soft daylight, clear shadow under the van. No people. The whole set belongs to one campaign for a folding furniture company: pale birch plywood, off-white, soft lilac and deep plum tones. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "platno",
+   "size": "2048x1152",
+   "prompt": "Photorealistic studio photograph, 16:9, exact frontal view from behind. The backrest of a folding director's chair made of pale birch wood: two vertical round wooden posts at 20% and 80% of the image width, and between them one tight rectangular piece of thick off-white cotton canvas, completely blank, with visible weave and stitched hems, filling 60% of the image width and 46% of the image height in the middle of the image. Plain soft lilac-grey background, hard sunlight from the left with a crisp shadow. The whole set belongs to one campaign for a folding furniture company: pale birch plywood, off-white, soft lilac and deep plum tones. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "uputstvo",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph, 16:9, looking exactly straight down on a pale birch plywood table. In the centre lies one unfolded concertina leaflet with exactly three equal upright panels side by side, made of thick off-white paper, completely blank, the two fold lines clearly visible, lit so that the middle panel is slightly darker. The leaflet is perfectly parallel to the image edges and fills 66% of the image width and 74% of the image height. Two hands hold it only at the outer left and right edges. A small steel hinge lies at the lower right on the table. The whole set belongs to one campaign for a folding furniture company: pale birch plywood, off-white, soft lilac and deep plum tones. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "izlog",
+   "size": "2048x1152",
+   "prompt": "Photorealistic architectural photograph at dusk, 16:9, exact frontal elevation view of a wide small shop on a city street. Above the window runs one long completely blank flat fascia board in matte off-white, straight and parallel to the camera, from 6% to 94% of the image width, from 10% to 27% of the image height. Below it one huge clean shop window with thin dark frames; inside, in warm light, pale birch folding chairs and folded tables hang neatly on a plain wall like pictures. Dark wet pavement in front. No people, no cars. The whole set belongs to one campaign for a folding furniture company: pale birch plywood, off-white, soft lilac and deep plum tones. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "kuke",
+   "size": "1152x1536",
+   "prompt": "Six identical pale birch plywood folding chairs, folded completely flat, hang one in front of the other on a single sturdy steel wall hook in a tiny sunlit hallway with an off-white wall, a plum-coloured umbrella and a pair of shoes on the floor. Editorial lifestyle photograph, natural and unposed, soft daylight, calm colours with pale birch wood, off-white walls and small lilac and plum accents, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "vecera",
+   "size": "1536x1152",
+   "prompt": "Evening in a small city apartment: seven friends of different ages sit squeezed around one long pale birch folding table on folding chairs, laughing, passing bowls, seen from a slightly high angle, warm lamp light, lilac napkins. Editorial lifestyle photograph, natural and unposed, soft daylight, calm colours with pale birch wood, off-white walls and small lilac and plum accents, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "sto",
+   "size": "1152x1408",
+   "prompt": "A young man in a plum knitted sweater folds a narrow birch plywood table down from the wall of a very small bright kitchen, the table leaf is halfway, seen from the side. Editorial lifestyle photograph, natural and unposed, soft daylight, calm colours with pale birch wood, off-white walls and small lilac and plum accents, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "slojevi",
+   "size": "1536x1152",
+   "prompt": "Close-up from the side of a tight stack of eight folded flat birch plywood chairs, the layered edges of the plywood form many thin parallel stripes of light and darker wood, strong side light, graphic. Editorial lifestyle photograph, natural and unposed, soft daylight, calm colours with pale birch wood, off-white walls and small lilac and plum accents, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "heroj",
+   "size": "1536x1536",
+   "prompt": "One pale birch plywood folding chair stands half folded, in profile, on a seamless soft lilac studio background, hard sunlight, one long crisp dark shadow to the right. Minimal product photograph, much empty space around it. Editorial lifestyle photograph, natural and unposed, soft daylight, calm colours with pale birch wood, off-white walls and small lilac and plum accents, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  }
+ ]
+}
