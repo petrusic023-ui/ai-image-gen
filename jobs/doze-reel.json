@@ -1,0 +1,51 @@
+{
+ "project": "doze-reel",
+ "model": "gpt-image-2",
+ "parallel": 8,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "voz",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16. Exact frontal side elevation of one modern sleeper train carriage standing at a quiet platform at blue hour, camera perfectly perpendicular to the carriage side, no perspective. The carriage side fills the full image width and runs out of both edges. The carriage body is completely plain matte white with no stripes: a row of four rounded-rectangle windows with warm yellow light and half drawn curtains sits between 26% and 40% of the image height, and below the windows is one large uninterrupted blank matte white body panel from 42% to 66% of the image height across the full width. Roof edge at 18%, dark blue evening sky above. Below the carriage the dark undercarriage and then a wet platform in the lower quarter with soft reflections. At 80% of the image width one passenger with a small suitcase walks past on the platform, seen from the side, slightly motion-blurred, overlapping the panel. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "maska",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, seen from directly above. One soft satin sleep mask in clear blue-hour blue, completely blank, lying perfectly flat and horizontally centred on a crisp white linen pillow. The mask is wide and fills 80% of the image width, centred at 50% of the image height, with its elastic strap curling out to both sides. Gentle folds in the linen around it, warm lamp light from the upper left, soft long shadows. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "vesalica",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, frontal view. A close view of a sleeper train cabin door in deep ink navy lacquer with a rounded brushed steel lever handle near the top at 22% of the image height. A large blank matte warm-yellow cardboard door hanger with rounded corners hangs from the handle by its round cut-out, perfectly vertical and facing the camera, straight edges, filling from 32% to 78% of the image width and from 18% to 86% of the image height. The card is thick paper with a soft shadow on the door. Warm corridor light from the left. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "plakat",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, exact frontal view. A railway station wall of glazed deep blue tiles at night with one large vertical poster panel in a thin steel frame, completely blank matte pure white, perfectly parallel to the camera with straight edges: left edge at 14%, right edge at 86% of the image width, top edge at 12%, bottom edge at 72% of the image height. Below it a wooden bench on the platform, one traveller sits at the left end of the bench asleep with head leaning back against the wall just under the poster, coat and small suitcase beside them. Soft lamp light from above. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "kabina",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16. Inside a small modern sleeper train cabin at early dawn: a large rounded-rectangle window fills the upper half, outside a calm lake with mountains under a coral and pale blue sunrise sky. Below the window a narrow bed with crisp white linen and a blue wool blanket, a person lies asleep on their side with their back partly turned, face relaxed on the pillow, natural and peaceful. A small round warm yellow wall lamp glows at the left. Calm, very tidy, lots of soft empty space in the sky area at the top. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "dorucak",
+   "size": "1152x1408",
+   "prompt": "Photorealistic photograph, vertical 4:5. A small folding table under a rounded train window in bright morning light: a plain white enamel mug with steam, a croissant on a small plate, a folded blue napkin and a soft boiled egg in a yellow egg cup. Outside the window green hills pass by, slightly motion-blurred. Coral morning light. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "prozor",
+   "size": "1152x1408",
+   "prompt": "Photorealistic photograph, vertical 4:5, frontal view from outside at night. One rounded-rectangle window of a sleeper train carriage in a dark navy carriage wall, warm yellow light inside, a person in striped pyjamas in the cabin yawns with one hand stretched up, seen from the chest up, friendly and funny, natural adult. Only the window is lit, the wall around it is almost black. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "jastuk",
+   "size": "1152x1408",
+   "prompt": "Photorealistic photograph, vertical 4:5, seen from directly above. An adult with dark curly hair sleeps deeply on a white pillow in crisp white linen, one arm thrown above the head, blue wool blanket up to the chest, mouth slightly open, peaceful and a little funny. Warm lamp light from the left, deep blue shadows on the right. The whole set belongs to one campaign for a modern sleeper night train company: deep ink navy, clear blue-hour blue, warm lamp yellow, soft coral dawn light, crisp white linen. High-end editorial and brand identity photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  }
+ ]
+}
