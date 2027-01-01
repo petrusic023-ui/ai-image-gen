@@ -1,0 +1,26 @@
+{
+ "project": "ladle-reel",
+ "model": "gpt-image-2",
+ "parallel": 3,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "cinija",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, exact top-down view from directly above, no perspective. One plain round white ceramic bowl filled to near the rim with perfectly smooth bright tomato red soup, on a plain white table. The bowl is a perfect circle centred horizontally at 50% of the width and vertically at 50% of the height; the red soup surface is a perfect circle with a diameter of 66% of the image width. Nothing else on the table. Extremely simple and minimal: only white, off-white and one tomato red, lots of empty space, soft natural daylight, one soft shadow. High-end food brand photography, realistic materials, very high detail. No props other than described. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "casa",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, straight frontal eye-level view. One plain matte white paper takeaway soup cup with a plain flat white lid, completely blank, standing on a white table against a white wall, centred, thin steam rising from a small opening in the lid. The cup body is wide, filling 62% of the image width, between 40% and 72% of the image height, with straight slightly tapered sides. Extremely simple and minimal: only white, off-white and one tomato red, lots of empty space, soft natural daylight, one soft shadow. High-end food brand photography, realistic materials, very high detail. No props other than described. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "zid",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, exact frontal view of a clean white plastered street facade in soft daylight. One large plain round disc sign, perfectly circular, smooth matte white with a slightly raised thin edge and a soft shadow, mounted flat on the wall, centred horizontally at 50% and vertically at 42% of the image height, diameter 60% of the image width. Below it a simple white door edge is not visible, only the wall and a light grey pavement in the lowest 14%. One person in a red raincoat walks past at the bottom right, slightly motion-blurred, small in the frame. Extremely simple and minimal: only white, off-white and one tomato red, lots of empty space, soft natural daylight, one soft shadow. High-end food brand photography, realistic materials, very high detail. No props other than described. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  }
+ ]
+}
