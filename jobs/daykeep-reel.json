@@ -1,0 +1,41 @@
+{
+ "project": "daykeep-reel",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "bilbord",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, exact frontal view. One tall advertising lightbox panel in a thin black frame mounted on a board-formed grey concrete wall in a modern underpass, the panel completely blank matte pure white, perfectly parallel to the camera with straight edges: left edge at 13%, right edge at 87% of the image width, top edge at 14%, bottom edge at 76% of the image height. Dark polished floor below with a soft reflection. Almost monochrome scene, no people. One campaign for a home energy storage company: neutral warm black, bone white and grey environment, the only colour is a saturated amber orange-yellow. Premium brand identity case study photography, hard directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "portret",
+   "size": "1152x1408",
+   "prompt": "Photorealistic studio portrait, vertical 4:5. One natural adult woman around 55 with short grey hair and round black glasses, black turtleneck, laughing warmly and looking slightly to the left, seen from the chest up, placed in the lower centre, on a completely flat even saturated amber orange-yellow background, hex FFA51F. Hard side light, real skin texture. One campaign for a home energy storage company: neutral warm black, bone white and grey environment, the only colour is a saturated amber orange-yellow. Premium brand identity case study photography, hard directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "baterija",
+   "size": "1152x2048",
+   "prompt": "Photorealistic interior photograph, vertical 9:16, exact frontal view. One slim wall-mounted home battery unit, a tall matte warm-black slab with softly rounded corners and a completely blank smooth front, mounted on a plain bone-white plaster wall, perfectly parallel to the camera: left edge at 28%, right edge at 72% of the image width, top edge at 24%, bottom edge at 66% of the image height. Low afternoon sun throws one diagonal band of light and a crisp shadow over the wall. Pale concrete floor in the lowest 15%. Nothing else in the room. One campaign for a home energy storage company: neutral warm black, bone white and grey environment, the only colour is a saturated amber orange-yellow. Premium brand identity case study photography, hard directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "telefon",
+   "size": "1152x2048",
+   "prompt": "Photorealistic product photograph, vertical 9:16, exact frontal view. One modern black smartphone standing perfectly upright and parallel to the camera, leaning against a bone-white stone block, its screen completely blank pure white with rounded corners, filling from 24% to 76% of the image width and from 17% to 79% of the image height. Bone-white background, hard sunlight from the upper left, one long crisp shadow to the right. One campaign for a home energy storage company: neutral warm black, bone white and grey environment, the only colour is a saturated amber orange-yellow. Premium brand identity case study photography, hard directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "jakna",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16. A technician in a plain heavy warm-black cotton work jacket stands facing the camera against a completely flat saturated amber orange-yellow wall, hex FFA51F, cropped from the chin to the hips, head not visible. The jacket front is completely blank, with one plain chest pocket on the viewer's right side. Hands hold a pair of bone-white work gloves. Hard side light, crisp fabric texture. One campaign for a home energy storage company: neutral warm black, bone white and grey environment, the only colour is a saturated amber orange-yellow. Premium brand identity case study photography, hard directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "kuca",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16. One small simple modern house with a pitched roof and dark solar panels on the roof, at dusk, all windows glowing warm amber, standing alone on a flat dark field under a large clear sky that fades from deep warm grey at the top to a thin amber line at the horizon. The house is small and centred in the lower third, lots of empty sky. One campaign for a home energy storage company: neutral warm black, bone white and grey environment, the only colour is a saturated amber orange-yellow. Premium brand identity case study photography, hard directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  }
+ ]
+}
