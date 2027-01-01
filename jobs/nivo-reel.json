@@ -1,0 +1,66 @@
+{
+ "project": "nivo-reel",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "ograda",
+   "size": "2048x1152",
+   "prompt": "Photorealistic street photograph, 16:9, exact frontal elevation view. A long construction hoarding made of large flat panels runs across the whole image from the left edge to the right edge, perfectly horizontal and parallel to the camera: its top edge at 20% and its bottom edge at 91% of the image height. It is completely blank, matte pure white, with hairline panel joints and tiny screws and soft leaf shadows falling on its left part. Above it only clear blue sky with a small cloud. In front of the hoarding, at 79% of the image width, stands one slim dark brown tree trunk from the bottom edge to above the top edge with a few small green leaves only at the very top. At the bottom a narrow concrete pavement and a strip of grass. No people, no cars, nothing else in front of the panels. The whole set belongs to one campaign for a construction measuring and site-control company: graphite, aluminium grey, raw concrete and off-white, with crimson red only as a tiny accent. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "tabla",
+   "size": "2048x1152",
+   "prompt": "Photorealistic interior photograph, 16:9. A bright minimal white office corridor with a glass wall and a door frame on the left. On the white wall, slightly right of the centre, a small rectangular metal flag sign projects towards the camera, seen in three-quarter perspective; it is a bent sheet with rounded outer corners, completely blank matte off-white #F0F0EE, tall, about 21% of the image width and 58% of the image height, its face turned to the left towards the camera. It throws a soft shadow on the wall. Calm, lots of empty white space. The whole set belongs to one campaign for a construction measuring and site-control company: graphite, aluminium grey, raw concrete and off-white, with crimson red only as a tiny accent. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "tablet",
+   "size": "2048x1152",
+   "prompt": "Photorealistic low-key photograph, 16:9, black background. View over the shoulder of a seated site engineer in a dark work jacket, who holds a thin black tablet in landscape format with both hands. The tablet is large, tilted about ten degrees clockwise and slightly turned; its screen is evenly lit, completely blank plain white #F2F2F0, about 44% of the image width, in the centre right of the image. The fingers hold only the bezel and do not cover the screen except one thumb at the right edge. The shoulder is a dark silhouette on the left. Soft rim light. The whole set belongs to one campaign for a construction measuring and site-control company: graphite, aluminium grey, raw concrete and off-white, with crimson red only as a tiny accent. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "bicikl",
+   "size": "2048x1152",
+   "prompt": "Photorealistic street photograph, 16:9, exact frontal elevation view. A long flat construction hoarding runs across the whole image from the left edge to the right edge, perfectly horizontal and parallel to the camera: its top edge at 17% and its bottom edge at 89% of the image height. It is completely blank matte pure white with hairline vertical joints. Above it the upper floors of an old red brick house on the left, a dark green tree crown in the middle and a modern glass facade on the right. In front of the hoarding, in the right third of the image, a black city bicycle leans against it, photographed from the side; its crisp shadow falls on the hoarding. Warm late sun from the left. Concrete pavement at the bottom. No people. The whole set belongs to one campaign for a construction measuring and site-control company: graphite, aluminium grey, raw concrete and off-white, with crimson red only as a tiny accent. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "kofer",
+   "size": "2048x1152",
+   "prompt": "Photorealistic studio photograph, 16:9. Two hands with light grey shirt cuffs hold a large flat rigid graphite box covered in fine black linen, seen from above in three-quarter perspective, turned about thirty degrees clockwise and floating over a dark grey to light grey gradient background. The top face of the box is completely blank, flat and large, about 60% of the image width. One hand holds the left corner, the other hand holds the front edge right of the centre, the fingers overlap the top face only at its very edge. Soft side light with a shadow crossing the upper part. The whole set belongs to one campaign for a construction measuring and site-control company: graphite, aluminium grey, raw concrete and off-white, with crimson red only as a tiny accent. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "sala",
+   "size": "2048x1152",
+   "prompt": "Photorealistic interior photograph, 16:9, exact frontal view. A modern meeting room with one very large completely blank matte pure white wall parallel to the camera, which fills the image from the left edge to 90% of the image width and from the top edge down to 80% of the image height. At the right edge a narrow strip of dark vertical wooden slats. In the lower third, in front of the wall, an oak table with five black office chairs, and a dark green plant in each lower corner. Two slim black linear pendant lights close to the top edge. Diagonal soft sunlight falls on the wall. No people, no pictures, no screens. The whole set belongs to one campaign for a construction measuring and site-control company: graphite, aluminium grey, raw concrete and off-white, with crimson red only as a tiny accent. High-end brand identity mockup photography, realistic materials, natural light, very high detail, subtle film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "inzenjerka",
+   "size": "1152x1408",
+   "prompt": "Half-length portrait of a confident woman site engineer in her thirties with a white safety helmet, clear protective glasses and a graphite jacket, seen slightly from below, looking up to the left. Behind her an out-of-focus structure of pale steel beams against a light grey sky. Documentary photograph, natural and unposed, workwear in graphite and navy blue, white safety helmets, no orange and no yellow. Realistic, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "stolar",
+   "size": "1536x1152",
+   "prompt": "A carpenter in a navy blue work shirt and white helmet measures a large timber frame with a tape measure outdoors on a building site, low camera angle, bright blue sky, warm new wood. Documentary photograph, natural and unposed, workwear in graphite and navy blue, white safety helmets, no orange and no yellow. Realistic, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "ploca",
+   "size": "1152x1536",
+   "prompt": "High camera angle from above on a large concrete floor slab of a building under construction: two workers in graphite workwear and white helmets set out a wall, bundles of steel reinforcement bars, blue and crimson hoses on the grey concrete. Documentary photograph, natural and unposed, workwear in graphite and navy blue, white safety helmets, no orange and no yellow. Realistic, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "zidar",
+   "size": "1536x1152",
+   "prompt": "A bricklayer in graphite workwear and a white helmet checks a new wall of pale grey blocks with a long aluminium spirit level, seen from the side against a light bright sky, scaffolding behind him. Documentary photograph, natural and unposed, workwear in graphite and navy blue, white safety helmets, no orange and no yellow. Realistic, very high detail, subtle film grain. Strictly no text, no letters, no logos."
+  },
+  {
+   "name": "laser",
+   "size": "1536x1152",
+   "prompt": "A compact black laser level on a small tripod stands on the concrete floor of a raw unfinished room in near darkness and projects one razor-thin perfectly horizontal glowing crimson red laser line across the whole rough concrete wall at mid height. Atmospheric, minimal, strong contrast. Realistic, very high detail. Strictly no text, no letters, no logos."
+  }
+ ]
+}
