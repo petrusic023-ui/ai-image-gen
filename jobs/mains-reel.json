@@ -1,0 +1,41 @@
+{
+ "project": "mains-reel",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "lokal",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, exact frontal elevation of a small city restaurant at early evening. The timber shopfront is painted in deep bottle green. Above the window one large plain blank flat bottle green fascia board, perfectly parallel to the camera, running across the full width of the image, between 24% and 38% of the image height, completely empty. Below it one large window with warm light and a few people eating inside, a green door on the right. Pale cream plastered wall above the fascia. Stone pavement in the lowest 14%. One person in a dark coat walks past on the left, slightly motion-blurred, below the fascia. One campaign for a modern neighbourhood restaurant: deep bottle green hex 0E5A3C, warm cream hex F3EDDF and near-black, and the natural colours of the food. Premium brand identity case study photography, hard warm directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "jelo",
+   "size": "1152x2048",
+   "prompt": "Photorealistic food photograph, vertical 9:16, exact top-down view from directly above. One round cream ceramic plate centred horizontally and at 58% of the image height, filling 78% of the image width, with a generous roast half chicken with crisp golden skin, charred lemon half and green herbs in its own jus. The plate stands on a smooth deep bottle green table top. One plain steel fork lies to the right of the plate. The upper 28% of the image is empty green table. Appetising, natural, hard side light with a long crisp shadow. One campaign for a modern neighbourhood restaurant: deep bottle green hex 0E5A3C, warm cream hex F3EDDF and near-black, and the natural colours of the food. Premium brand identity case study photography, hard warm directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "meni",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16, frontal view. One hand of a guest holds up a single tall thick cream paper menu card, completely blank, perfectly flat and parallel to the camera with straight edges: left edge at 18%, right edge at 80% of the image width, top edge at 15%, bottom edge at 76% of the image height. The thumb overlaps only the lower right edge of the card. Background: a softly blurred bottle green restaurant wall and a table with a glass of red wine, warm evening light. One campaign for a modern neighbourhood restaurant: deep bottle green hex 0E5A3C, warm cream hex F3EDDF and near-black, and the natural colours of the food. Premium brand identity case study photography, hard warm directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "kecelja",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16. A waiter stands facing the camera against a plain cream plastered wall, cropped from the chin to the thighs, head not visible, wearing a white shirt with rolled sleeves and a plain heavy bottle green canvas apron with a completely blank flat bib. The waiter holds one cream plate with a grilled steak and fries in one hand at the lower left, below the bib. Hard side light, crisp fabric texture. One campaign for a modern neighbourhood restaurant: deep bottle green hex 0E5A3C, warm cream hex F3EDDF and near-black, and the natural colours of the food. Premium brand identity case study photography, hard warm directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "kesa",
+   "size": "1152x2048",
+   "prompt": "Photorealistic product photograph, vertical 9:16, frontal eye-level view. One plain tall flat cream paper takeaway bag with a folded top, completely blank front, perfectly parallel to the camera: left edge at 24%, right edge at 76% of the image width, top edge at 27%, bottom edge at 74% of the image height. It stands on a bottle green painted counter in front of a bottle green wall, hard warm light from the left, long crisp shadow. One campaign for a modern neighbourhood restaurant: deep bottle green hex 0E5A3C, warm cream hex F3EDDF and near-black, and the natural colours of the food. Premium brand identity case study photography, hard warm directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "sto",
+   "size": "1152x1408",
+   "prompt": "Photorealistic candid photograph, vertical 4:5. Two friends, a man around 35 and a woman around 40, eat and laugh at a small bottle green restaurant table with two cream plates of roast chicken and steak and two glasses of red wine, warm evening light, cream wall behind them, natural faces, real moment, documentary feeling. One campaign for a modern neighbourhood restaurant: deep bottle green hex 0E5A3C, warm cream hex F3EDDF and near-black, and the natural colours of the food. Premium brand identity case study photography, hard warm directional light with crisp shadows, realistic materials, very high detail, fine film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  }
+ ]
+}
