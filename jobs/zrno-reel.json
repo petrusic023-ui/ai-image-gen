@@ -1,0 +1,56 @@
+{
+ "project": "zrno-reel",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "bag",
+   "size": "1152x2048",
+   "prompt": "Photorealistic product photograph, vertical 9:16. A tall rigid matte black paper seed bag with a crisp flat front and a neatly folded flat top stands on a pale stone surface against a plain light grey wall. It is seen in three-quarter perspective: the wide flat front face points slightly to the left and fills about 68% of the image width, from the left edge inwards, and is cropped by the left and bottom image edges; the narrow side face with a soft paper gusset is visible on its right. The front face is completely blank, smooth and flat, matte black #10130F. To the right behind it stands a second identical bag in pale off-white, partly hidden. A few loose golden wheat grains lie on the stone at the lower right. Soft studio light from the right. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "sensor",
+   "size": "1152x2048",
+   "prompt": "Photorealistic strongly backlit photograph, vertical 9:16. A man's hand and forearm come from the upper right, almost a dark silhouette with warm skin only at the edges, pushing a slim black soil sensor probe down into dark loose soil at the bottom of the image. The head of the probe is one thick flat round disc facing the camera exactly frontally, a perfect circle like a round glass display, in the centre of the image, its diameter about 46% of the image width. The round display is switched off, completely blank glossy black, with a thin black metal bezel. Behind it a very bright, almost white hazy sky. Graphic, minimal, high contrast. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "billboard",
+   "size": "2048x1152",
+   "prompt": "Photorealistic photograph, 16:9, exact frontal elevation view across an empty asphalt country road. One extremely long rectangular billboard panel, completely blank matte pale misty off-white #E6EADF, perfectly parallel to the camera, with straight horizontal edges: its left edge is at 5% and its right edge at 95% of the image width, its top edge at 20% and its bottom edge at 66% of the image height. Soft out-of-focus leaf shadows fall on its lower part. Above it the crowns of tall poplars with golden autumn leaves and patches of blue sky. Below it a low plain concrete wall, a strip of grass, a kerb and dark asphalt. No cars, no people, no poles in front of the panel. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "phone",
+   "size": "1152x2048",
+   "prompt": "Photorealistic photograph, vertical 9:16. A right hand with a black jacket cuff enters from the lower right and holds a modern black smartphone with thin bezels, turned about sixteen degrees clockwise, seen from straight in front, very large: the phone is about 68% of the image height and sits in the centre. The screen is completely blank, evenly lit pale misty off-white #E9EDE2, no notch content, no icons. Background: a dark wheat field at dusk, out of focus, deep green and brown with a little golden rim light on the ears. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "facade",
+   "size": "1152x2048",
+   "prompt": "Photorealistic architectural photograph at dusk, vertical 9:16, exact frontal elevation view. A huge nearly square LED screen, switched off, completely blank matte charcoal black #151914, is mounted flat on the front of a monumental concrete grain silo building with vertical cylindrical concrete ribs. The screen is perfectly parallel to the camera with straight edges: left edge at 8%, right edge at 92% of the image width, top edge at 13%, bottom edge at 64% of the image height, with a thin dark steel frame. Warm golden light strips on both sides of the building, dark steel doors below the screen, a wide wet concrete forecourt in the lower quarter with soft reflections. No people, no vehicles. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "agronom",
+   "size": "1152x1280",
+   "prompt": "Documentary photograph, slightly cool and dark with warm highlights. Inside a large research greenhouse in the evening a woman agronomist in a light work coat, seen from the side at some distance, bends over long tables with rows of young green wheat seedlings in trays and checks a leaf. Thin linear grow lights recede in perspective, some orange and blue plastic crates give small colour accents. Calm, real, unposed. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "ruke",
+   "size": "1024x1024",
+   "prompt": "Close-up documentary photograph. Two hands of a farmer hold a handful of dark crumbly soil with one small green wheat seedling with visible roots. Soft golden side light, dark out-of-focus background. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "polja",
+   "size": "1024x1024",
+   "prompt": "Aerial photograph looking exactly straight down. Large perfectly circular irrigated crop fields in different greens, gold and brown lie close to each other in a dry landscape, with fine concentric tractor lines inside the circles. Crisp, graphic, natural colours. The whole set belongs to one campaign for a crop-monitoring software company: near-black green, deep forest green and pale misty off-white objects, with golden low sunlight as the only strong colour. High-end brand identity mockup photography, realistic materials, natural texture, very high detail, slight film grain. Strictly no text, no letters, no numbers, no logos, no icons, no brand marks anywhere in the image."
+  },
+  {
+   "name": "klasje",
+   "size": "1152x2048",
+   "prompt": "Very out-of-focus dark silhouettes of a few large wheat ears and stalks close to the lens, strongly blurred, nearly black with a little brown, on a pure white #FFFFFF background. They rise from the bottom edge and fill only the lower right half of the vertical image; the upper left half stays pure white. Strictly no text."
+  }
+ ]
+}
