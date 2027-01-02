@@ -1,0 +1,20 @@
+{
+ "project": "zeljko-studio",
+ "model": "gpt-image-2",
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "k1-iza-ramena-v2",
+   "references": [
+    "refs/studio-blockout/k1.png",
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/zeljko-studio/k3-zavaljen.png"
+   ],
+   "prompt": "Image 1 is a rough grey 3D blockout of the shot. LAYOUT LOCKED: keep its camera angle, lens, framing, the position and size of every object and the pose of the man exactly as in image 1; replace every rough shape with the real thing. Never show blocks, mannequin parts or flat colours. SHOT: over his right shoulder from behind, he types, we see the back of his head, the glowing monitor and the laptop. The monitor shows a clean dark design application with a website layout made of image blocks, one orange block, no readable words. THE MAN: images 2 and 3 are one real photo of the same man (close-up and full); he supplied them for his own personal-brand avatar. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not make him older, heavier or more generic. He wears a fine black turtleneck with long sleeves and dark blue jeans. IMPORTANT: image 4 shows the same man in the same room from another side; match its materials, lamp colour, light and grading, but not its camera. In this shot we look at the OPPOSITE wall: behind the monitor the wall is COMPLETELY BARE warm grey plaster, with no posters, no frames, no shelves, no books. On the left edge a sliver of the night window. On the desk only what image 1 shows: one small brass desk lamp behind his head on the left, the monitor, the keyboard, the mouse on a dark pad, the laptop on the right. No second lamp. Small premium home design studio at night, smoked-oak desk top, black mesh office chair, low-key cinematic contrast, slight haze. Real high-end cinematic film still, 35 mm, shallow depth of field, natural skin texture, natural hands with five fingers, fine film grain. Wide 16:9 frame. No readable text, no letters, no logos, no brand marks, no watermark, no other people."
+  }
+ ]
+}
