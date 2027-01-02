@@ -1,0 +1,38 @@
+{
+ "project": "zeljko-studio",
+ "model": "gpt-image-2",
+ "parallel": 3,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "k1-iza-ramena",
+   "references": [
+    "refs/studio-blockout/k1.png",
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "Image 1 is a rough grey 3D blockout of the shot. LAYOUT LOCKED: keep its camera angle, lens, framing, the position and size of every object and the pose of the man exactly as in image 1; replace every rough shape with the real thing. Never show blocks, mannequin parts or flat colours. SHOT: over his right shoulder from behind, he types, we see the back of his head, the glowing monitor and the laptop. The monitor shows a clean dark design application with a website layout made of image blocks, one orange block, no readable words. THE MAN: images 2 and 3 are one real photo of the same man (close-up and full); he supplied them for his own personal-brand avatar. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not make him older, heavier or more generic. He wears a fine black turtleneck with long sleeves and dark blue jeans. LOOK OF THE ROOM, identical in every shot: a small premium home design studio at night. Walls in deep warm grey plaster, smoked-oak desk top with black metal legs, black mesh office chair, dark rust-coloured wool rug, large window with black frames and a softly blurred night city outside. On the back wall thin oak shelves with design books and three framed abstract posters in plain white frames: ochre, terracotta, deep blue, without any letters. A brass floor lamp and a small brass desk lamp glow warm amber. The monitor lights him with soft cool light; warm lamp light from behind gives a thin rim on hair and shoulders. Low-key, moody, cinematic contrast, slight haze. Real high-end cinematic film still, 35 mm, shallow depth of field, natural skin texture, natural hands with five fingers, fine film grain. Wide 16:9 frame. No readable text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "k2-sa-strane",
+   "references": [
+    "refs/studio-blockout/k2.png",
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "Image 1 is a rough grey 3D blockout of the shot. LAYOUT LOCKED: keep its camera angle, lens, framing, the position and size of every object and the pose of the man exactly as in image 1; replace every rough shape with the real thing. Never show blocks, mannequin parts or flat colours. SHOT: three-quarter view from his left-front side of the desk while he types, looking at the monitor that stands just outside the frame on the right; concentrated, calm, mouth closed. The cool light of the screen falls on his face. THE MAN: images 2 and 3 are one real photo of the same man (close-up and full); he supplied them for his own personal-brand avatar. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not make him older, heavier or more generic. He wears a fine black turtleneck with long sleeves and dark blue jeans. LOOK OF THE ROOM, identical in every shot: a small premium home design studio at night. Walls in deep warm grey plaster, smoked-oak desk top with black metal legs, black mesh office chair, dark rust-coloured wool rug, large window with black frames and a softly blurred night city outside. On the back wall thin oak shelves with design books and three framed abstract posters in plain white frames: ochre, terracotta, deep blue, without any letters. A brass floor lamp and a small brass desk lamp glow warm amber. The monitor lights him with soft cool light; warm lamp light from behind gives a thin rim on hair and shoulders. Low-key, moody, cinematic contrast, slight haze. Real high-end cinematic film still, 35 mm, shallow depth of field, natural skin texture, natural hands with five fingers, fine film grain. Wide 16:9 frame. No readable text, no letters, no logos, no brand marks, no watermark, no other people."
+  },
+  {
+   "name": "k3-zavaljen",
+   "references": [
+    "refs/studio-blockout/k3.png",
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "Image 1 is a rough grey 3D blockout of the shot. LAYOUT LOCKED: keep its camera angle, lens, framing, the position and size of every object and the pose of the man exactly as in image 1; replace every rough shape with the real thing. Never show blocks, mannequin parts or flat colours. SHOT: from the front, across the desk; he leans back in the chair with both hands clasped behind his head, elbows out, satisfied with the finished work, a very slight smile, looking just past the lens. In the foreground the plain dark back of the monitor on the right and the back of the laptop, both without logos. THE MAN: images 2 and 3 are one real photo of the same man (close-up and full); he supplied them for his own personal-brand avatar. PRESERVE EXACTLY his face and its proportions, eyes, brows, nose, lips, jaw, ears, light stubble, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not make him older, heavier or more generic. He wears a fine black turtleneck with long sleeves and dark blue jeans. LOOK OF THE ROOM, identical in every shot: a small premium home design studio at night. Walls in deep warm grey plaster, smoked-oak desk top with black metal legs, black mesh office chair, dark rust-coloured wool rug, large window with black frames and a softly blurred night city outside. On the back wall thin oak shelves with design books and three framed abstract posters in plain white frames: ochre, terracotta, deep blue, without any letters. A brass floor lamp and a small brass desk lamp glow warm amber. The monitor lights him with soft cool light; warm lamp light from behind gives a thin rim on hair and shoulders. Low-key, moody, cinematic contrast, slight haze. Real high-end cinematic film still, 35 mm, shallow depth of field, natural skin texture, natural hands with five fingers, fine film grain. Wide 16:9 frame. No readable text, no letters, no logos, no brand marks, no watermark, no other people."
+  }
+ ]
+}
