@@ -1,0 +1,79 @@
+{
+ "project": "pieday-reel",
+ "model": "gpt-image-2",
+ "parallel": 6,
+ "defaults": {
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "pizza-pep",
+   "size": "1536x1280",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. One large round New York style pepperoni pizza floating in the air, seen from the front at about 40 degrees above, so the round pizza reads as a wide ellipse. Puffy golden blistered crust, glossy tomato sauce, melted mozzarella, many cupped crispy pepperoni slices with small pools of oil. One single triangular slice at the front right is lifted up and out of the pizza with long stretchy melted cheese strings connecting it. Premium food advertising photography, soft key light from the upper left, crisp highlights, very sharp, rich natural colour, highly appetising, realistic, not illustrated, not 3D-looking. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "pizza-mush",
+   "size": "1536x1280",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. One large round white pizza with mushrooms floating in the air, seen from the front at about 40 degrees above, so the round pizza reads as a wide ellipse. Puffy golden blistered crust, creamy white sauce, melted mozzarella, many roasted sliced brown mushrooms with golden edges, fresh thyme leaves, black pepper. One single triangular slice at the front left is lifted up and out of the pizza with long stretchy melted cheese strings connecting it. Premium food advertising photography, soft key light from the upper left, crisp highlights, very sharp, rich natural colour, highly appetising, realistic, not illustrated, not 3D-looking. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "layers-base",
+   "size": "1152x2048",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. Exploded view of a pizza: exactly four separate horizontal round layers floating one above the other on one vertical axis, all the same diameter, all seen from the front at the same low camera angle of about 20 degrees above, so each layer is a flat wide ellipse about 80 percent of the image width. Clear empty blue gaps between all layers, no layer touches or overlaps another. From bottom to top: 1) at the bottom, a baked round pizza dough base with a puffy golden blistered crust rim and a plain bare centre, 2) a thin round disc of glossy red tomato sauce with slightly irregular edge, 3) a thin round disc of melted white and golden mozzarella cheese with soft drips at the edge, 4) at the top, a flat round arrangement of about fourteen cupped crispy pepperoni slices floating side by side in one plane. Premium food advertising photography, soft key light from the upper left, crisp highlights, very sharp, rich natural colour, highly appetising, realistic, not illustrated, not 3D-looking. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "layers-top",
+   "size": "1152x2048",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. Exploded view of pizza toppings: exactly three separate horizontal round layers floating one above the other on one vertical axis, all the same diameter, each seen from the front at the same low camera angle of about 20 degrees above, exactly the same camera angle, width and light as the layers in the reference image, so each layer is a flat wide ellipse about 80 percent of the image width. Large clear empty blue gaps between the layers, no layer touches another. From bottom to top: 1) at the bottom, a flat round arrangement of about sixteen roasted brown mushroom slices in one plane, 2) in the middle, a flat round arrangement of about sixteen fresh green jalapeno rings in one plane, 3) at the top, one flat thin spiral drizzle of glossy amber red hot honey with chilli flakes, a continuous thick ribbon lying in one plane. Premium food advertising photography, soft key light from the upper left, crisp highlights, very sharp, rich natural colour, highly appetising, realistic, not illustrated, not 3D-looking. Strictly no text, no letters, no numbers, no logos, no people, no hands.",
+   "references": [
+    "output/pieday-reel/layers-base.png"
+   ]
+  },
+  {
+   "name": "pizza-full",
+   "size": "1536x1024",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. One whole round pizza, not cut, floating, seen from the front at a low camera angle of about 20 degrees above, a flat wide ellipse. Puffy golden blistered crust, tomato sauce, melted mozzarella, cupped crispy pepperoni, roasted mushroom slices, green jalapeno rings and a shiny drizzle of amber hot honey. Premium food advertising photography, soft key light from the upper left, crisp highlights, very sharp, rich natural colour, highly appetising, realistic, not illustrated, not 3D-looking. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "sides",
+   "size": "1536x1536",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. Four separate items in a strict two by two grid with very wide empty blue space between them, each item centred in its own quarter, same scale, seen from the front slightly from above: top left a small pile of five baked garlic knots with parsley and butter, top right a small pile of six glazed crispy chicken wings, bottom left one plain 330 ml aluminium drink can in solid bright tomato red, completely blank, standing upright, bottom right one plain 330 ml aluminium drink can in solid lemon yellow, completely blank, standing upright. Tiny cold water droplets on both cans. Premium food advertising photography, soft key light from the upper left, crisp highlights, very sharp, rich natural colour, highly appetising, realistic, not illustrated, not 3D-looking. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "icons",
+   "size": "1536x1024",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. Three separate small items side by side with very wide empty blue space between them, same scale, seen from slightly above: left a small heap of sliced roasted brown mushrooms, middle a small heap of fresh green jalapeno rings, right a small round white ceramic bowl filled with glossy amber red hot honey with chilli flakes. Premium food advertising photography, soft key light from the upper left, crisp highlights, very sharp, rich natural colour, highly appetising, realistic, not illustrated, not 3D-looking. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "tray",
+   "size": "1536x1024",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. One empty large rectangular brushed aluminium pizza sheet tray with a low rolled rim, lined with plain clean cream coloured baking paper, seen from the front at a low camera angle of about 25 degrees above, perfectly symmetrical and horizontal, filling about 88 percent of the image width. Premium product photography, soft key light from the upper left, very sharp, realistic. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "box-open",
+   "size": "1536x1536",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. One open empty square takeaway pizza box made of thick matte cream white cardboard, seen exactly from the front and about 30 degrees above, perfectly symmetrical. The base lies flat with low walls, the square lid stands open at the back, upright and facing the camera, completely blank. Nothing inside. Premium packaging photography, soft key light from the upper left, crisp cardboard edges, very sharp, realistic. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "box-closed",
+   "size": "1536x1536",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. One closed square takeaway pizza box made of thick matte cream white cardboard, floating and tilted towards the camera, so the completely blank square lid faces the viewer almost frontally, slightly rotated, with the thin front wall and one side wall visible below. The lid is large, flat, clean and evenly lit. Premium packaging photography, soft key light from the upper left, crisp cardboard edges, very sharp, realistic. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "old-hero",
+   "size": "1536x1024",
+   "prompt": "Cheap amateur snapshot from around 2009 taken with a small compact digital camera and harsh direct flash, slightly yellow white balance, flat light, unstyled, a little greasy, honest and ordinary, in focus. A pepperoni pizza on a round metal pan on a dark varnished wooden restaurant table, a plastic cup of cola and a paper napkin beside it, dark restaurant background. The pizza sits in the right half of the image, the left half is mostly the dark table and dark background. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "old-hero-2",
+   "size": "1536x1024",
+   "prompt": "Cheap amateur snapshot from around 2009 taken with a small compact digital camera and harsh direct flash, slightly yellow white balance, flat light, unstyled, a little greasy, honest and ordinary, in focus. A mushroom and ham pizza on a round metal pan on a dark varnished wooden restaurant table, a small glass bowl of ketchup beside it, dark restaurant background. The pizza sits in the right half of the image, the left half is mostly the dark table and dark background. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  },
+  {
+   "name": "old-grid",
+   "size": "1536x1536",
+   "prompt": "Cheap amateur snapshot from around 2009 taken with a small compact digital camera and harsh direct flash, slightly yellow white balance, flat light, unstyled, a little greasy, honest and ordinary, in focus. Four separate photographs in an exact two by two grid with no gaps and no borders, each a top-down flash snapshot of a different whole pizza on a round metal pan on the same dark wooden table, each pizza centred in its quarter: top left plain cheese pizza with one olive in the middle, top right pepperoni pizza, bottom left ham and mushroom pizza, bottom right pizza with peppers, onions and bacon. Strictly no text, no letters, no numbers, no logos, no people, no hands."
+  }
+ ]
+}
