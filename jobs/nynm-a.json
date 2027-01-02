@@ -1,0 +1,47 @@
+{
+ "project": "nynm-a",
+ "model": "gpt-image-2",
+ "parallel": 4,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "front-sedi",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "The reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. Wide cinematic 16:9 photograph of an almost empty, huge dark studio: a seamless charcoal wall and floor that meet in a soft curve, no visible corners, no objects on the wall. One single soft overhead spotlight makes a wide oval pool of NEUTRAL WHITE light on the floor around a small desk; the rest falls off into near black, the wall behind is dark grey and completely empty. Light is strictly neutral, colourless, almost monochrome. THE PERSON AND DESK ARE SMALL IN THE FRAME: the desk is exactly in the horizontal centre and only 16 percent of the frame width; floor contact of the desk legs at 70 percent of the frame height; the whole upper 40 percent of the picture is empty wall. Camera at eye level, far away, long lens, straight and level. Simple thin white desk with straight legs, one slim flat monitor, black mesh office chair. Crisp sharp small figure, real photograph, fine film grain. No text, no logos, no other people. He wears a black crew-neck t-shirt, charcoal trousers, white sneakers. VIEW FROM THE FRONT: we see the BACK of the monitor standing in the middle of the desk, he sits behind it facing the camera, working, head slightly lowered, only the top half of his face and hair visible above the monitor, legs and chair visible under the desk. A mug and a notebook on the desk."
+  },
+  {
+   "name": "grad",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "The reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. Wide cinematic 16:9 photograph at dawn. He is seen FROM BEHIND, full figure, black crew-neck t-shirt, charcoal trousers, white sneakers, standing in the exact horizontal centre on a bare concrete roof terrace, both hands resting on a low parapet, looking over a generic, invented, unrecognisable modern city. A thick sea of low fog covers the city; dark, clearly silhouetted towers of different heights rise from the fog along the whole width, one slender invented tower in the centre behind him clearly taller than the rest (no real-world landmark, no spire that resembles a known building). Huge clean empty sky with a smooth gradient, grey-blue on the left to warm peach on the right, no clouds, sky fills the upper 55 percent. He is small: head at 62 percent of the frame height, feet at 90 percent. The terrace walls run symmetrically to both lower corners. Calm, crisp, real photograph, 35 mm lens. No text, no logos, no other people."
+  },
+  {
+   "name": "noc",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "The reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. Wide cinematic 16:9 photograph at night. Dark room with floor-to-ceiling windows across the entire width, divided by four thin black vertical window frames placed symmetrically. In the exact centre he sits at a simple desk with his BACK to the camera, a pure black silhouette, head above the back of a black office chair, a large black monitor in front of him; only a faint rim of city light on his hair. Outside: a generic, invented, unrecognisable modern city at night, towers with small warm windows at the left and right, a dark river with reflections low in the middle, dark clean night sky in the upper centre. Room, desk, chair and person are almost pure black. Head top at 40 percent of the frame height. Sharp, real photograph, deep blacks, warm and cool city lights. No text, no logos, no landmarks, no other people."
+  },
+  {
+   "name": "polje",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ],
+   "prompt": "The reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. Wide cinematic 16:9 photograph at sunrise on an endless flat lowland plain: a field of knee-high dry golden grass with low soft undulations, one gentle dark rise of land on the left. He is very small, full figure seen from behind, black crew-neck t-shirt, charcoal trousers, white sneakers, standing on a faint path slightly right of the centre (57 percent of the width), exactly in front of the low sun, which glows right behind his head; his very long shadow falls toward the lower left of the camera across the grass. Horizon at 73 percent of the frame height; the whole area above it is a huge, clean, cloudless sky with a smooth gradient from deep grey-blue on top to warm gold at the horizon. Figure height about 14 percent of the frame. Backlit grass tips, light haze, real photograph, 50 mm lens. No text, no logos, no buildings, no other people."
+  }
+ ]
+}
