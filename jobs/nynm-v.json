@@ -1,0 +1,41 @@
+{
+ "project": "nynm-v",
+ "model": "gpt-image-2",
+ "parallel": 3,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "grad",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/grad.png"
+   ],
+   "prompt": "The THIRD reference is the same scene in landscape format: recreate EXACTLY that scene, same light, same colours, same mood, same clothes and pose, now composed natively for a TALL VERTICAL 9:16 picture. The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. He is seen from behind in the exact horizontal centre, full figure, standing on the concrete roof terrace with both hands on the low parapet; top of his head at 60 percent of the picture height, feet at 88 percent. Behind the parapet a thick sea of low fog; dark clearly silhouetted towers of different heights rise out of it across the whole width, several of them tall, reaching up to 42 percent of the picture height, one slender invented tower behind him tallest, up to 36 percent. Everything above is a huge, clean, cloudless dawn sky with a smooth gradient, grey-blue at the top to warm peach at the fog line; the sky fills the upper half. Real photograph, crisp, no text, no logos, no real-world landmark, no other people."
+  },
+  {
+   "name": "noc",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/noc.png"
+   ],
+   "prompt": "The THIRD reference is the same scene in landscape format: recreate EXACTLY that scene, same light, same colours, same mood, same clothes and pose, now composed natively for a TALL VERTICAL 9:16 picture. The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. Dark room, floor-to-ceiling window across the entire width and full height, divided by three thin black vertical frames placed symmetrically. In the exact centre, low in the picture, he sits at a simple desk with his back to the camera, a pure black silhouette with a large black monitor in front of him, top of his head at 58 percent of the picture height. Outside a generic invented modern city at night: towers with small warm windows from 38 to 62 percent of the height, dark river with reflections below them, and a very large, dark, clean night sky filling the upper 38 percent. Room, desk, chair and person are almost pure black. Real photograph, crisp, no text, no logos, no real-world landmark, no other people."
+  },
+  {
+   "name": "polje",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/polje.png"
+   ],
+   "prompt": "The THIRD reference is the same scene in landscape format: recreate EXACTLY that scene, same light, same colours, same mood, same clothes and pose, now composed natively for a TALL VERTICAL 9:16 picture. The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. Endless flat plain with knee-high dry golden grass at sunrise. He stands very small, full figure from behind, in the exact horizontal centre, directly in front of the low sun which glows behind his head; his long shadow falls toward the camera. Horizon at 70 percent of the picture height, figure height about 11 percent of the picture. Everything above the horizon is a huge clean cloudless sky with a smooth gradient from deep grey-blue at the top to warm gold at the horizon. Real photograph, crisp, no text, no logos, no real-world landmark, no other people."
+  }
+ ]
+}
