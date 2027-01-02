@@ -1,0 +1,71 @@
+{
+ "project": "nynm-b",
+ "model": "gpt-image-2",
+ "parallel": 4,
+ "defaults": {
+  "size": "2048x1152",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "bok-misli",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/front-sedi.png"
+   ],
+   "prompt": "The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. The THIRD reference is the set: keep EXACTLY the same dark studio, same seamless wall and floor, same single neutral-white overhead light, same long-lens eye-level camera, same small scale, same floor line, same white desk, same monitor and black mesh chair, same neutral colourless light; desk in the exact horizontal centre, legs touching the floor at the same height. Only the camera side and the pose change. Wide 16:9, real photograph, small crisp figure, empty wall everywhere around him, no text, no logos, no other people. PURE SIDE VIEW (profile): the desk is seen from its short side, so it looks narrow, standing just left of the centre; the slim monitor is seen edge-on on the left part of the desk with its lit screen facing right; he is on the right side of the desk, in profile, facing LEFT. Whole body, chair and wheels visible. He wears a black crew-neck t-shirt, charcoal trousers, white sneakers. Pose: leaning back in the chair, one hand on his chin, looking up over the monitor, thinking."
+  },
+  {
+   "name": "bok-kuca",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/front-sedi.png"
+   ],
+   "prompt": "The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. The THIRD reference is the set: keep EXACTLY the same dark studio, same seamless wall and floor, same single neutral-white overhead light, same long-lens eye-level camera, same small scale, same floor line, same white desk, same monitor and black mesh chair, same neutral colourless light; desk in the exact horizontal centre, legs touching the floor at the same height. Only the camera side and the pose change. Wide 16:9, real photograph, small crisp figure, empty wall everywhere around him, no text, no logos, no other people. PURE SIDE VIEW (profile): the desk is seen from its short side, so it looks narrow, standing just left of the centre; the slim monitor is seen edge-on on the left part of the desk with its lit screen facing right; he is on the right side of the desk, in profile, facing LEFT. Whole body, chair and wheels visible. He wears a black crew-neck t-shirt, charcoal trousers, white sneakers. Pose: leaning forward, both hands on the keyboard, intensely working, face lit by the screen. About a dozen loose white paper sheets, two black notebooks and one mug scattered on the floor around the desk."
+  },
+  {
+   "name": "bok-telefon",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/front-sedi.png"
+   ],
+   "prompt": "The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. The THIRD reference is the set: keep EXACTLY the same dark studio, same seamless wall and floor, same single neutral-white overhead light, same long-lens eye-level camera, same small scale, same floor line, same white desk, same monitor and black mesh chair, same neutral colourless light; desk in the exact horizontal centre, legs touching the floor at the same height. Only the camera side and the pose change. Wide 16:9, real photograph, small crisp figure, empty wall everywhere around him, no text, no logos, no other people. PURE SIDE VIEW (profile): the desk is seen from its short side, so it looks narrow, standing just left of the centre; the slim monitor is seen edge-on on the left part of the desk with its lit screen facing right; he is on the right side of the desk, in profile, facing LEFT. Whole body, chair and wheels visible. He wears a plain white t-shirt, black trousers, white sneakers. Pose: relaxed, leaning far back in the chair, legs stretched out under the desk and crossed at the ankles, looking at a phone he holds in both hands with a small smile."
+  },
+  {
+   "name": "bok-pise",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/front-sedi.png"
+   ],
+   "prompt": "The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. The THIRD reference is the set: keep EXACTLY the same dark studio, same seamless wall and floor, same single neutral-white overhead light, same long-lens eye-level camera, same small scale, same floor line, same white desk, same monitor and black mesh chair, same neutral colourless light; desk in the exact horizontal centre, legs touching the floor at the same height. Only the camera side and the pose change. Wide 16:9, real photograph, small crisp figure, empty wall everywhere around him, no text, no logos, no other people. PURE SIDE VIEW (profile): the desk is seen from its short side, so it looks narrow, standing just left of the centre; the slim monitor is seen edge-on on the left part of the desk with its lit screen facing right; he is on the right side of the desk, in profile, facing LEFT. Whole body, chair and wheels visible. He wears a plain white t-shirt, black trousers, white sneakers. Pose: standing at the desk, bent forward over it, one hand flat on the desk, the other drawing with a pen on a large sheet of paper; the empty chair stands pushed back behind him on the right."
+  },
+  {
+   "name": "front-stoji",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/front-sedi.png"
+   ],
+   "prompt": "The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. The THIRD reference is the set: keep EXACTLY the same dark studio, same seamless wall and floor, same single neutral-white overhead light, same long-lens eye-level camera, same small scale, same floor line, same white desk, same monitor and black mesh chair, same neutral colourless light; desk in the exact horizontal centre, legs touching the floor at the same height. Only the camera side and the pose change. Wide 16:9, real photograph, small crisp figure, empty wall everywhere around him, no text, no logos, no other people. VIEW FROM THE FRONT exactly as in the set reference, back of the monitor towards us. He wears a plain white t-shirt, black trousers, white sneakers. Pose: standing behind the desk, leaning forward with straight arms, both hands on the desk edges left and right of the monitor, head lowered towards the screen, face visible above the monitor; the empty chair behind him."
+  },
+  {
+   "name": "kosi-laptop",
+   "depth": true,
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg",
+    "output/nynm-a/front-sedi.png"
+   ],
+   "prompt": "The first two reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. Keep him recognisable: same face, short dark-brown hair with the same hairline, light stubble, slim build; do not make him older or heavier. The THIRD reference is the set: keep EXACTLY the same dark studio, same seamless wall and floor, same single neutral-white overhead light, same long-lens eye-level camera, same small scale, same floor line, same white desk, same monitor and black mesh chair, same neutral colourless light; desk in the exact horizontal centre, legs touching the floor at the same height. Only the camera side and the pose change. Wide 16:9, real photograph, small crisp figure, empty wall everywhere around him, no text, no logos, no other people. THREE-QUARTER VIEW. He wears a plain white t-shirt, black trousers, white sneakers. Instead of the monitor there is an open slim laptop and a takeaway coffee cup on the desk. Pose: sitting turned sideways next to the desk, one leg crossed over the other, one elbow on the desk, holding a phone, calm satisfied smile."
+  }
+ ]
+}
