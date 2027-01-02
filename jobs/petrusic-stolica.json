@@ -1,0 +1,27 @@
+{
+ "project": "petrusic-stolica",
+ "model": "gpt-image-2",
+ "parallel": 2,
+ "defaults": {
+  "size": "1152x2048",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "stolica-prica",
+   "prompt": "The reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. PRESERVE EXACTLY his face and its proportions, eyes, straight dark brows, nose, lips, jaw, ears, light stubble and small skin marks, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not make him older, heavier or more generic; even small in the frame the face is sharp and clearly him. He wears a black fine-knit turtleneck, dark charcoal trousers and clean white minimal sneakers. He sits on a simple mid-century chair with a cognac-brown leather seat and slim oak legs. POSE: caught in the middle of a sentence while talking to the camera, mouth slightly open, eyes into the lens, one leg crossed over the other, leaning a little forward, both hands in front of the chest in a natural explaining gesture, slightly asymmetric, not posed. COMPOSITION: whole figure and whole chair visible and horizontally centred; the top of his head is at 39 percent of the frame height, the shoes at 84 percent; everything above his head is empty background. Plain seamless light warm-grey studio background, perfectly even, hex #ECECE9 from top to bottom, no horizon line, only one soft natural contact shadow on the floor under the chair. Soft large daylight key from the front left, gentle fill. Real unretouched-looking studio photograph, 50 mm lens at chest height, natural skin texture, natural fabric folds, natural hands with five fingers. Vertical 9:16 frame. No text, no logos, no other objects, no other people.",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ]
+  },
+  {
+   "name": "stolica-pokazuje",
+   "prompt": "The reference photos (close-up and full photo of the same shot) show one real man who supplied them for his own personal-brand avatar. PRESERVE EXACTLY his face and its proportions, eyes, straight dark brows, nose, lips, jaw, ears, light stubble and small skin marks, and the hair: same dark brown colour, length and texture, same hairline and temples. Do not make him older, heavier or more generic; even small in the frame the face is sharp and clearly him. He wears a black fine-knit turtleneck, dark charcoal trousers and clean white minimal sneakers. He sits on a simple mid-century chair with a cognac-brown leather seat and slim oak legs. POSE: sitting relaxed, torso turned slightly towards the right side of the image, looking at the empty space next to him with a slight amused smile, one open palm presenting something in that empty space, the other hand resting on his thigh, natural and unposed. COMPOSITION: the whole figure with the chair stands in the left part of the frame, horizontally centred at 30 percent of the width and no wider than half of the frame; the top of his head is at 42 percent of the frame height, the shoes at 84 percent; the whole right half and everything above him is empty background. Plain seamless light warm-grey studio background, perfectly even, hex #ECECE9 from top to bottom, no horizon line, only one soft natural contact shadow on the floor under the chair. Soft large daylight key from the front left, gentle fill. Real unretouched-looking studio photograph, 50 mm lens at chest height, natural skin texture, natural fabric folds, natural hands with five fingers. Vertical 9:16 frame. No text, no logos, no other objects, no other people.",
+   "references": [
+    "refs/zeljko/osnova-lice.jpg",
+    "refs/zeljko/osnova.jpg"
+   ]
+  }
+ ]
+}
