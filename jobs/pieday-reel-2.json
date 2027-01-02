@@ -1,0 +1,19 @@
+{
+ "project": "pieday-reel",
+ "model": "gpt-image-2",
+ "parallel": 2,
+ "defaults": {
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ "images": [
+  {
+   "name": "honey-2",
+   "size": "1536x1024",
+   "prompt": "Isolated cut-out product shot on a completely flat, uniform, solid pure blue background, hex 0000FF, edge to edge, like a chroma key backdrop: no gradient, no floor, no shadow on the background, no reflections, no blue tint or blue rim on the subject. The whole subject is inside the frame with clear margin on every side, nothing cropped. One single continuous spiral drizzle of runny golden amber honey floating in the air, lying flat in one horizontal plane, seen from the front at the same low camera angle of about 20 degrees above as the top layer in the reference image, so the spiral is a flat wide ellipse about 80 percent of the image width, with three loose uneven turns. The honey ribbon is smooth, thick, liquid, translucent and very glossy with bright specular highlights, light golden orange colour like real honey, a few small red chilli flakes inside, and two small drips hanging from the front edge. Not red, not rough, not sauce. Premium food advertising photography, soft key light from the upper left, very sharp, realistic. Strictly no text, no letters, no numbers, no logos, no people, no hands.",
+   "references": [
+    "output/pieday-reel/layers-top.png"
+   ]
+  }
+ ]
+}
